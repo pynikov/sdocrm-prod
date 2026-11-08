@@ -1,0 +1,14 @@
+/config/database.php
+/uploads/
+/backups/
+/logs/
+/storage/
+*.tgz
+*.tar.gz
+*.zip
+*.sql
+!/migrations/schema.sql
+*.log
+.env
+.env.*
+!/.env.example

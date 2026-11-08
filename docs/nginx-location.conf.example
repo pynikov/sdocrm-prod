@@ -1,0 +1,20 @@
+# Include inside your HTTPS server block. Set root and TLS certificates separately.
+index index.php;
+client_max_body_size 25m;
+add_header X-Content-Type-Options nosniff always;
+add_header Referrer-Policy strict-origin-when-cross-origin always;
+add_header X-Frame-Options SAMEORIGIN always;
+add_header X-Robots-Tag "noindex, nofollow, noarchive" always;
+location ~ /\. { return 404; }
+location ~ ^/(?:config|includes|bin|migrations|docs|uploads|backups|logs|storage)(?:/|$) { return 404; }
+location ~ ^/(?:db|auth|functions|helpers|header|footer|install|backup_db|backup_files)\.php$ { return 404; }
+location ~* \.(?:sql|log|bak|ini|old|orig|md|tar|gz|zip|env)$ { return 404; }
+location / { try_files $uri $uri/ =404; }
+location ~ \.php$ {
+    try_files $uri =404;
+    include /etc/nginx/fastcgi_params;
+    fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+    fastcgi_param HTTPS on;
+    # Replace with your own PHP-FPM socket:
+    fastcgi_pass unix:/run/php/php8.3-fpm.sock;
+}

@@ -1,0 +1,16 @@
+# Example for a dedicated HTTPS VirtualHost, Apache 2.4 with AllowOverride None.
+# Configure DocumentRoot, certificates and PHP-FPM separately.
+<Directory "/srv/documents">
+    Require all granted
+    Options -Indexes
+    DirectoryIndex index.php
+    <FilesMatch "(^\.|\.(sql|log|bak|ini|old|orig|md|tar|gz|zip|env)$)">
+        Require all denied
+    </FilesMatch>
+    <FilesMatch "^(db|auth|functions|helpers|header|footer|install|backup_db|backup_files)\.php$">
+        Require all denied
+    </FilesMatch>
+</Directory>
+<DirectoryMatch "^/srv/documents/(config|includes|bin|migrations|docs|uploads|backups|logs|storage)(/|$)">
+    Require all denied
+</DirectoryMatch>
