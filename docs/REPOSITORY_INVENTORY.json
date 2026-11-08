@@ -1,0 +1,1685 @@
+{
+  "format_version": 1,
+  "product": "SDOCRM",
+  "product_version": "0.2.0",
+  "scope": "Учитываются Git-tracked файлы и неигнорируемые новые файлы рабочей копии. .git, секретные подключения, установочное состояние, рабочие данные, архивы выпуска и зависимости исключены правилами Git и явным списком приватных/runtime-путей генератора. Сам генерируемый реестр и его два Markdown-представления учитываются в количествах, но имеют size_bytes/sha256=null, чтобы избежать самоссылочных сумм. SHA-256 остальных файлов считается по точным байтам, без нормализации.",
+  "digest_exclusions": [
+    "docs/FILE_CATALOG.md",
+    "docs/REPOSITORY_INVENTORY.json",
+    "docs/STRUCTURE.md"
+  ],
+  "counts": {
+    "files": 160,
+    "directories_excluding_root": 19,
+    "types": {
+      "CJS": 1,
+      "CSS": 4,
+      "EXAMPLE": 3,
+      "HTML": 1,
+      "INI": 1,
+      "JPG": 5,
+      "JS": 8,
+      "JSON": 4,
+      "MD": 22,
+      "PEM": 1,
+      "PHP": 75,
+      "PY": 4,
+      "SIG": 1,
+      "SQL": 1,
+      "SVG": 19,
+      "TEXT": 9,
+      "YML": 1
+    }
+  },
+  "directories": [
+    {
+      "path": ".",
+      "purpose": "Корневые страницы, запуск приложения, стили и документы продукта.",
+      "direct_files": 26,
+      "direct_directories": 15,
+      "recursive_files": 160,
+      "recursive_directories": 19
+    },
+    {
+      "path": ".github",
+      "purpose": "Настройки репозитория и автоматических проверок GitHub.",
+      "direct_files": 0,
+      "direct_directories": 1,
+      "recursive_files": 1,
+      "recursive_directories": 1
+    },
+    {
+      "path": ".github/workflows",
+      "purpose": "Сценарии CI: проверка исходников, документации и тестов.",
+      "direct_files": 1,
+      "direct_directories": 0,
+      "recursive_files": 1,
+      "recursive_directories": 0
+    },
+    {
+      "path": "admin",
+      "purpose": "Административные страницы пользователей, справочников, настроек, аудита и резервных копий.",
+      "direct_files": 12,
+      "direct_directories": 0,
+      "recursive_files": 12,
+      "recursive_directories": 0
+    },
+    {
+      "path": "api",
+      "purpose": "Внутренние HTTP JSON-обработчики личного календаря и быстрого добавления в справочники.",
+      "direct_files": 3,
+      "direct_directories": 0,
+      "recursive_files": 3,
+      "recursive_directories": 0
+    },
+    {
+      "path": "bin",
+      "purpose": "CLI-инструменты установки, миграции, диагностики, наполнения демонстрации, сборки и документации.",
+      "direct_files": 6,
+      "direct_directories": 0,
+      "recursive_files": 6,
+      "recursive_directories": 0
+    },
+    {
+      "path": "config",
+      "purpose": "Публичные шаблоны настройки и правила запрета доступа; рабочее подключение исключено из Git.",
+      "direct_files": 3,
+      "direct_directories": 0,
+      "recursive_files": 3,
+      "recursive_directories": 0
+    },
+    {
+      "path": "css",
+      "purpose": "Локальные стили календаря, установщика и обязательной подписи автора.",
+      "direct_files": 3,
+      "direct_directories": 0,
+      "recursive_files": 3,
+      "recursive_directories": 0
+    },
+    {
+      "path": "deploy",
+      "purpose": "Примеры интеграции проверки подписи в серверный запуск PHP.",
+      "direct_files": 1,
+      "direct_directories": 0,
+      "recursive_files": 1,
+      "recursive_directories": 0
+    },
+    {
+      "path": "docs",
+      "purpose": "Пользовательские и технические руководства, схемы и каталоги продукта.",
+      "direct_files": 23,
+      "direct_directories": 1,
+      "recursive_files": 44,
+      "recursive_directories": 2
+    },
+    {
+      "path": "docs/assets",
+      "purpose": "Иллюстрации и векторные схемы технической документации.",
+      "direct_files": 7,
+      "direct_directories": 1,
+      "recursive_files": 21,
+      "recursive_directories": 1
+    },
+    {
+      "path": "docs/assets/technology-logos",
+      "purpose": "Оригинальные логотипы Devicon с лицензией и источниками.",
+      "direct_files": 14,
+      "direct_directories": 0,
+      "recursive_files": 14,
+      "recursive_directories": 0
+    },
+    {
+      "path": "includes",
+      "purpose": "Общие службы данных, безопасности, представления, установки, файлов и резервного копирования.",
+      "direct_files": 21,
+      "direct_directories": 0,
+      "recursive_files": 21,
+      "recursive_directories": 0
+    },
+    {
+      "path": "journals",
+      "purpose": "Списки и формы семи журналов, проверка номера и скачивание вложений.",
+      "direct_files": 17,
+      "direct_directories": 0,
+      "recursive_files": 17,
+      "recursive_directories": 0
+    },
+    {
+      "path": "js",
+      "purpose": "Браузерные сценарии календаря, статистики, загрузки, диалогов, установки и авторства.",
+      "direct_files": 7,
+      "direct_directories": 0,
+      "recursive_files": 7,
+      "recursive_directories": 0
+    },
+    {
+      "path": "migrations",
+      "purpose": "Пустая SQL-схема и контролируемое обновление существующей базы.",
+      "direct_files": 2,
+      "direct_directories": 0,
+      "recursive_files": 2,
+      "recursive_directories": 0
+    },
+    {
+      "path": "resources",
+      "purpose": "Открытый ключ, подписанный манифест и подпись приложения; закрытый ключ здесь не хранится.",
+      "direct_files": 4,
+      "direct_directories": 0,
+      "recursive_files": 4,
+      "recursive_directories": 0
+    },
+    {
+      "path": "screenshots",
+      "purpose": "Сохранённые реальные снимки экранов продукта.",
+      "direct_files": 0,
+      "direct_directories": 1,
+      "recursive_files": 6,
+      "recursive_directories": 1
+    },
+    {
+      "path": "screenshots/0.2.0",
+      "purpose": "Снимки экранов: 0.2.0.",
+      "direct_files": 6,
+      "direct_directories": 0,
+      "recursive_files": 6,
+      "recursive_directories": 0
+    },
+    {
+      "path": "tests",
+      "purpose": "Автоматические проверки авторства и поведения браузерной статистики.",
+      "direct_files": 4,
+      "direct_directories": 0,
+      "recursive_files": 4,
+      "recursive_directories": 0
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "type": "TEXT",
+      "purpose": "Сохраняет точные байты файлов Git, включая подписанный код, без преобразования окончаний строк.",
+      "size_bytes": 49,
+      "sha256": "aa8ffe69656f8255102cf9bda902565c02ff198573807d3d8f8e92285bfc88f1",
+      "symbols": []
+    },
+    {
+      "path": ".github/workflows/documentation.yml",
+      "type": "YML",
+      "purpose": "Сценарий GitHub Actions «documentation.yml»: ссылки и схемы документации, подпись исходников и локальные PHP/Node-проверки.",
+      "size_bytes": 1597,
+      "sha256": "09caf1c1b17f3c0bd1713e775402abadc97076190312c8630ae46317b59998bf",
+      "symbols": []
+    },
+    {
+      "path": ".gitignore",
+      "type": "TEXT",
+      "purpose": "Исключает подключения, рабочие вложения, логи, резервные копии, установочные состояния и закрытые ключи.",
+      "size_bytes": 413,
+      "sha256": "aacfd4a93db12d75ef09a3ce0d636a867242d251a9fad10054033bb95b345800",
+      "symbols": []
+    },
+    {
+      "path": ".htaccess",
+      "type": "TEXT",
+      "purpose": "Закрывает служебные каталоги и файлы Apache, сохраняя доступ к рабочим страницам и установщику.",
+      "size_bytes": 773,
+      "sha256": "71e95691d70b4d0053bba5db20c5cea7c5b297e79461b3c7d6babbf1da8b5fb6",
+      "symbols": []
+    },
+    {
+      "path": ".user.ini",
+      "type": "INI",
+      "purpose": "Задаёт локальные параметры PHP для развёртывания на совместимом хостинге.",
+      "size_bytes": 196,
+      "sha256": "ae40b7a4e37fd19260b664252a43e184c7d1a47ee2edab1c626a0cf6e56688b9",
+      "symbols": []
+    },
+    {
+      "path": "CHANGELOG.md",
+      "type": "MD",
+      "purpose": "История изменений продукта по выпускам.",
+      "size_bytes": 2190,
+      "sha256": "e276ac0fa944cecc375dc373751bbae27df78078b7aeae88a74f6a72a0eb9484",
+      "symbols": []
+    },
+    {
+      "path": "INSTALL.html",
+      "type": "HTML",
+      "purpose": "Самостоятельная инструкция установки через панель хостинга и браузерный мастер.",
+      "size_bytes": 6145,
+      "sha256": "5a98d882f87c1a35c936c23d91f507c80e00a652df822088276e3938fcb20d41",
+      "symbols": []
+    },
+    {
+      "path": "LICENSE",
+      "type": "TEXT",
+      "purpose": "Условия лицензии исходного кода и распространения продукта.",
+      "size_bytes": 4220,
+      "sha256": "b27b76207b23f5379ec10748282367addc2da686551a98e8c3205f670b96e84a",
+      "symbols": []
+    },
+    {
+      "path": "NOTICE",
+      "type": "TEXT",
+      "purpose": "Уведомление об авторстве WDSR и обязательном сохранении указания автора.",
+      "size_bytes": 1317,
+      "sha256": "a971f97e8c66ea652b256f4f67f45b757f96bdeb3f5bd94758e1eb003bfc7112",
+      "symbols": []
+    },
+    {
+      "path": "README.md",
+      "type": "MD",
+      "purpose": "Обзор документооборота, основных сценариев, семи журналов, демонстрации и установки.",
+      "size_bytes": 36270,
+      "sha256": "a6c3376ef7dd18bab7e970e5408ecf83ece29a6634a6468d5492d2a4dbdb096b",
+      "symbols": []
+    },
+    {
+      "path": "VERSION",
+      "type": "TEXT",
+      "purpose": "Содержит версию продукта, которую читает сборщик архивов.",
+      "size_bytes": 7,
+      "sha256": "c58a749f70f5e1ba5394ebcdbfcfa02fa938c4a173d8e41e6c476a7c8b2acddd",
+      "symbols": []
+    },
+    {
+      "path": "admin/audit_log.php",
+      "type": "PHP",
+      "purpose": "Административный просмотр и фильтрация журнала действий по пользователю, действию и датам.",
+      "size_bytes": 8154,
+      "sha256": "6434aac4d067c9f5f90cbf0c5e06a5fa2635cb78257a7d3dd52c027fe2b5114d",
+      "symbols": [
+        "auditValueForDisplay",
+        "auditSectionLabel"
+      ]
+    },
+    {
+      "path": "admin/backup.php",
+      "type": "PHP",
+      "purpose": "Создаёт полную SQL+project+uploads ZIP-копию и показывает ссылку скачивания.",
+      "size_bytes": 2151,
+      "sha256": "f5a9eb71e3654553584db1cd46e36e4b300a55b4f2ab036dc6b90ad449bf5d96",
+      "symbols": []
+    },
+    {
+      "path": "admin/counterparties.php",
+      "type": "PHP",
+      "purpose": "Административный список контрагентов; удаление блокируется при ссылках из документов и архивов.",
+      "size_bytes": 4741,
+      "sha256": "0752abf23dc5171d0e06acccf4d80961674c4725cc34e3f0c9c0102bf54403f8",
+      "symbols": [
+        "clearFilters"
+      ]
+    },
+    {
+      "path": "admin/counterparty_form.php",
+      "type": "PHP",
+      "purpose": "Создание и изменение названия, ИНН и контактов контрагента с проверкой снимка и дубликата.",
+      "size_bytes": 6678,
+      "sha256": "23811b719c41006383f8e462e5e121ff496764f462bab025d170518af143a2c6",
+      "symbols": []
+    },
+    {
+      "path": "admin/download.php",
+      "type": "PHP",
+      "purpose": "Защищённое административное скачивание сохранённой резервной копии без удаления после выдачи.",
+      "size_bytes": 1619,
+      "sha256": "8aa183b9bf1687579679969ccc6ffbe1dca03de9a73cb5c5d6e16f3ae576fff0",
+      "symbols": []
+    },
+    {
+      "path": "admin/index.php",
+      "type": "PHP",
+      "purpose": "Административный обзор пользователей, справочников, настроек, резервного копирования и истории.",
+      "size_bytes": 4528,
+      "sha256": "ee5d867494a2e6ceee2362a742cc6a56af7f9b382b765481da989eb825d72f7e",
+      "symbols": []
+    },
+    {
+      "path": "admin/responsible_form.php",
+      "type": "PHP",
+      "purpose": "Создание и изменение исполнителя, должности, контактов и active/inactive с проверкой снимка.",
+      "size_bytes": 7186,
+      "sha256": "65d10cd9e53ebce39ec62e5a1e1c2917bd08c782a1d0fb576ab76c8c55f1a076",
+      "symbols": []
+    },
+    {
+      "path": "admin/responsibles.php",
+      "type": "PHP",
+      "purpose": "Административный список исполнителей с контактами и состоянием; проверяет ссылки перед удалением.",
+      "size_bytes": 5544,
+      "sha256": "4351d7846e5c64bff693fe61451925661d30bba6728d3229a96eec41aafd1af3",
+      "symbols": [
+        "clearFilters"
+      ]
+    },
+    {
+      "path": "admin/settings.php",
+      "type": "PHP",
+      "purpose": "Настройка организации, подписей и порядка меню, названий журналов и постраничного лимита.",
+      "size_bytes": 9099,
+      "sha256": "89b168060362e282e0293278fe4ca1650c0c02ac7c2b7cf4bf6671900df8fc61",
+      "symbols": []
+    },
+    {
+      "path": "admin/statuses.php",
+      "type": "PHP",
+      "purpose": "Управляет названием, цветом и отдельным признаком завершения статуса с защитой устаревшей формы.",
+      "size_bytes": 9926,
+      "sha256": "89e3466f49cad353c46921e27ce308bf7a5da97aaba579e4e86030e0d285e7ae",
+      "symbols": [
+        "statusAdministrationSnapshot",
+        "requireStatusSnapshot"
+      ]
+    },
+    {
+      "path": "admin/user_form.php",
+      "type": "PHP",
+      "purpose": "Создание и изменение учётной записи, роли и пароля; защита от устаревшего изменения.",
+      "size_bytes": 7997,
+      "sha256": "4d4d9b56c836b2a29826e343c0c987c373066a1296c02678a4c9ab0f54e7d874",
+      "symbols": [
+        "userAdministrationSnapshot"
+      ]
+    },
+    {
+      "path": "admin/users.php",
+      "type": "PHP",
+      "purpose": "Список пользователей и безопасное удаление с сохранением исторических ссылок и защитой последнего администратора.",
+      "size_bytes": 4514,
+      "sha256": "c2cc65ef1c47617d7bd3a63d913d9285c577e3e7beebd93d3f6bb5051df472ee",
+      "symbols": []
+    },
+    {
+      "path": "api/add_counterparty.php",
+      "type": "PHP",
+      "purpose": "Защищённое быстрое добавление контрагента из формы документа с проверкой дубликата имени.",
+      "size_bytes": 1922,
+      "sha256": "3bc6852f59dfd036703eb649e70a5e16ae0d3655a8546cef5c8036d3ff2a19da",
+      "symbols": []
+    },
+    {
+      "path": "api/add_responsible.php",
+      "type": "PHP",
+      "purpose": "Защищённое быстрое добавление исполнителя с должностью, контактами и состоянием active/inactive.",
+      "size_bytes": 2221,
+      "sha256": "9c939abc41c123d5621ff5feeabfbdd87b60c43485730335514e31856a577c16",
+      "symbols": []
+    },
+    {
+      "path": "api/calendar.php",
+      "type": "PHP",
+      "purpose": "JSON CRUD личных задач с фильтром месяца, проверкой владельца и revision-защитой параллельного изменения.",
+      "size_bytes": 6091,
+      "sha256": "c3b27145dc775ecfde3de2605b8dfc5d07f9ac76cdf03d5dfa35e4706c954cb5",
+      "symbols": [
+        "calendarResponse",
+        "calendarTaskRevision"
+      ]
+    },
+    {
+      "path": "archive.php",
+      "type": "PHP",
+      "purpose": "Показывает документы семи архивов и их версии файлов; администратор переносит или возвращает целый год атомарно.",
+      "size_bytes": 8094,
+      "sha256": "1b5baf7fe077b8a1dee3debf04fb4e2bb6d274811d6188daa4c8c4694c483ec3",
+      "symbols": []
+    },
+    {
+      "path": "auth.php",
+      "type": "PHP",
+      "purpose": "Проверяет актуальную сессию и роли; блокирует отложенные записи при отзыве прав или сессии.",
+      "size_bytes": 4337,
+      "sha256": "55018e675937c6607dc1fde70f74fc5723c251f03d54cd8b666ab3af05b31c41",
+      "symbols": [
+        "ensureLoggedIn",
+        "ensureRole",
+        "ensureMinRole",
+        "__construct",
+        "statusCode",
+        "requireLockedActorRole"
+      ]
+    },
+    {
+      "path": "backup_db.php",
+      "type": "PHP",
+      "purpose": "CLI или защищённый административный POST для SQL-копии подключённой базы.",
+      "size_bytes": 949,
+      "sha256": "3ebb40215bf964bc0fe5e09455c461ac419cb41d5608a434085d9987bfa02650",
+      "symbols": []
+    },
+    {
+      "path": "backup_files.php",
+      "type": "PHP",
+      "purpose": "CLI или защищённый административный POST для ZIP-копии вложений.",
+      "size_bytes": 958,
+      "sha256": "b33ebc5fa879244e732036590e457ff8fe9377a659732336f2ca11eb8a4126b1",
+      "symbols": []
+    },
+    {
+      "path": "bin/build-release.py",
+      "type": "PY",
+      "purpose": "Детерминированно собирает source и hosting ZIP по разрешённым путям и исключает рабочие данные и секреты.",
+      "size_bytes": 6364,
+      "sha256": "a206e6b1d8313ddfe508151aaa149e7e2fa1931e6b6880f9fb9ad88df8ca82b0",
+      "symbols": []
+    },
+    {
+      "path": "bin/check.php",
+      "type": "PHP",
+      "purpose": "CLI-диагностика версии PHP, расширений, схемы, часового пояса и пределов загрузки.",
+      "size_bytes": 2542,
+      "sha256": "7037ad71abe0d3cde3dd0249300e5aa187327b23945368fe2e811ef25abce43c",
+      "symbols": []
+    },
+    {
+      "path": "bin/docs-inventory.py",
+      "type": "PY",
+      "purpose": "Пересчитывает полный каталог файлов, каталоги папок и SHA-256 реестр; --check проверяет воспроизводимость документов.",
+      "size_bytes": 37051,
+      "sha256": "ff15e4963c6bc03a4ca8dd582ad84554a292332fd0aa84d0ab56d3cd6111d202",
+      "symbols": []
+    },
+    {
+      "path": "bin/install.php",
+      "type": "PHP",
+      "purpose": "CLI-инициализация пустой MySQL-базы, собственного администратора и справочников под общей блокировкой установщиков.",
+      "size_bytes": 4908,
+      "sha256": "7dd5f874a76221e0e88bcb92e35920c6835929a684aad73433629ca97d771618",
+      "symbols": []
+    },
+    {
+      "path": "bin/migrate.php",
+      "type": "PHP",
+      "purpose": "CLI-запуск контролируемой добавочной миграции существующей установки.",
+      "size_bytes": 795,
+      "sha256": "fa0b0683bc8d35a649bf75020c167815d06d0462cdbe729e1ea7c2e489f6402e",
+      "symbols": []
+    },
+    {
+      "path": "bin/seed-demo.php",
+      "type": "PHP",
+      "purpose": "Инициализирует отдельную синтетическую публичную демонстрацию и её аккаунты; проверяет допустимую пустую базу.",
+      "size_bytes": 5445,
+      "sha256": "c4eb237cfa1f2b57c1158f73bae6c8e787012c7cd48b42bc929830afeb0ddd67",
+      "symbols": []
+    },
+    {
+      "path": "config/.htaccess",
+      "type": "TEXT",
+      "purpose": "Запрещает HTTP-доступ к файлам настройки Apache.",
+      "size_bytes": 20,
+      "sha256": "feee35c918f64764d1879889df1b6f30de0fb58735bb3d9dd0d94d13f88ac675",
+      "symbols": []
+    },
+    {
+      "path": "config/database.example.php",
+      "type": "PHP",
+      "purpose": "Шаблон PDO и внешней приватной конфигурации; проверяет URL, хранилище, часовой пояс и флаги демонстрации.",
+      "size_bytes": 5023,
+      "sha256": "6c1749d2494eed7985993044c5c9e27719659418799d4ba5fe73cbd2a5b3a676",
+      "symbols": []
+    },
+    {
+      "path": "config/private.example.php",
+      "type": "PHP",
+      "purpose": "Образец внешней приватной конфигурации без действующих секретов.",
+      "size_bytes": 368,
+      "sha256": "8bc0b478babcb246e18ecc031cae6cf42d4b9c1053d61b0b38395af26551ce00",
+      "symbols": []
+    },
+    {
+      "path": "css/attribution.css",
+      "type": "CSS",
+      "purpose": "Оформление обязательной подписи автора в рабочих страницах, входе и установщике.",
+      "size_bytes": 1177,
+      "sha256": "e1a93c3c1691cdd41ede90af73fac65d5754a16cf31b133d5c47edb569817903",
+      "symbols": []
+    },
+    {
+      "path": "css/calendar.css",
+      "type": "CSS",
+      "purpose": "Оформление месячной сетки, задач и диалога календаря.",
+      "size_bytes": 3691,
+      "sha256": "b5eb2aeda957e980dd6793d327fc7772a276b404a096210b8afba9bac1677fa2",
+      "symbols": []
+    },
+    {
+      "path": "css/installer.css",
+      "type": "CSS",
+      "purpose": "Самостоятельное адаптивное оформление шагов и форм браузерной установки.",
+      "size_bytes": 16072,
+      "sha256": "e9019e23ef2e7be8255a0f3f79c7cda495788bfa4b88c0357adffdc9646641e0",
+      "symbols": []
+    },
+    {
+      "path": "db.php",
+      "type": "PHP",
+      "purpose": "Подключает защиту, внешнюю конфигурацию PDO, границу демонстрации и настройки организации; направляет свежую установку к мастеру.",
+      "size_bytes": 1170,
+      "sha256": "4f2fccd4cf643a93153a85f75447dbbe9486443dca89a67946be52dc2d73d2d1",
+      "symbols": []
+    },
+    {
+      "path": "deploy/attribution-prepend.php.example",
+      "type": "EXAMPLE",
+      "purpose": "Пример серверного auto_prepend_file для ранней проверки авторства до обработки PHP-страницы.",
+      "size_bytes": 1351,
+      "sha256": "dd305c0768855e64eea8d86ecfdcbd7a9093e9cbc65e728360d4a8740e4fe156",
+      "symbols": []
+    },
+    {
+      "path": "docs/API.md",
+      "type": "MD",
+      "purpose": "Контракты внутренних JSON и файловых HTTP-маршрутов, аутентификация, CSRF и коды ошибок.",
+      "size_bytes": 12926,
+      "sha256": "ac0b721d6174fe769a6e8562ecb8c0c373353799ab248e79051495042a945c08",
+      "symbols": []
+    },
+    {
+      "path": "docs/ATTRIBUTION.md",
+      "type": "MD",
+      "purpose": "Техническая проверка авторства, подписи и правила изменения защищённых файлов.",
+      "size_bytes": 3960,
+      "sha256": "30e0a3d86115e7242e71b4c12a6f8c4ff2b6853a4a640f01edc46a5a45727298",
+      "symbols": []
+    },
+    {
+      "path": "docs/DATA_MODEL.md",
+      "type": "MD",
+      "purpose": "Полная схема25 таблиц, поля, SQL-ограничения, связи и правила жизненного цикла документов.",
+      "size_bytes": 34161,
+      "sha256": "6255a239492fa0ce75ad72e5035fa2730e8584c7969f05fac72c2fd894bc5be3",
+      "symbols": []
+    },
+    {
+      "path": "docs/DEMO.md",
+      "type": "MD",
+      "purpose": "Синтетическая демонстрация: роли, граница read-only, наполнение и отдельная база.",
+      "size_bytes": 3792,
+      "sha256": "74f26b76d4d73356737c9205053c7bc6fc52895b5a8b1403353ddef7ffb0440c",
+      "symbols": []
+    },
+    {
+      "path": "docs/FILE_CATALOG.md",
+      "type": "MD",
+      "purpose": "Полный сгруппированный каталог назначения каждого файла репозитория.",
+      "size_bytes": null,
+      "sha256": null,
+      "symbols": []
+    },
+    {
+      "path": "docs/HOSTING-README.md",
+      "type": "MD",
+      "purpose": "Краткая инструкция владельцу готового hosting ZIP: подготовка домена, запуск мастера, приватные файлы и обслуживание.",
+      "size_bytes": 1968,
+      "sha256": "4a161946909bd16910ec536865f464614ed205337369a8d69c2b0a7d8084c67b",
+      "symbols": []
+    },
+    {
+      "path": "docs/INDEX.md",
+      "type": "MD",
+      "purpose": "Основная навигация по пользовательской, эксплуатационной и технической документации продукта.",
+      "size_bytes": 6247,
+      "sha256": "ef5f571a48d95cd07a4b647339294059305261d53d90b57b96b9cadbb654ab40",
+      "symbols": []
+    },
+    {
+      "path": "docs/INSTALL.md",
+      "type": "MD",
+      "purpose": "Установка на выделенный Linux/PHP/MySQL-домен, требования и безопасное восстановление прерванного мастера.",
+      "size_bytes": 10110,
+      "sha256": "957a64db2e98606d45f47b9f1a80c6266450ccf5d73306b7fc744824c63290a1",
+      "symbols": []
+    },
+    {
+      "path": "docs/OPERATIONS.md",
+      "type": "MD",
+      "purpose": "Эксплуатация, резервное копирование, восстановление, миграции и параметры хостинга.",
+      "size_bytes": 6575,
+      "sha256": "5233edd0c60ccc070cd8c287d631c61d83c02efb20be1e9412eebc9591b4650d",
+      "symbols": []
+    },
+    {
+      "path": "docs/README.md",
+      "type": "MD",
+      "purpose": "Короткий переход к основному указателю документации INDEX.md.",
+      "size_bytes": 381,
+      "sha256": "6bba659bf7d1637266ae2f31405391a7dbe777eaa5e0af86595ddd459192df40",
+      "symbols": []
+    },
+    {
+      "path": "docs/RELEASE-0.2.0.md",
+      "type": "MD",
+      "purpose": "Состав и изменения выпуска0.2.0, установка и ограничения.",
+      "size_bytes": 2762,
+      "sha256": "caf5345e79fe6089dcede2d093ebc3f44fbc223a162110a0a390780b58efc857",
+      "symbols": []
+    },
+    {
+      "path": "docs/RELEASE.md",
+      "type": "MD",
+      "purpose": "Постоянная процедура сборки, подписи, проверки и публикации архивов выпуска.",
+      "size_bytes": 2289,
+      "sha256": "a8624bd84ee236e0a21bd0d01c8fbeb5f8542af182376ccbdb0eab8a4a02cc9e",
+      "symbols": []
+    },
+    {
+      "path": "docs/REPOSITORY_INVENTORY.json",
+      "type": "JSON",
+      "purpose": "Машинный список файлов, размеров, SHA-256 и каталогов без самоссылочных контрольных сумм.",
+      "size_bytes": null,
+      "sha256": null,
+      "symbols": []
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "type": "MD",
+      "purpose": "План развития с разделением реализованного поведения и будущих возможностей.",
+      "size_bytes": 4360,
+      "sha256": "6479470a6472fd341fc6cfff2211b7694dbfc3f769e3d23050136339636ce183",
+      "symbols": []
+    },
+    {
+      "path": "docs/ROLES.md",
+      "type": "MD",
+      "purpose": "Матрица observer/editor/admin, личные данные и ограничения публичной демонстрации.",
+      "size_bytes": 8145,
+      "sha256": "edc4164c1d203945647f85283c94e1fcf55815d59da88deb86219504167ff86e",
+      "symbols": []
+    },
+    {
+      "path": "docs/SCREENSHOTS.md",
+      "type": "MD",
+      "purpose": "Галерея реальных экранов и ссылки на сохранённые снимки интерфейса.",
+      "size_bytes": 4641,
+      "sha256": "4304cf2443ba5c18286cd17793ded2bc3015d7c597fd2953dcbdf49c5a84c9f5",
+      "symbols": []
+    },
+    {
+      "path": "docs/SECURITY.md",
+      "type": "MD",
+      "purpose": "Границы безопасности: роли, сессии, приватные файлы, подпись и эксплуатационные обязанности.",
+      "size_bytes": 9443,
+      "sha256": "a4edc8321504093785e488df45f013948fcd401ef65684242cbfbb4981bd6989",
+      "symbols": []
+    },
+    {
+      "path": "docs/STRUCTURE.md",
+      "type": "MD",
+      "purpose": "Все каталоги с прямыми и рекурсивными количествами файлов и папок.",
+      "size_bytes": null,
+      "sha256": null,
+      "symbols": []
+    },
+    {
+      "path": "docs/SUPPLY.md",
+      "type": "MD",
+      "purpose": "Состав репозитория и архивов, исключение секретов и рабочих данных, воспроизводимость поставки.",
+      "size_bytes": 6669,
+      "sha256": "c7e62a5a4f1559dcd5395ae0537f912f0ca7b9c58938d0eb8b51daabce7ea9a4",
+      "symbols": []
+    },
+    {
+      "path": "docs/THIRD_PARTY_GRAPHICS.md",
+      "type": "MD",
+      "purpose": "Происхождение оригинальных логотипов технологий, лицензия Devicon и ссылки на сохранённые источники.",
+      "size_bytes": 859,
+      "sha256": "656276fbf25f85de1af8e503e188c013b033a595714cc90f784eece9a0c6a971",
+      "symbols": []
+    },
+    {
+      "path": "docs/UI_MAP.md",
+      "type": "MD",
+      "purpose": "Карта экранов, действий и переходов рабочего интерфейса и установки.",
+      "size_bytes": 11053,
+      "sha256": "316f70d6b5710def55c5b9da506fa0109833dfc938a50961f6bb9b56c8eabee9",
+      "symbols": []
+    },
+    {
+      "path": "docs/apache.conf.example",
+      "type": "EXAMPLE",
+      "purpose": "Пример Apache virtual host с закрытием служебных путей.",
+      "size_bytes": 685,
+      "sha256": "e0ec42ed86ca40ec857e914d0f2b02d2de3a64e166bc31d58186c6d6ad7759d8",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/data-overview.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «Обзор модели данных» для документации.",
+      "size_bytes": 3498,
+      "sha256": "7680c1c6babe1ce477cad534416e375d3cf6b64618f6487d514aae133a0b3fad",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/product-mark.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «SDOCRM — документы в порядке» для документации.",
+      "size_bytes": 1333,
+      "sha256": "aa255ced1f3ffee8824dfa73ff81d1217a8ec7e4c4ab387353af8d1c79cd4eb9",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/product.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «Продукт и рабочие пространства» для документации.",
+      "size_bytes": 3352,
+      "sha256": "586209a7d29260d76e73d8efdaae8d9598dbbb3c5cbb615889a9f72ab0d34dd9",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/server.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «Сервер и границы хранения» для документации.",
+      "size_bytes": 3178,
+      "sha256": "decb081a49b65024b0922ae09822db542dbb296e3d4ba27cac4409d56827c282",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/structure.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «Устройство репозитория» для документации.",
+      "size_bytes": 2793,
+      "sha256": "99b2c7a0993646b0b62b9be1d84146cc790e0d0fd7320e5524bc0eba37d986ee",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/technologies.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «Технологии приложения и разработки» для документации.",
+      "size_bytes": 258518,
+      "sha256": "f548803fce22763d0ffdc55dd4f1a09764be7f9c6545523057ff9d883ac52954",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/technology-logos/LICENSE",
+      "type": "TEXT",
+      "purpose": "Лицензия MIT проекта Devicon на включённые оригинальные логотипы технологий.",
+      "size_bytes": 1072,
+      "sha256": "121194741d4a915b9f5890fdd6dd95121f9b1f816517c792358d72d7c838d664",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/technology-logos/SOURCE.json",
+      "type": "JSON",
+      "purpose": "Происхождение логотипов Devicon: upstream commit, пути, названия, лицензия и контрольные суммы.",
+      "size_bytes": 3703,
+      "sha256": "70dc2028a305c6a2d65173116f3d1d69420a643ce13ddafc65daadce306033f0",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/technology-logos/apache.svg",
+      "type": "SVG",
+      "purpose": "Оригинальный логотип технологии apache из Devicon для схемы технологического стека.",
+      "size_bytes": 8424,
+      "sha256": "843d8cb7cf9a54eb70e09669d2fadf0b1b59419f92526e94b4359d9366b40ece",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/technology-logos/css3.svg",
+      "type": "SVG",
+      "purpose": "Оригинальный логотип технологии css3 из Devicon для схемы технологического стека.",
+      "size_bytes": 778,
+      "sha256": "36b7d94b657d571d3f94042acbf6a4c86a5301a222f83f4b4583ad2acf6e297d",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/technology-logos/git.svg",
+      "type": "SVG",
+      "purpose": "Оригинальный логотип технологии git из Devicon для схемы технологического стека.",
+      "size_bytes": 778,
+      "sha256": "717a57ea97bf7e86de721dab3e68afac66332a10676d5c9abce4ae6a5a9c9983",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/technology-logos/githubactions.svg",
+      "type": "SVG",
+      "purpose": "Оригинальный логотип технологии githubactions из Devicon для схемы технологического стека.",
+      "size_bytes": 2854,
+      "sha256": "3a2524052ccf301d1a239f20cfef98d655e060c51cc29c5e94c867913899a47e",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/technology-logos/html5.svg",
+      "type": "SVG",
+      "purpose": "Оригинальный логотип технологии html5 из Devicon для схемы технологического стека.",
+      "size_bytes": 607,
+      "sha256": "34826e5b3315daadf4fa15f723a3c1d5ba4a89277bfd94e22ac4d7d3d54338c5",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/technology-logos/javascript.svg",
+      "type": "SVG",
+      "purpose": "Оригинальный логотип технологии javascript из Devicon для схемы технологического стека.",
+      "size_bytes": 1144,
+      "sha256": "0656ff65fc8eeacda5c78d7f9ffe91ec1eb919db64f56e0b7dcd460af4bbd36c",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/technology-logos/linux.svg",
+      "type": "SVG",
+      "purpose": "Оригинальный логотип технологии linux из Devicon для схемы технологического стека.",
+      "size_bytes": 193922,
+      "sha256": "cf50ae4a263c6142963fad3561f7cb0311d0d41cc6189eadfb34f81a8a36acb0",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/technology-logos/mysql.svg",
+      "type": "SVG",
+      "purpose": "Оригинальный логотип технологии mysql из Devicon для схемы технологического стека.",
+      "size_bytes": 2765,
+      "sha256": "f73fa5d6b9da33fbf540ff96f5360c24b6d29d883ecfe6fcaecf89a8d3456067",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/technology-logos/nginx.svg",
+      "type": "SVG",
+      "purpose": "Оригинальный логотип технологии nginx из Devicon для схемы технологического стека.",
+      "size_bytes": 1094,
+      "sha256": "a28c7002fda6748bb018fa5f89ba3d38c622db720d65aa88668208a3cc839900",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/technology-logos/nodejs.svg",
+      "type": "SVG",
+      "purpose": "Оригинальный логотип технологии nodejs из Devicon для схемы технологического стека.",
+      "size_bytes": 1806,
+      "sha256": "3218687c5ea24a4d4c0a33dc5c287da38c33a72dcfe9382469d7ce4e0bf661fb",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/technology-logos/php.svg",
+      "type": "SVG",
+      "purpose": "Оригинальный логотип технологии php из Devicon для схемы технологического стека.",
+      "size_bytes": 4623,
+      "sha256": "e111a2310eea247e8091065ed748e21886582a3e44d8dc2c2bbf3b413b1d88be",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/technology-logos/python.svg",
+      "type": "SVG",
+      "purpose": "Оригинальный логотип технологии python из Devicon для схемы технологического стека.",
+      "size_bytes": 2300,
+      "sha256": "71493b4a732f0532b3a03a7a95da3ee11a65766367c8303b901ffbe7bf91a3a2",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/workflow.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «Рабочий путь документа» для документации.",
+      "size_bytes": 2810,
+      "sha256": "fe58451bb200dbf6b313e945c708061e3a6cf6586814b5543c624e18a7dcf8a3",
+      "symbols": []
+    },
+    {
+      "path": "docs/nginx-location.conf.example",
+      "type": "EXAMPLE",
+      "purpose": "Пример Nginx locations для PHP, загрузок и запрета служебных каталогов.",
+      "size_bytes": 1018,
+      "sha256": "bf5f3b243dc95794f4ebf204a831d68330bdf317043dc8ef077552d758b09645",
+      "symbols": []
+    },
+    {
+      "path": "download-release.php",
+      "type": "PHP",
+      "purpose": "Выдаёт проверенный по SHA-256 hosting ZIP только в публичной синтетической демонстрации.",
+      "size_bytes": 2443,
+      "sha256": "65dc80720a5e38dee180b9ca44d4d3b214fc7403c93b3365f906bb1b93f14084",
+      "symbols": []
+    },
+    {
+      "path": "footer.php",
+      "type": "PHP",
+      "purpose": "Закрывает рабочий контейнер и оболочку страницы, подключает общий футер.",
+      "size_bytes": 306,
+      "sha256": "ecc1cda8b3768babf5e870174965d8f9fb36b94efd99d4ec6eb4f08e0fde17a7",
+      "symbols": []
+    },
+    {
+      "path": "functions.php",
+      "type": "PHP",
+      "purpose": "Записывает аудит действий в audit_log и проверяет ссылки документов на удаляемые справочники.",
+      "size_bytes": 2001,
+      "sha256": "96ba0163ee43985578ff721653beb70b2f92bc606e28c69156c5df2ca0e772ef",
+      "symbols": [
+        "logAction",
+        "hasDocumentReference",
+        "dictionarySnapshot"
+      ]
+    },
+    {
+      "path": "header.php",
+      "type": "PHP",
+      "purpose": "Формирует общий HTML-каркас, боковую навигацию, контекст организации и подключение общих стилей и сценариев.",
+      "size_bytes": 5670,
+      "sha256": "165be9c3834c316550e912872f40d28f470a32196b1f5fbce2272f2c52c9ed81",
+      "symbols": [
+        "sdoAssetUrl",
+        "navItem"
+      ]
+    },
+    {
+      "path": "helpers.php",
+      "type": "PHP",
+      "purpose": "Вычисляет контрастный цвет текста для цветного статуса документа.",
+      "size_bytes": 2940,
+      "sha256": "b16c3604600f0bd32a95a786f023aea080eb319441d12b3f0483220372953051",
+      "symbols": [
+        "h",
+        "formatFileSize",
+        "formatDate",
+        "statusTextColor",
+        "renderStatusLabel",
+        "getFileIcon"
+      ]
+    },
+    {
+      "path": "includes/app_config.php",
+      "type": "PHP",
+      "purpose": "Белый список названий организации, программы, журналов и пунктов меню; валидация и построение навигации.",
+      "size_bytes": 8083,
+      "sha256": "27ed18915484d95143f2285ac4c84e24189195f3576b02c15b1e9caa4d612c9f",
+      "symbols": [
+        "appJournalDefaults",
+        "appNavigationRegistry",
+        "appConfigurationRegistry",
+        "validateAppConfigurationValue",
+        "appSetting",
+        "getJournalLabel",
+        "getMenuLabel",
+        "appNavigation",
+        "appTitle",
+        "organizationName",
+        "validateAppConfiguration",
+        "appConfigurationRevision"
+      ]
+    },
+    {
+      "path": "includes/attachment_display.php",
+      "type": "PHP",
+      "purpose": "Рендерит доступные версии вложений и сообщает о пропавшем или пустом файле.",
+      "size_bytes": 5187,
+      "sha256": "c3fa10582ae15ec8c2a1115e62835a3a6296a49d0c4db6526406c5dce226e2c8",
+      "symbols": [
+        "renderAttachmentColumn",
+        "renderAttachmentAssets",
+        "sdoToggleAttachments",
+        "sdoCloseAttachmentMenus"
+      ]
+    },
+    {
+      "path": "includes/attribution.php",
+      "type": "PHP",
+      "purpose": "Проверяет RSA-подпись и защищённые байты приложения, выводит обязательное авторство и блокирует неподтверждённую сборку.",
+      "size_bytes": 15843,
+      "sha256": "8a02ab6b51ba1dad510556138a85040a84d0bcadfd4e98e8f167e7865ba3cf94",
+      "symbols": [
+        "root",
+        "escape",
+        "reject",
+        "read",
+        "verify",
+        "route",
+        "jsonRoute",
+        "streamRoute",
+        "bootstrap",
+        "html",
+        "markup",
+        "hidden",
+        "guardResponse",
+        "failurePage",
+        "fail",
+        "sdo_attribution_html"
+      ]
+    },
+    {
+      "path": "includes/audit_logger.php",
+      "type": "PHP",
+      "purpose": "Класс AuditLogger: запись старых/новых значений в БД и файл, выборка последних событий и фильтры по пользователю/датам.",
+      "size_bytes": 6479,
+      "sha256": "53f50a6f82c981b8167d5433d691ec9b1b70ee42771f9d564b460bfc01be2500",
+      "symbols": [
+        "__construct",
+        "log",
+        "logToDatabase",
+        "logToFile",
+        "getClientIP",
+        "getRecentLogs",
+        "getLogsByUser",
+        "getLogsByDateRange",
+        "cleanupOldLogs",
+        "auditLog"
+      ]
+    },
+    {
+      "path": "includes/backup_service.php",
+      "type": "PHP",
+      "purpose": "Экспорт SQL с согласованным снимком и UTC, полная ZIP-копия и копия вложений; сохраняет завершённые резервные файлы.",
+      "size_bytes": 11310,
+      "sha256": "5e2b64e7674185ec0f6985fbd4199fd0bc69aa82945079d6c8d72a4fa2a1b14f",
+      "symbols": [
+        "backupDirectory",
+        "backupFilename",
+        "backupResult",
+        "createDatabaseBackup",
+        "addBackupTree",
+        "createFullBackup",
+        "createFullBackupLocked",
+        "createUploadsBackup"
+      ]
+    },
+    {
+      "path": "includes/dashboard_insights.php",
+      "type": "PHP",
+      "purpose": "Считает открытые входящие без исполнителя, просрочки и ближайшие сроки; формирует ссылки на точный документ.",
+      "size_bytes": 1940,
+      "sha256": "44d1f0851170fdf871e06f3f2f5515f0c4367bd39723a3dcda2abdfb7b30fa7e",
+      "symbols": [
+        "getDashboardInsights"
+      ]
+    },
+    {
+      "path": "includes/date_functions.php",
+      "type": "PHP",
+      "purpose": "Строго преобразует календарные ISO/русские даты и форматирует отображение без молчаливой нормализации.",
+      "size_bytes": 1239,
+      "sha256": "acfa4eb8b10c1284305898427f7b210e145c69c31178536634d2a2b241f050f2",
+      "symbols": [
+        "formatDateForDatabase",
+        "formatDateForDisplay",
+        "getCurrentDateFormatted"
+      ]
+    },
+    {
+      "path": "includes/deadline_helper.php",
+      "type": "PHP",
+      "purpose": "Вычисляет срочность и просрочку по календарной дате и is_completed, объединяет сроки двух входящих журналов.",
+      "size_bytes": 3338,
+      "sha256": "05a08268d8b6b5bb12507fa2de62d09fbde4c4cc729ab9045009b3373698fb74",
+      "symbols": [
+        "getDeadlineStatus",
+        "formatDeadlineCell",
+        "getDeadlineRowClass",
+        "sdoDeadlineRows",
+        "getUpcomingDeadlines",
+        "getOverdueItems",
+        "getDeadlineStatistics"
+      ]
+    },
+    {
+      "path": "includes/demo.php",
+      "type": "PHP",
+      "purpose": "Проверяет синтетические маркеры и допустимую демонстрационную БД, ограничивает вход и запрещает изменения демонстрации.",
+      "size_bytes": 6948,
+      "sha256": "e3bc1b04d691fd3d297e4519f63a7db170817b7e96bed3395b00f14a80a6fd93",
+      "symbols": [
+        "sdoDemoFlag",
+        "sdoDemoMode",
+        "sdoPublicDemo",
+        "sdoDemoAccounts",
+        "sdoDemoDatabase",
+        "sdoDemoAllowedDatabase",
+        "sdoRequireSyntheticDemo",
+        "sdoDemoGuardRequest",
+        "sdoDemoSessionValid",
+        "sdoDemoReserveLoginAttempt"
+      ]
+    },
+    {
+      "path": "includes/demo_seed.php",
+      "type": "PHP",
+      "purpose": "Создаёт вымышленные документы, архивы, вложения, контрагентов, исполнителей и задачи внутри транзакции вызывающего кода.",
+      "size_bytes": 11347,
+      "sha256": "46a64fca201d7c237624f575fc7a4a324d7280c58d771924a37592649c21293c",
+      "symbols": [
+        "sdoSeedDemoData"
+      ]
+    },
+    {
+      "path": "includes/document_form.php",
+      "type": "PHP",
+      "purpose": "Общая форма создания и редактирования семи журналов, версии вложений и диалог быстрого добавления в справочники.",
+      "size_bytes": 12286,
+      "sha256": "7c4b5b98e090c777ae884a2ea5bacfed2494ec9ca6d999e61f26ebb9a64075f5",
+      "symbols": [
+        "close"
+      ]
+    },
+    {
+      "path": "includes/document_service.php",
+      "type": "PHP",
+      "purpose": "Правила семи журналов: поля, номера, snapshots, атомарные CRUD, версии файлов, блокировка записи и архивирование.",
+      "size_bytes": 29374,
+      "sha256": "ae5feca2209ec30c40ded3aabe5bbb20d5293c3a2625a77b2f48eccc62c35187",
+      "symbols": [
+        "sdoJournals",
+        "sdoJournal",
+        "renderPrintBranding",
+        "sdoDocumentLock",
+        "sdoSnapshot",
+        "sdoReadDocument",
+        "sdoValidateDocument",
+        "sdoUploadLimit",
+        "sdoValidateUploads",
+        "sdoStoreUploads",
+        "sdoArchiveExists",
+        "sdoSaveDocument",
+        "sdoAttachmentPath",
+        "sdoAttachmentHealth",
+        "sdoDeleteDocument",
+        "sdoDeleteAttachment",
+        "sdoTransferYear"
+      ]
+    },
+    {
+      "path": "includes/file_upload_component.php",
+      "type": "PHP",
+      "purpose": "HTML-компонент выбора и перетаскивания файлов с едиными лимитами, предпросмотром и сообщениями.",
+      "size_bytes": 2020,
+      "sha256": "b561fac5c2162e62131eae1ff5cec7fb8e0f757247bf1d59184992f9b7a7f766",
+      "symbols": [
+        "renderFileUploadComponent"
+      ]
+    },
+    {
+      "path": "includes/footer.php",
+      "type": "PHP",
+      "purpose": "Выводит нижнюю часть интерфейса, контакты организации и обязательное указание автора.",
+      "size_bytes": 433,
+      "sha256": "6b629c67f29497d2410bf888af4ac09735ed71ecad4ba16e487f09970882cd5a",
+      "symbols": []
+    },
+    {
+      "path": "includes/icons.php",
+      "type": "PHP",
+      "purpose": "Локальная SVG-библиотека пиктограмм интерфейса через sdoIcon.",
+      "size_bytes": 2602,
+      "sha256": "81db572abfb2df2365ff68958aeaf594e39c87f6fad23bfde7d25ce096df1f9d",
+      "symbols": [
+        "sdoIcon"
+      ]
+    },
+    {
+      "path": "includes/install_storage.php",
+      "type": "PHP",
+      "purpose": "Проверяет внешние приватные пути и права, атомарно публикует конфигурацию и читает завершённую установку из JSON.",
+      "size_bytes": 11142,
+      "sha256": "ceb13027e6feb8af873f5629cbada2510d9d288a0e002207fa38591ad24e6b09",
+      "symbols": [
+        "absolute",
+        "inside",
+        "noLinks",
+        "ownerOkay",
+        "privateDirectory",
+        "privateFile",
+        "candidate",
+        "prepare",
+        "publish",
+        "writeAll",
+        "readJson",
+        "rewriteState",
+        "installedPrivateConfig"
+      ]
+    },
+    {
+      "path": "includes/installer.php",
+      "type": "PHP",
+      "purpose": "Состояния браузерной установки: требования, пустая БД, собственный администратор, обзор, публикация и безопасное продолжение.",
+      "size_bytes": 31067,
+      "sha256": "54b6fe4720a19d9fd02b500ff5696097aa9561963d1c449f9cdee8a31217690a",
+      "symbols": [
+        "__construct",
+        "requiresSetup",
+        "https",
+        "local",
+        "origin",
+        "defaults",
+        "start",
+        "scalar",
+        "requirement",
+        "requirements",
+        "autoStorage",
+        "rate",
+        "signature",
+        "connect",
+        "database",
+        "administrator",
+        "lockPath",
+        "ownLock",
+        "writeLock",
+        "markerMatches",
+        "seed",
+        "install",
+        "model",
+        "handleRequest"
+      ]
+    },
+    {
+      "path": "includes/installer_view.php",
+      "type": "PHP",
+      "purpose": "Рендерит шесть экранов мастера и состояние блокировки без вывода паролей.",
+      "size_bytes": 20694,
+      "sha256": "84d5027208a25024315a935ec64c294f16aeb5ec2516d46d5db08b71507ecff2",
+      "symbols": [
+        "sdoInstallerCheckGroups",
+        "renderSdoInstaller"
+      ]
+    },
+    {
+      "path": "includes/pagination.php",
+      "type": "PHP",
+      "purpose": "Строит номера страниц, ссылки с текущими фильтрами и сведения о количестве записей.",
+      "size_bytes": 2300,
+      "sha256": "9a92807a03d79862c00eef6098760ad4bdcc6550ee2536a9387f395821797739",
+      "symbols": [
+        "getPaginationLimit",
+        "getPaginationOffset",
+        "getTotalPages",
+        "renderPagination",
+        "buildPaginationUrl",
+        "getCurrentPage"
+      ]
+    },
+    {
+      "path": "includes/security.php",
+      "type": "PHP",
+      "purpose": "Общие CSRF-токены, проверки структуры запроса, JSON/HTML-ошибки и безопасные вспомогательные формы.",
+      "size_bytes": 3678,
+      "sha256": "fcfa3ebc954c25d5705b74dd7e6b479fc704bfb5ef86e24befe16a5ce2dea934",
+      "symbols": [
+        "csrfToken",
+        "csrfField",
+        "isApiRequest",
+        "requestError",
+        "requireCsrf",
+        "safeStatusColor",
+        "postDeleteForm",
+        "filterDate"
+      ]
+    },
+    {
+      "path": "includes/settings.php",
+      "type": "PHP",
+      "purpose": "Загружает настройки БД один раз за запрос, предоставляет чтение, запись и сброс кеша.",
+      "size_bytes": 1456,
+      "sha256": "3dd231b8040b37bdd0ad386415757a6ec1a881b3f9c9d73d10bdde77258f38e0",
+      "symbols": [
+        "invalidateSettingsCache",
+        "getAllSettings",
+        "getSetting",
+        "setSetting"
+      ]
+    },
+    {
+      "path": "index.php",
+      "type": "PHP",
+      "purpose": "Рабочий стол: статистика журналов, внимание к срокам, последние документы, распределение статусов и личный календарь.",
+      "size_bytes": 15097,
+      "sha256": "1ddc4491a147590abaf40c7e100dea50d959ad4711d5447d649ef38a47fa6ace",
+      "symbols": []
+    },
+    {
+      "path": "install.php",
+      "type": "PHP",
+      "purpose": "Вход в браузерный мастер свежей установки с ранней проверкой PHP, обязательным авторством и перенаправлением после POST.",
+      "size_bytes": 1435,
+      "sha256": "8b0c4da9774105b892aa3121efecc55fa3d2ea560b3ad1ed746682c1dc35bac6",
+      "symbols": []
+    },
+    {
+      "path": "journals/appeals_form.php",
+      "type": "PHP",
+      "purpose": "Назначает стабильный ключ appeals общей форме создания и изменения обращений.",
+      "size_bytes": 80,
+      "sha256": "2db663385ea14141f0e4fe4a1663ddb0b7b08d0dca630e6346b06891e68b30cd",
+      "symbols": []
+    },
+    {
+      "path": "journals/appeals_list.php",
+      "type": "PHP",
+      "purpose": "Реестр обращений: поиск и фильтры, пагинация, печать, вложения и защищённое удаление редактором.",
+      "size_bytes": 17469,
+      "sha256": "0e5f221ac0f75a06faba2c82e3a4c167d6b6914ddc2cc7dd3e4a9313ae4bedce",
+      "symbols": []
+    },
+    {
+      "path": "journals/check_number.php",
+      "type": "PHP",
+      "purpose": "Проверяет занятость номера в году в активном журнале и архиве; предлагает следующий числовой номер.",
+      "size_bytes": 1758,
+      "sha256": "234ffb3d360583353b27e393681b7f8eee2f61a9a66655974678d7c955b22ac9",
+      "symbols": []
+    },
+    {
+      "path": "journals/correspondence_form.php",
+      "type": "PHP",
+      "purpose": "Назначает стабильный ключ correspondence общей форме создания и изменения переписки.",
+      "size_bytes": 87,
+      "sha256": "cb94b903803b505ba50df1019bb09babebb91df21688bbceb10ca6eefa284dc4",
+      "symbols": []
+    },
+    {
+      "path": "journals/correspondence_list.php",
+      "type": "PHP",
+      "purpose": "Реестр переписки: поиск и фильтры, пагинация, печать, вложения и защищённое удаление редактором.",
+      "size_bytes": 7968,
+      "sha256": "a62d6bfffc152ada0bfdf9bdee1a114d32507334485db1f1be9b526e79c249f9",
+      "symbols": []
+    },
+    {
+      "path": "journals/download.php",
+      "type": "PHP",
+      "purpose": "Выдаёт конкретное вложение активного или архивного документа после проверки родителя и приватного пути.",
+      "size_bytes": 3121,
+      "sha256": "dda87262227449dd9011745e76e4ee5dbecad598c6837ce928d6fe411b7c6af5",
+      "symbols": []
+    },
+    {
+      "path": "journals/incoming_dtszn_form.php",
+      "type": "PHP",
+      "purpose": "Назначает стабильный ключ incoming_dtszn общей форме создания и изменения дополнительных входящих.",
+      "size_bytes": 87,
+      "sha256": "5c76a7883047988e3158fd94ef12516d81bbd67d34dbac7131ac74c1a555744a",
+      "symbols": []
+    },
+    {
+      "path": "journals/incoming_dtszn_list.php",
+      "type": "PHP",
+      "purpose": "Реестр дополнительных входящих: поиск и фильтры, пагинация, печать, вложения и защищённое удаление редактором.",
+      "size_bytes": 12128,
+      "sha256": "c0ed1a771aa308c4ebedc244f40cb2f633f3b9f319f213316d76d10fa0834885",
+      "symbols": []
+    },
+    {
+      "path": "journals/incoming_form.php",
+      "type": "PHP",
+      "purpose": "Назначает стабильный ключ incoming общей форме создания и изменения входящих документов.",
+      "size_bytes": 81,
+      "sha256": "26812e06832da47c409a217f0748c06f3b1367fd6f900b950aecb335d18cfdfe",
+      "symbols": []
+    },
+    {
+      "path": "journals/incoming_list.php",
+      "type": "PHP",
+      "purpose": "Реестр входящих документов: поиск и фильтры, пагинация, печать, вложения и защищённое удаление редактором.",
+      "size_bytes": 11887,
+      "sha256": "fc873540141f441dfcb2aa389263cad639c1af16fff91e363f4e509d84b3abc0",
+      "symbols": []
+    },
+    {
+      "path": "journals/internal_form.php",
+      "type": "PHP",
+      "purpose": "Назначает стабильный ключ internal общей форме создания и изменения внутренних документов.",
+      "size_bytes": 81,
+      "sha256": "84507c97732959a7d09b6e4830c82d566ce90f09b9ed05182c05dfa93930c0f8",
+      "symbols": []
+    },
+    {
+      "path": "journals/internal_list.php",
+      "type": "PHP",
+      "purpose": "Реестр внутренних документов: поиск и фильтры, пагинация, печать, вложения и защищённое удаление редактором.",
+      "size_bytes": 9691,
+      "sha256": "b4ee6caeb032f1c5c645a2258e2a81abc52228f91cd9a1558bf4bcf4ce2190ba",
+      "symbols": []
+    },
+    {
+      "path": "journals/journalsincoming_form.php",
+      "type": "PHP",
+      "purpose": "Совместимый старый адрес формы: делегирует incoming_form.php без отдельной логики сохранения.",
+      "size_bytes": 46,
+      "sha256": "d2f2683668cbb75c9fb134dbdf07b4d39db486591019d9f99373aaa869ea4c8e",
+      "symbols": []
+    },
+    {
+      "path": "journals/orders_form.php",
+      "type": "PHP",
+      "purpose": "Назначает стабильный ключ orders общей форме создания и изменения приказов.",
+      "size_bytes": 79,
+      "sha256": "e87c7aeb573803635fc178c2a7dd95a2e7238c3416c84078bfec281b97c2ea41",
+      "symbols": []
+    },
+    {
+      "path": "journals/orders_list.php",
+      "type": "PHP",
+      "purpose": "Реестр приказов: поиск и фильтры, пагинация, печать, вложения и защищённое удаление редактором.",
+      "size_bytes": 7540,
+      "sha256": "5b25902f2494fffb708edd04c568f06ef3190cacc3e6c78dde75a3b2da35cbd8",
+      "symbols": []
+    },
+    {
+      "path": "journals/outgoing_form.php",
+      "type": "PHP",
+      "purpose": "Назначает стабильный ключ outgoing общей форме создания и изменения исходящих документов.",
+      "size_bytes": 81,
+      "sha256": "d11d78b6719345107e0ce099ea5a67ce2e6eaca2541067f7bfd18a5de830bb38",
+      "symbols": []
+    },
+    {
+      "path": "journals/outgoing_list.php",
+      "type": "PHP",
+      "purpose": "Реестр исходящих документов: поиск и фильтры, пагинация, печать, вложения и защищённое удаление редактором.",
+      "size_bytes": 8085,
+      "sha256": "c0d38c35cfd14d9aed340b97d221316317bd533f65592c92cbd2113ddc5d74e8",
+      "symbols": []
+    },
+    {
+      "path": "js/attribution.js",
+      "type": "JS",
+      "purpose": "Поддерживает обязательное указание автора в браузерном интерфейсе.",
+      "size_bytes": 6853,
+      "sha256": "7177823ac82e7fb3974c8f9c70f98c388e5e7165b970ffab2f927c9386cf2bd9",
+      "symbols": []
+    },
+    {
+      "path": "js/calendar.js",
+      "type": "JS",
+      "purpose": "Календарная сетка и личные задачи: загрузка месяца, диалог, revision, ожидание запросов и обработка конфликтов.",
+      "size_bytes": 18543,
+      "sha256": "b3a997ee1b0a93a3a9a345173ebd5d1505878789a2bcc3110c9cb1dfd0c2cee1",
+      "symbols": []
+    },
+    {
+      "path": "js/dashboard.js",
+      "type": "JS",
+      "purpose": "Анимирует статистику с точными значениями при печати и reduced-motion; ограничивает диапазон промежуточного счётчика.",
+      "size_bytes": 1592,
+      "sha256": "6845d768d83f1ff938d4c577a1e2865977a1a104543f17ba0844924607298cc0",
+      "symbols": []
+    },
+    {
+      "path": "js/date-mask.js",
+      "type": "JS",
+      "purpose": "Совместимый пустой модуль: сохраняет нативный календарный ввод и ISO-отправку дат.",
+      "size_bytes": 83,
+      "sha256": "5483b9946fa893cc45c4f7b1708ca1d71303b1a60455377ddea5be78a155366e",
+      "symbols": []
+    },
+    {
+      "path": "js/file-upload.js",
+      "type": "JS",
+      "purpose": "Синхронизирует drag/drop и input.files, лимиты пакета, список и удаление ещё не загруженных файлов.",
+      "size_bytes": 2621,
+      "sha256": "aaec3288862b6adb540a9d023dcae92e0725a4d0127f414aef11050f302ae3b8",
+      "symbols": []
+    },
+    {
+      "path": "js/installer.js",
+      "type": "JS",
+      "purpose": "Фокус ошибок, показ пароля и защита кнопки финальной установки от повторной отправки.",
+      "size_bytes": 3710,
+      "sha256": "08036e5b855ed1ed492e5621691d143229179f23eb0c433cc3a33030474576dc",
+      "symbols": []
+    },
+    {
+      "path": "js/modal.js",
+      "type": "JS",
+      "purpose": "Класс Modal и вспомогательные модальные окна быстрого добавления; работает с разметкой .modal.",
+      "size_bytes": 9203,
+      "sha256": "7d1777f77be8f586e6f2184c8b90db0b05c2c1fa5fc6481dfbd50c7d943b78bc",
+      "symbols": []
+    },
+    {
+      "path": "login.php",
+      "type": "PHP",
+      "purpose": "Вход по логину и паролю, ограничение попыток и новый токен сессии; отдельный вход по ролям синтетической демонстрации.",
+      "size_bytes": 10339,
+      "sha256": "4f8e99c4ee88b8e7955d54fb3563da9f71dff2f5b442139d67bfae785bf475fc",
+      "symbols": []
+    },
+    {
+      "path": "logout.php",
+      "type": "PHP",
+      "purpose": "Завершает пользовательскую сессию через защищённый запрос.",
+      "size_bytes": 971,
+      "sha256": "f28e5dd6314d469acc64844ed3bb557baddc87af9c8653f212159f4a09f5ce8a",
+      "symbols": []
+    },
+    {
+      "path": "migrations/schema.sql",
+      "type": "SQL",
+      "purpose": "Пустая MySQL8/InnoDB-схема:25 таблиц, индексы и внешние ключи без пользователей и рабочих данных.",
+      "size_bytes": 19728,
+      "sha256": "8b8618881eede11c7b770ae25aeb98d67e766ac70f91ac1ca7bd73be3e16993c",
+      "symbols": []
+    },
+    {
+      "path": "migrations/universal.php",
+      "type": "PHP",
+      "purpose": "Добавляет отсутствующие архивы и признак завершения статуса, однократно заполняет нейтральные настройки существующей установки.",
+      "size_bytes": 2499,
+      "sha256": "7590efbb4a75343bc42c8c7b45a004b0a4b35e79f644330564faa674f1e8893c",
+      "symbols": [
+        "migrateUniversalInstallation"
+      ]
+    },
+    {
+      "path": "resources/.htaccess",
+      "type": "TEXT",
+      "purpose": "Запрещает прямое HTTP-чтение служебных ресурсов подписи Apache.",
+      "size_bytes": 20,
+      "sha256": "feee35c918f64764d1879889df1b6f30de0fb58735bb3d9dd0d94d13f88ac675",
+      "symbols": []
+    },
+    {
+      "path": "resources/attribution-public.pem",
+      "type": "PEM",
+      "purpose": "Открытый RSA-ключ проверки выпуска; не является закрытым ключом подписи.",
+      "size_bytes": 625,
+      "sha256": "72214f57e80e000dba510e1d367d4d61e9d377827b71035688138bbe1cf32e57",
+      "symbols": []
+    },
+    {
+      "path": "resources/attribution.json",
+      "type": "JSON",
+      "purpose": "Манифест авторства и SHA-256 защищённых файлов приложения.",
+      "size_bytes": 9037,
+      "sha256": "2456df9f20cfb65561afdfa65ed9a784e5948ae7d22a9f6b26442a16551220d6",
+      "symbols": []
+    },
+    {
+      "path": "resources/attribution.sig",
+      "type": "SIG",
+      "purpose": "RSA-подпись манифеста авторства, проверяемая открытым ключом.",
+      "size_bytes": 513,
+      "sha256": "c9266f3a22e30d9befd2063a827ce8cd08977093a87a35eb97ed9a2477686454",
+      "symbols": []
+    },
+    {
+      "path": "screenshots/0.2.0/manifest.json",
+      "type": "JSON",
+      "purpose": "Реестр пяти реальных снимков версии0.2.0: состояния, роли, размеры, происхождение и SHA-256.",
+      "size_bytes": 3518,
+      "sha256": "14072325aae0b284216ce34287baa17568268904d521da8ac8a86ab041c9e6b2",
+      "symbols": []
+    },
+    {
+      "path": "screenshots/0.2.0/sdocrm-installer-desktop.jpg",
+      "type": "JPG",
+      "purpose": "Реальный снимок интерфейса: sdocrm installer desktop.",
+      "size_bytes": 89629,
+      "sha256": "f856dd9b0c0bada0f8c3dfdd73b1ad2848ba9f95eea7120b250d01f3377622cc",
+      "symbols": []
+    },
+    {
+      "path": "screenshots/0.2.0/sdocrm-installer-mobile.jpg",
+      "type": "JPG",
+      "purpose": "Реальный снимок интерфейса: sdocrm installer mobile.",
+      "size_bytes": 53527,
+      "sha256": "95b6a7700a2af004ecb062324b2af671c9bd6cdc58268190dc82323445d0fde2",
+      "symbols": []
+    },
+    {
+      "path": "screenshots/0.2.0/sdocrm-public-demo-dashboard.jpg",
+      "type": "JPG",
+      "purpose": "Реальный снимок интерфейса: sdocrm public demo dashboard.",
+      "size_bytes": 233979,
+      "sha256": "909af70d7dfedd5572eb8832fe3866b54295d35896f5647a5c9de9f0d5e105f9",
+      "symbols": []
+    },
+    {
+      "path": "screenshots/0.2.0/sdocrm-public-demo-login.jpg",
+      "type": "JPG",
+      "purpose": "Реальный снимок интерфейса: sdocrm public demo login.",
+      "size_bytes": 81399,
+      "sha256": "41d7950b508c4fef7abc443b1ec9e0f1ba8ab14ea39f290c3490817d41e264fb",
+      "symbols": []
+    },
+    {
+      "path": "screenshots/0.2.0/sdocrm-public-demo-mobile.jpg",
+      "type": "JPG",
+      "purpose": "Реальный снимок интерфейса: sdocrm public demo mobile.",
+      "size_bytes": 64000,
+      "sha256": "b26e66e302811d39fa4085eb541c51fa15ff0410779d41973b29ccd68d468db9",
+      "symbols": []
+    },
+    {
+      "path": "script.js",
+      "type": "JS",
+      "purpose": "Управляет мобильной навигацией, фокусом, закрытием окон и прокручиваемыми таблицами.",
+      "size_bytes": 5262,
+      "sha256": "109748a5ebbf25f394531d51374e8dc056347821e9a0a1f595176c52050d50a1",
+      "symbols": []
+    },
+    {
+      "path": "style.css",
+      "type": "CSS",
+      "purpose": "Общее адаптивное оформление рабочего стола, журналов, форм, администрирования и печати.",
+      "size_bytes": 46638,
+      "sha256": "ad5bcdf550c7938b52a96882ea31f5b1a25be7fa86837a8244dcff924df52dab",
+      "symbols": []
+    },
+    {
+      "path": "tests/attribution-files.py",
+      "type": "PY",
+      "purpose": "В одноразовых копиях проверяет отказ при удалении, изменении, подмене подписи/ключа, symlink и hardlink защищённых файлов.",
+      "size_bytes": 2888,
+      "sha256": "c7c282855b428385e84310cd8969fec100261534abd9a6b50af1af34d31ef36a",
+      "symbols": []
+    },
+    {
+      "path": "tests/attribution.php",
+      "type": "PHP",
+      "purpose": "Проверяет RSA-подпись, защищённые файлы и серверную границу обязательного авторства.",
+      "size_bytes": 1974,
+      "sha256": "9bff3ea6332126c3064745d2c5df52563317ad26e5cd752b0671ad788197cb79",
+      "symbols": []
+    },
+    {
+      "path": "tests/dashboard.cjs",
+      "type": "CJS",
+      "purpose": "Node-тест статистики: печать точных значений, отмена анимации, reduced-motion и отрицательный RAF timestamp.",
+      "size_bytes": 1880,
+      "sha256": "17bbf0b71a2a480658278be9249947b5c10452bab30ec20d2ce553e3c993bb68",
+      "symbols": []
+    },
+    {
+      "path": "tests/documentation.py",
+      "type": "PY",
+      "purpose": "Проверяет локальные ссылки/якоря, HTML-таблицы, SVG, снимки и SHA-256 неизменённых подписанных исходников.",
+      "size_bytes": 3620,
+      "sha256": "66058ba9e5409011f007ce00436ae406bb15ffd133fed004e1ac8324c1cd96fb",
+      "symbols": []
+    }
+  ]
+}

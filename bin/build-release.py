@@ -6,8 +6,8 @@ production configuration, database or uploaded documents belong in a release.
 import argparse,hashlib,json,re,stat,subprocess,zipfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
-ROOT_FILES={'.gitignore','.gitattributes','.htaccess','.user.ini','VERSION','LICENSE','NOTICE','README.md','INSTALL.html','archive.php','auth.php','backup_db.php','backup_files.php','db.php','download-release.php','footer.php','functions.php','header.php','helpers.php','index.php','install.php','login.php','logout.php','script.js','style.css'}
-SOURCE_DIRS={'admin','api','bin','config','css','docs','includes','journals','js','resources','tests','deploy'}
+ROOT_FILES={'.gitignore','.gitattributes','.htaccess','.user.ini','VERSION','LICENSE','NOTICE','README.md','CHANGELOG.md','INSTALL.html','archive.php','auth.php','backup_db.php','backup_files.php','db.php','download-release.php','footer.php','functions.php','header.php','helpers.php','index.php','install.php','login.php','logout.php','script.js','style.css'}
+SOURCE_DIRS={'admin','api','bin','config','css','docs','includes','journals','js','resources','tests','deploy','screenshots','.github'}
 SKIP_PARTS={'.git','node_modules','vendor','__pycache__','dist','outputs','storage','logs','uploads','backups','test-results','.auth'}
 PRIVATE_PATHS={'config/database.php','config/install.pointer.json','config/install.lock','config/install-state.json'}
 PUBLIC_RESOURCES={'resources/.htaccess','resources/attribution.json','resources/attribution.sig','resources/attribution-public.pem'}
@@ -40,7 +40,10 @@ def collect(root):
     return result
 
 def hosting(rel):
-    return rel not in {'.gitignore','.gitattributes'} and rel.split('/')[0] not in {'tests'} and not (rel.startswith('bin/') and rel not in {'bin/install.php','bin/migrate.php','bin/check.php','bin/seed-demo.php'})
+    if rel in {'.gitignore','.gitattributes','CHANGELOG.md'} or rel.split('/')[0] in {'tests','screenshots','.github','deploy'}:return False
+    if rel.startswith('docs/'):
+        return rel in {'docs/INSTALL.md','docs/OPERATIONS.md','docs/ATTRIBUTION.md','docs/DEMO.md','docs/ROADMAP.md','docs/RELEASE-0.2.0.md','docs/RELEASE.md','docs/HOSTING-README.md'}
+    return not (rel.startswith('bin/') and rel not in {'bin/install.php','bin/migrate.php','bin/check.php','bin/seed-demo.php'})
 
 def build(root,output,php='php'):
     files=collect(root);version=(root/'VERSION').read_text().strip()
@@ -52,6 +55,10 @@ def build(root,output,php='php'):
     output.mkdir(parents=True,exist_ok=True);archives=[]
     for variant in ['source','hosting']:
         chosen={n:b for n,b in files.items() if variant=='source' or hosting(n)}
+        if variant=='hosting':
+            readme=files['docs/HOSTING-README.md'].decode('utf-8').replace('(../INSTALL.html)','(INSTALL.html)')
+            for document in ['INSTALL.md','OPERATIONS.md','ATTRIBUTION.md']:readme=readme.replace('('+document+')','(docs/'+document+')')
+            chosen['README.md']=readme.encode('utf-8')
         manifest={'product':'SDOCRM','version':version,'variant':variant,'layout':'domain-root','files':[{'path':n,'bytes':len(b),'sha256':hashlib.sha256(b).hexdigest()} for n,b in chosen.items()]}
         chosen['RELEASE-MANIFEST.json']=(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n').encode()
         archive=output/f'SDOCRM-{version}-{variant}.zip'

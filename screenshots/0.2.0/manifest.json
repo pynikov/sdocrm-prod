@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "product": "SDOCRM",
+  "product_version": "0.2.0",
+  "documentation_baseline_commit": "a6e52b3",
+  "privacy": "Only public synthetic demonstration or pre-installation screens. No private workspace captures.",
+  "images": [
+    {
+      "file": "sdocrm-public-demo-login.jpg",
+      "title": "Вход в публичную демонстрацию",
+      "role": "Без входа",
+      "state": "Выбор одной из трёх ролей; пустые поля обычного входа",
+      "surface": "public-demo",
+      "width": 1897,
+      "height": 1276,
+      "sha256": "41d7950b508c4fef7abc443b1ec9e0f1ba8ab14ea39f290c3490817d41e264fb",
+      "capture_date": "2026-11-08",
+      "product_version": "0.2.0",
+      "data": "synthetic",
+      "source": "Microsoft Edge; original screenshot, not retouched"
+    },
+    {
+      "file": "sdocrm-public-demo-mobile.jpg",
+      "title": "Вход в публичную демонстрацию · телефон",
+      "role": "Без входа",
+      "state": "Карточки ролей в одну колонку; полный экран входа",
+      "surface": "public-demo",
+      "width": 375,
+      "height": 1656,
+      "sha256": "b26e66e302811d39fa4085eb541c51fa15ff0410779d41973b29ccd68d468db9",
+      "capture_date": "2026-11-08",
+      "product_version": "0.2.0",
+      "data": "synthetic",
+      "source": "Microsoft Edge; original screenshot, not retouched"
+    },
+    {
+      "file": "sdocrm-public-demo-dashboard.jpg",
+      "title": "Главная · учебные документы",
+      "role": "Администратор (демонстрация)",
+      "state": "Заполненная панель, 2026 год; календарь и синтетические документы; изменения отключены",
+      "surface": "public-demo",
+      "width": 1897,
+      "height": 1900,
+      "sha256": "909af70d7dfedd5572eb8832fe3866b54295d35896f5647a5c9de9f0d5e105f9",
+      "capture_date": "2026-11-08",
+      "product_version": "0.2.0",
+      "data": "synthetic",
+      "source": "Microsoft Edge; original screenshot, not retouched"
+    },
+    {
+      "file": "sdocrm-installer-desktop.jpg",
+      "title": "Установка · приветствие",
+      "role": "Установщик, до создания администратора",
+      "state": "Первый шаг мастера; установка ещё не выполнена",
+      "surface": "installer",
+      "width": 1912,
+      "height": 901,
+      "sha256": "f856dd9b0c0bada0f8c3dfdd73b1ad2848ba9f95eea7120b250d01f3377622cc",
+      "capture_date": "2026-11-08",
+      "product_version": "0.2.0",
+      "data": "pre-installation",
+      "source": "Microsoft Edge; original screenshot, not retouched"
+    },
+    {
+      "file": "sdocrm-installer-mobile.jpg",
+      "title": "Установка · приветствие · телефон",
+      "role": "Установщик, до создания администратора",
+      "state": "Первый шаг мастера в узком окне; установка ещё не выполнена",
+      "surface": "installer",
+      "width": 375,
+      "height": 1183,
+      "sha256": "95b6a7700a2af004ecb062324b2af671c9bd6cdc58268190dc82323445d0fde2",
+      "capture_date": "2026-11-08",
+      "product_version": "0.2.0",
+      "data": "pre-installation",
+      "source": "Microsoft Edge; original screenshot, not retouched"
+    }
+  ]
+}

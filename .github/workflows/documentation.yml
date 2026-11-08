@@ -1,0 +1,40 @@
+name: Documentation and signed-source checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  documentation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962
+        with:
+          php-version: '8.3'
+          extensions: openssl, dom
+          coverage: none
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - name: Documentation links, images and signed bytes
+        run: python3 tests/documentation.py
+      - name: Exact catalog and repository inventory
+        run: python3 bin/docs-inventory.py --check
+      - name: PHP syntax
+        run: find . -type f -name '*.php' -not -path './.git/*' -print0 | xargs -0 -n1 php -l
+      - name: Attribution HTML and file-tampering tests
+        run: |
+          php tests/attribution.php
+          python3 tests/attribution-files.py
+      - name: Dashboard progressive enhancement
+        run: node tests/dashboard.cjs
+      - name: Verify deterministic future distributions without publishing
+        run: |
+          python3 bin/build-release.py --output "$RUNNER_TEMP/sdo-build-a"
+          python3 bin/build-release.py --output "$RUNNER_TEMP/sdo-build-b"
+          cmp "$RUNNER_TEMP/sdo-build-a/SDOCRM-$(tr -d '\r\n' < VERSION)-SHA256SUMS.txt" "$RUNNER_TEMP/sdo-build-b/SDOCRM-$(tr -d '\r\n' < VERSION)-SHA256SUMS.txt"
