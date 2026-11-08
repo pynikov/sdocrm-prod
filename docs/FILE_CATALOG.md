@@ -1,6 +1,6 @@
 # Полный каталог файлов SDOCRM 0.2.0
 
-**Файлы: 169. Каталоги: 20.** Каждый файл перечислен один раз; раскройте нужную папку.
+**Файлы: 175. Каталоги: 21.** Каждый файл перечислен один раз; раскройте нужную папку.
 
 [Структура](STRUCTURE.md) · [Машинный реестр](REPOSITORY_INVENTORY.json) · [Документация](INDEX.md)
 
@@ -167,6 +167,20 @@
 <tr><td><a href="../docs/assets/structure.svg"><code>docs/assets/structure.svg</code></a></td><td>Векторная схема «Устройство репозитория» для документации.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/technologies.svg"><code>docs/assets/technologies.svg</code></a></td><td>Векторная схема «Технологии приложения и разработки» для документации.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/workflow.svg"><code>docs/assets/workflow.svg</code></a></td><td>Векторная схема «Рабочий путь документа» для документации.</td><td>SVG</td></tr>
+</tbody></table>
+
+</details>
+
+<details>
+<summary><strong>docs/assets/mobile/</strong> — 6 файлов</summary>
+
+<table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th><th align="left">Тип</th></tr></thead><tbody>
+<tr><td><a href="../docs/assets/mobile/data-overview.svg"><code>docs/assets/mobile/data-overview.svg</code></a></td><td>Вертикальная мобильная SVG-схема: 25 таблиц и связи служебных данных с журналами и архивами. Выбирается через picture/media в README.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/mobile/product.svg"><code>docs/assets/mobile/product.svg</code></a></td><td>Вертикальная мобильная SVG-схема: назначение продукта и семь журналов. Выбирается через picture/media в README.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/mobile/server.svg"><code>docs/assets/mobile/server.svg</code></a></td><td>Вертикальная мобильная SVG-схема: браузер, PHP, MySQL и приватное хранилище. Выбирается через picture/media в README.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/mobile/structure.svg"><code>docs/assets/mobile/structure.svg</code></a></td><td>Вертикальная мобильная SVG-схема: папки и слои исходников. Выбирается через picture/media в README.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/mobile/technologies.svg"><code>docs/assets/mobile/technologies.svg</code></a></td><td>Вертикальная мобильная SVG-схема: технологический стек с локальными оригинальными логотипами Devicon. Выбирается через picture/media в README.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/mobile/workflow.svg"><code>docs/assets/mobile/workflow.svg</code></a></td><td>Вертикальная мобильная SVG-схема: путь документа от справочников до архива. Выбирается через picture/media в README.</td><td>SVG</td></tr>
 </tbody></table>
 
 </details>

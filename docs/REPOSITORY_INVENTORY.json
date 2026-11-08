@@ -9,8 +9,8 @@
     "docs/STRUCTURE.md"
   ],
   "counts": {
-    "files": 169,
-    "directories_excluding_root": 20,
+    "files": 175,
+    "directories_excluding_root": 21,
     "types": {
       "CJS": 1,
       "CSS": 4,
@@ -26,7 +26,7 @@
       "PY": 4,
       "SIG": 1,
       "SQL": 1,
-      "SVG": 26,
+      "SVG": 32,
       "TEXT": 9,
       "TXT": 1,
       "YML": 1
@@ -38,8 +38,8 @@
       "purpose": "Корневые страницы, запуск приложения, стили и документы продукта.",
       "direct_files": 26,
       "direct_directories": 15,
-      "recursive_files": 169,
-      "recursive_directories": 20
+      "recursive_files": 175,
+      "recursive_directories": 21
     },
     {
       "path": ".github",
@@ -110,16 +110,24 @@
       "purpose": "Пользовательские и технические руководства, схемы и каталоги продукта.",
       "direct_files": 23,
       "direct_directories": 1,
-      "recursive_files": 53,
-      "recursive_directories": 3
+      "recursive_files": 59,
+      "recursive_directories": 4
     },
     {
       "path": "docs/assets",
       "purpose": "Иллюстрации и векторные схемы технической документации.",
       "direct_files": 7,
-      "direct_directories": 2,
-      "recursive_files": 30,
-      "recursive_directories": 2
+      "direct_directories": 3,
+      "recursive_files": 36,
+      "recursive_directories": 3
+    },
+    {
+      "path": "docs/assets/mobile",
+      "purpose": "Шесть самостоятельных вертикальных SVG-схем для узкого экрана README.",
+      "direct_files": 6,
+      "direct_directories": 0,
+      "recursive_files": 6,
+      "recursive_directories": 0
     },
     {
       "path": "docs/assets/technology-logos",
@@ -279,8 +287,8 @@
       "path": "README.md",
       "type": "MD",
       "purpose": "Обзор документооборота, основных сценариев, семи журналов, демонстрации и установки.",
-      "size_bytes": 38007,
-      "sha256": "aa7832f4466e3d50e09e0a6da0578340fd7c66fc3763eee4cc11a671df2c35bd",
+      "size_bytes": 38578,
+      "sha256": "93ce4530dc89f99bd43ac1358ad3d73bc16c1acde24d79c35d6a3ad7ac40c4af",
       "symbols": []
     },
     {
@@ -485,8 +493,8 @@
       "path": "bin/docs-inventory.py",
       "type": "PY",
       "purpose": "Пересчитывает полный каталог файлов, каталоги папок и SHA-256 реестр; --check проверяет воспроизводимость документов.",
-      "size_bytes": 38046,
-      "sha256": "9561082cfb8d754ed4b36b91c7bbbb03b25b42c261ff76cacb282f425547668b",
+      "size_bytes": 39008,
+      "sha256": "21334bb2a1030e066fdfce676d06a8dcd65b90a2e4bc4c2f891232050f846f54",
       "symbols": []
     },
     {
@@ -733,16 +741,16 @@
       "path": "docs/THIRD_PARTY_GRAPHICS.md",
       "type": "MD",
       "purpose": "Происхождение оригинальных логотипов технологий, лицензия Devicon и ссылки на сохранённые источники.",
-      "size_bytes": 1145,
-      "sha256": "dc56bc78b65b41ab16ce4e12a892a07534b1bd336e727e16afaf7472e44733eb",
+      "size_bytes": 1659,
+      "sha256": "e6151036227b85275bc3719eb09a04b4443546b60a62e9286ce13d97a62e28d0",
       "symbols": []
     },
     {
       "path": "docs/UI_MAP.md",
       "type": "MD",
       "purpose": "Карта экранов, действий и переходов рабочего интерфейса и установки.",
-      "size_bytes": 11053,
-      "sha256": "316f70d6b5710def55c5b9da506fa0109833dfc938a50961f6bb9b56c8eabee9",
+      "size_bytes": 11147,
+      "sha256": "c2e1aec43da42e1f98abaf09263e37817b128b48055680e785a430d77e98eb7c",
       "symbols": []
     },
     {
@@ -759,6 +767,54 @@
       "purpose": "Векторная схема «Обзор модели данных» для документации.",
       "size_bytes": 3498,
       "sha256": "7680c1c6babe1ce477cad534416e375d3cf6b64618f6487d514aae133a0b3fad",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/mobile/data-overview.svg",
+      "type": "SVG",
+      "purpose": "Вертикальная мобильная SVG-схема: 25 таблиц и связи служебных данных с журналами и архивами. Выбирается через picture/media в README.",
+      "size_bytes": 2953,
+      "sha256": "f26032f8c66e62c2c673de0b77656e52d9ff835507b46fc8eca675fa351c0793",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/mobile/product.svg",
+      "type": "SVG",
+      "purpose": "Вертикальная мобильная SVG-схема: назначение продукта и семь журналов. Выбирается через picture/media в README.",
+      "size_bytes": 3221,
+      "sha256": "01125c8c39ad4193a487ea86dd41abf832265788ce7d3ae4d4fc1b5e64860b7a",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/mobile/server.svg",
+      "type": "SVG",
+      "purpose": "Вертикальная мобильная SVG-схема: браузер, PHP, MySQL и приватное хранилище. Выбирается через picture/media в README.",
+      "size_bytes": 3078,
+      "sha256": "7fb1e79cb50e23726c7228a825b1fd00ef6abeac33881b3bbae601c0e9e54a11",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/mobile/structure.svg",
+      "type": "SVG",
+      "purpose": "Вертикальная мобильная SVG-схема: папки и слои исходников. Выбирается через picture/media в README.",
+      "size_bytes": 2735,
+      "sha256": "5ca3fae6ebe144c1151eed3c8f4359ddb8e1a72d6dc61ea0b44adc5dbcb851c6",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/mobile/technologies.svg",
+      "type": "SVG",
+      "purpose": "Вертикальная мобильная SVG-схема: технологический стек с локальными оригинальными логотипами Devicon. Выбирается через picture/media в README.",
+      "size_bytes": 226536,
+      "sha256": "9020219524135708a54c1c7366d19a65f6d32a6b976cd9f26d4c36059b4e6283",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/mobile/workflow.svg",
+      "type": "SVG",
+      "purpose": "Вертикальная мобильная SVG-схема: путь документа от справочников до архива. Выбирается через picture/media в README.",
+      "size_bytes": 2902,
+      "sha256": "e904e05a33d3ec143788e71da7e9b70e1b9e28195d2513c65fd00cf8f153216e",
       "symbols": []
     },
     {
@@ -1758,8 +1814,8 @@
       "path": "tests/documentation.py",
       "type": "PY",
       "purpose": "Проверяет локальные ссылки/якоря, HTML-таблицы, SVG, снимки и SHA-256 неизменённых подписанных исходников.",
-      "size_bytes": 3620,
-      "sha256": "66058ba9e5409011f007ce00436ae406bb15ffd133fed004e1ac8324c1cd96fb",
+      "size_bytes": 4207,
+      "sha256": "b527d65f8ba9a0da70f251c8157c88b68a7436785d50c2e710c77978c96bb111",
       "symbols": []
     }
   ]

@@ -27,7 +27,7 @@
 
 **Рабочий путь:** справочники → регистрация → вложения и версии → исполнение → архив. Каждая компания устанавливает свою копию с отдельной базой и хранилищем. Названия программы, организации, журналов и меню меняются в настройках.
 
-<p align="center"><a href="docs/assets/workflow.svg"><img src="docs/assets/workflow.svg" width="1000" alt="Последовательность работы с документом"></a></p><table width="100%"><thead><tr><th align="left" width="250">Направление</th><th align="left" width="750">Что делает пользователь</th></tr></thead><tbody>
+<p align="center"><a href="docs/assets/workflow.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/workflow.svg"><img src="docs/assets/workflow.svg" width="1000" alt="Последовательность работы с документом"></picture></a></p><table width="100%"><thead><tr><th align="left" width="250">Направление</th><th align="left" width="750">Что делает пользователь</th></tr></thead><tbody>
 <tr><td>Регистрация</td><td>Выбирает журнал, номер и год, заполняет даты, содержание и сведения отправителя. Номер проверяется также по архиву.</td></tr>
 <tr><td>Работа с документом</td><td>Указывает исполнителя, срок, статус и отметку исполнения в журналах, где предусмотрены эти поля.</td></tr>
 <tr><td>Вложения</td><td>Прикладывает разрешённые файлы и скачивает доступные версии; одинаковое имя не заменяет прежнюю версию.</td></tr>
@@ -136,8 +136,8 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 ## 🧭 Архитектура
 
-<p align="center"><a href="docs/assets/product.svg"><img src="docs/assets/product.svg" width="1000" alt="Пользователи и модули SDOCRM"></a></p>
-<p align="center"><a href="docs/assets/server.svg"><img src="docs/assets/server.svg" width="1000" alt="Браузер, веб-сервер, PHP-FPM, MySQL и приватное хранилище"></a></p>
+<p align="center"><a href="docs/assets/product.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/product.svg"><img src="docs/assets/product.svg" width="1000" alt="Пользователи и модули SDOCRM"></picture></a></p>
+<p align="center"><a href="docs/assets/server.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/server.svg"><img src="docs/assets/server.svg" width="1000" alt="Браузер, веб-сервер, PHP-FPM, MySQL и приватное хранилище"></picture></a></p>
 Приложение отдаёт HTML с сервера; JavaScript улучшает навигацию, календарь, загрузки и графики. В схеме Nginx PHP выполняется через FastCGI/PHP-FPM. Apache — отдельный вариант с собственными правилами. Рабочие данные находятся в MySQL и приватных файлах; внешние API и штатный фоновой демон для работы приложения не требуются.
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
@@ -148,7 +148,7 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 ## 📂 Структура репозитория
 
-<p align="center"><a href="docs/assets/structure.svg"><img src="docs/assets/structure.svg" width="1000" alt="Группы каталогов репозитория SDOCRM"></a></p>
+<p align="center"><a href="docs/assets/structure.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/structure.svg"><img src="docs/assets/structure.svg" width="1000" alt="Группы каталогов репозитория SDOCRM"></picture></a></p>
 <table width="100%"><thead><tr><th align="left" width="250">Группа</th><th align="left" width="750">Назначение</th></tr></thead><tbody>
 <tr><td><code>admin / journals / api</code></td><td>Административные страницы, семь журналов и браузерные обработчики.</td></tr>
 <tr><td><code>includes / config</code></td><td>Общая логика и примеры подключения. Реальный конфиг исключён из Git.</td></tr>
@@ -345,7 +345,7 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 ## 🧰 Технологии
 
-<p align="center"><a href="docs/assets/technologies.svg"><img src="docs/assets/technologies.svg" width="1000" alt="12 локальных логотипов технологий приложения и разработки"></a></p><table width="100%"><thead><tr><th align="left" width="250">Компонент</th><th align="left" width="750">Требование и применение</th></tr></thead><tbody>
+<p align="center"><a href="docs/assets/technologies.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/technologies.svg"><img src="docs/assets/technologies.svg" width="1000" alt="12 локальных логотипов технологий приложения и разработки"></picture></a></p><table width="100%"><thead><tr><th align="left" width="250">Компонент</th><th align="left" width="750">Требование и применение</th></tr></thead><tbody>
 <tr><td>PHP / PDO MySQL</td><td>PHP 8.3+; серверные страницы, транзакции, подготовленные запросы.</td></tr>
 <tr><td>MySQL</td><td>8.0, InnoDB, utf8mb4; чистая схема в <code>migrations/schema.sql</code>.</td></tr>
 <tr><td>PHP-расширения</td><td>pdo_mysql, mbstring, zip, fileinfo, openssl, DOM/XML, session, json, filter, hash, ctype; проверяются мастером.</td></tr>
@@ -365,7 +365,7 @@ PHP framework и Composer-зависимости отсутствуют. У те
 
 ## 💾 Модель данных
 
-<p align="center"><a href="docs/assets/data-overview.svg"><img src="docs/assets/data-overview.svg" width="1000" alt="Обзор активных, служебных и архивных таблиц"></a></p>
+<p align="center"><a href="docs/assets/data-overview.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/data-overview.svg"><img src="docs/assets/data-overview.svg" width="1000" alt="Обзор активных, служебных и архивных таблиц"></picture></a></p>
 Чистая схема содержит <strong>25 таблиц: 11 служебных, 7 активных и 7 архивных</strong>. Вложения связаны с документом парой <code>journal + record_id</code>; эта полиморфная связь не является внешним ключом MySQL. Архивные таблицы сохраняют контекст и ID документа; их связи нельзя выдавать за физические FK.
 
 [Все таблицы, столбцы и ключи](docs/DATA_MODEL.md) · [Чистая SQL-схема](migrations/schema.sql). Обзорная картинка показывает группы данных, полный каталог доступен по ссылке.
