@@ -1,4 +1,7 @@
 <?php
+require_once __DIR__ . '/attribution.php';
+SdoAttribution::bootstrap();
+require_once __DIR__ . '/demo.php';
 /** Shared request security. This file must never emit output on a valid request. */
 if (PHP_SAPI !== 'cli' && session_status() === PHP_SESSION_NONE) {
     session_start();
@@ -23,7 +26,7 @@ function requestError(int $status, string $message): void {
         echo json_encode(['success' => false, 'error' => $message, 'message' => $message], JSON_UNESCAPED_UNICODE);
     } else {
         header('Content-Type: text/html; charset=UTF-8');
-        echo '<!doctype html><html lang="ru"><meta charset="UTF-8"><title>Ошибка запроса</title><h1>' . $status . '</h1><p>' . htmlspecialchars($message, ENT_QUOTES, 'UTF-8') . '</p><p><a href="/">На главную</a></p></html>';
+        echo '<!doctype html><html lang="ru"><meta charset="UTF-8"><title>Ошибка запроса</title><h1>' . $status . '</h1><p>' . htmlspecialchars($message, ENT_QUOTES, 'UTF-8') . '</p><p><a href="/">На главную</a></p>' . sdo_attribution_html('error') . '</html>';
     }
     exit;
 }

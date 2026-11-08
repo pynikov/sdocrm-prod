@@ -1,7 +1,9 @@
 <?php
 /** Copy to config/database.php. Credentials and storage belong outside the web root. */
+require_once dirname(__DIR__) . '/includes/install_storage.php';
+$installed = SdoInstallStorage::installedPrivateConfig(dirname(__DIR__));
 $privatePath = getenv('SDO_LOCAL_CONFIG') ?: dirname(__DIR__, 2) . '/documents-private.php';
-$local = is_file($privatePath) ? require $privatePath : [];
+$local = $installed ?? (is_file($privatePath) ? require $privatePath : []);
 if (!is_array($local)) throw new RuntimeException('Invalid private configuration.');
 $read = static function (string $environment, string $key, $default = '') use ($local) {
     $value = getenv($environment);
@@ -65,3 +67,13 @@ $pdo->exec('SET time_zone=' . $pdo->quote(date('P')));
 $SYSTEM_NAME = 'Документооборот';
 $SITE_TITLE = $SYSTEM_NAME;
 $ALLOWED_FILE_TYPES = ['pdf','doc','docx','xls','xlsx','txt','jpg','jpeg','png','gif','zip','rar','odt','ods','rtf'];
+$demoFlag = static function ($value): bool {
+    if (in_array($value, [true, 1, '1'], true)) return true;
+    if (in_array($value, [false, 0, '0', ''], true)) return false;
+    throw new RuntimeException('Invalid demo configuration flag.');
+};
+define('SDO_DEMO_MODE', $demoFlag($read('SDO_DEMO_MODE', 'demo_mode', false)));
+define('SDO_PUBLIC_DEMO', $demoFlag($read('SDO_PUBLIC_DEMO', 'public_demo', false)));
+define('SDO_DEMO_DATABASE', (string)$read('SDO_DEMO_DATABASE', 'demo_database', ''));
+define('SDO_RELEASE_ZIP', (string)$read('SDO_RELEASE_ZIP', 'release_zip', ''));
+define('SDO_RELEASE_SHA256', (string)$read('SDO_RELEASE_SHA256', 'release_sha256', ''));

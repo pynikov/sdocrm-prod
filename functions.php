@@ -1,6 +1,7 @@
 <?php
 require_once __DIR__ . '/helpers.php';
 function logAction($userId, $action, $objectType, $objectId = null, $details = '') {
+    if (function_exists('sdoDemoMode') && sdoDemoMode()) { return; }
     global $pdo;
     $stmt = $pdo->prepare('INSERT INTO audit_log (user_id, username, action, table_name, record_id, new_values, ip_address, user_agent) VALUES (?, ?, ?, ?, ?, ?, ?, ?)');
     $stmt->execute([$userId, $_SESSION['username'] ?? 'Система', $action, $objectType, $objectId,

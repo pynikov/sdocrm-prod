@@ -7,10 +7,10 @@
     <FilesMatch "(^\.|\.(sql|log|bak|ini|old|orig|md|tar|gz|zip|env)$)">
         Require all denied
     </FilesMatch>
-    <FilesMatch "^(db|auth|functions|helpers|header|footer|install|backup_db|backup_files)\.php$">
+    <FilesMatch "^(db|auth|functions|helpers|header|footer|backup_db|backup_files)\.php$">
         Require all denied
     </FilesMatch>
 </Directory>
-<DirectoryMatch "^/srv/documents/(config|includes|bin|migrations|docs|uploads|backups|logs|storage)(/|$)">
+<DirectoryMatch "^/srv/documents/(config|includes|bin|migrations|docs|resources|tests|deploy|uploads|backups|logs|storage)(/|$)">
     Require all denied
 </DirectoryMatch>

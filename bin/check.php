@@ -1,5 +1,7 @@
 <?php
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
+require_once dirname(__DIR__) . '/includes/attribution.php';
+SdoAttribution::bootstrap();
 $checks = ['php_sapi'=>PHP_SAPI, 'runtime_max_file_uploads'=>(int)ini_get('max_file_uploads'), 'runtime_upload_max_filesize'=>ini_get('upload_max_filesize'), 'runtime_post_max_size'=>ini_get('post_max_size'), 'web_pool_note'=>'Verify max_file_uploads >= 30 and upload/post limits in the actual web pool; CLI settings may differ.', 'php_version'=>PHP_VERSION, 'php_supported'=>PHP_VERSION_ID>=80300];
 foreach (['pdo_mysql','mbstring','zip','fileinfo'] as $extension) $checks['extension_'.$extension] = extension_loaded($extension);
 try {

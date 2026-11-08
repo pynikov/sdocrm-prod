@@ -1,5 +1,7 @@
 <?php
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
+require_once dirname(__DIR__) . '/includes/attribution.php';
+SdoAttribution::bootstrap();
 try {
     $config = dirname(__DIR__) . '/config/database.php';
     if (!is_file($config)) throw new RuntimeException('Configure config/database.php first.');

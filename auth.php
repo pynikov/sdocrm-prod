@@ -8,9 +8,11 @@ if (isset($_SESSION['user_id'])) {
     $stmt->execute([(int)$_SESSION['user_id']]);
     $user = $stmt->fetch();
     $token = $_SESSION['session_token'] ?? '';
-    if (!$user || !isset($ROLE_NAMES[$user['role']]) || !is_string($token) || $token === ''
-        || !is_string($user['session_token']) || !hash_equals($user['session_token'], $token)) {
-        unset($_SESSION['user_id'], $_SESSION['session_token'], $_SESSION['username'], $_SESSION['role']);
+    $validSession = $user && isset($ROLE_NAMES[$user['role']]) && (sdoDemoMode()
+        ? sdoDemoSessionValid($user)
+        : (!isset($_SESSION['demo_dataset']) && is_string($token) && $token !== '' && is_string($user['session_token']) && hash_equals($user['session_token'], $token)));
+    if (!$validSession) {
+        unset($_SESSION['user_id'], $_SESSION['session_token'], $_SESSION['username'], $_SESSION['role'], $_SESSION['demo_dataset'], $_SESSION['demo_database']);
         if (isApiRequest()) { requestError(401, 'Сессия завершена. Войдите снова.'); }
         header('Location: ' . $BASE_URL . '/login.php?message=session_conflict');
         exit;
@@ -50,6 +52,7 @@ class ActorAuthorizationException extends RuntimeException {
 }
 /** Fence queued web writes against role/password/session revocation. The shared actor lock lives until commit/rollback. */
 function requireLockedActorRole(PDO $pdo, int $uid, string $minimumRole = 'observer'): void {
+    if (sdoDemoMode()) { throw new ActorAuthorizationException(403, 'Демонстрация доступна только для просмотра.'); }
     if (PHP_SAPI === 'cli') { return; }
     if (!$pdo->inTransaction()) { throw new LogicException('Actor authorization fence requires an active transaction.'); }
     $order = ['observer'=>1, 'editor'=>2, 'admin'=>3];

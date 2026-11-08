@@ -12,6 +12,7 @@ class AuditLogger {
         $this->logFile = (defined('SDO_LOG_DIR') ? SDO_LOG_DIR : __DIR__ . '/../logs') . '/audit.log';
         
         // Создаем директорию для логов если не существует
+        if (function_exists('sdoDemoMode') && sdoDemoMode()) { return; }
         $logDir = dirname($this->logFile);
         if (!is_dir($logDir)) {
             mkdir($logDir, 0755, true);
@@ -21,6 +22,7 @@ class AuditLogger {
     }
     
     public function log($action, $tableName = null, $recordId = null, $oldValues = null, $newValues = null) {
+        if (function_exists('sdoDemoMode') && sdoDemoMode()) { return; }
         $userId = $_SESSION['user_id'] ?? null;
         $username = $_SESSION['username'] ?? 'Гость';
         $ipAddress = $this->getClientIP();

@@ -3,7 +3,31 @@ require_once __DIR__ . '/auth.php';
 require_once __DIR__ . '/functions.php';
 if ($currentUser) { header('Location: ' . $BASE_URL . '/index.php'); exit; }
 $loginError = '';
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST' && sdoDemoMode()) {
+    $retryAfter = sdoDemoReserveLoginAttempt();
+    if ($retryAfter > 0) { header('Retry-After: ' . $retryAfter); requestError(429, 'Слишком много входов в демонстрацию. Повторите через несколько минут.'); }
+    $role = (string)($_POST['demo_role'] ?? '');
+    $account = sdoPublicDemo() ? (sdoDemoAccounts()[$role] ?? null) : null;
+    $username = $account ? $account['username'] : trim((string)($_POST['username'] ?? ''));
+    $password = (string)($_POST['password'] ?? '');
+    $user = false;
+    if ($username !== '' && mb_strlen($username) <= 50 && strlen($password) <= 4096) {
+        $stmt = $pdo->prepare('SELECT id,username,name,role,password FROM users WHERE username=?');
+        $stmt->execute([$username]);
+        $user = $stmt->fetch(PDO::FETCH_ASSOC);
+    }
+    $fixedAccount = $user ? (sdoDemoAccounts()[$user['role']] ?? null) : null;
+    $valid = $fixedAccount && $username === $fixedAccount['username'] &&
+        ($account ? $user['role'] === $role : (strlen($password) <= 4096 && password_verify($password, $user['password'])));
+    if ($valid) {
+        session_regenerate_id(true);
+        $_SESSION = ['user_id'=>(int)$user['id'], 'username'=>$user['username'], 'role'=>$user['role'],
+            'session_token'=>bin2hex(random_bytes(32)), '_csrf'=>bin2hex(random_bytes(32)),
+            'demo_database'=>sdoDemoDatabase(), 'demo_dataset'=>'sdocrm-public-demo-v1'];
+        header('Location: ' . rtrim($BASE_URL, '/') . '/index.php'); exit;
+    }
+    $loginError = 'Не удалось войти. Выберите демонстрационную роль или проверьте логин и пароль.';
+} elseif (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
     $username = trim((string)($_POST['username'] ?? ''));
     $password = (string)($_POST['password'] ?? '');
     if ($username === '' || $password === '' || mb_strlen($username) > 50 || strlen($password) > 4096) {
@@ -32,6 +56,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $pdo->commit();
             if ($valid) {
                 session_regenerate_id(true);
+                unset($_SESSION['demo_database'], $_SESSION['demo_dataset']);
                 $_SESSION['user_id'] = $user['id'];
                 $_SESSION['session_token'] = $token;
                 $_SESSION['username'] = $user['username'];
@@ -53,6 +78,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 }
 ?>
 <?php
+require_once __DIR__.'/includes/icons.php';
 $loginAction = rtrim($BASE_URL, '/') . '/login.php';
 if (isset($_GET['redirect'])) { $loginAction .= '?' . http_build_query(['redirect'=>(string)$_GET['redirect']]); }
 $loginStyles = rtrim($BASE_URL, '/') . '/style.css?v=' . rawurlencode((string)filemtime(__DIR__ . '/style.css'));
@@ -75,6 +101,18 @@ $loginStyles = rtrim($BASE_URL, '/') . '/style.css?v=' . rawurlencode((string)fi
 <p class="auth-description">Войдите, чтобы работать с документами вашей организации.</p>
 <?php if ($loginError): ?><div class="alert alert-error" role="alert"><?= h($loginError) ?></div><?php endif ?>
 <?php if (($_GET['message'] ?? '') === 'session_conflict'): ?><div class="alert alert-error" role="alert">Сессия завершена или учётная запись открыта в другом месте. Войдите снова.</div><?php endif ?>
+<?php if (sdoPublicDemo()): ?>
+<div class="demo-login-intro"><span class="demo-pill"><?= sdoIcon('admin') ?>Открытая демонстрация</span><h2>Выберите, с какой стороны посмотреть</h2><p>Три роли, вымышленные документы и настоящий интерфейс. Все изменения отключены — можно спокойно изучать систему.</p></div>
+<div class="demo-role-grid">
+<?php $demoDescriptions=['admin'=>'Настройки, сотрудники, справочники и все журналы.','editor'=>'Документы, исполнители и формы для ежедневной работы.','observer'=>'Поиск, фильтры, печать и просмотр вложений.'];$demoIcons=['admin'=>'admin','editor'=>'internal','observer'=>'recent'];foreach(sdoDemoAccounts() as $demoRole=>$demoAccount): ?>
+<form method="post" action="<?= h($loginAction) ?>" class="demo-role-card demo-role-<?= h($demoRole) ?>">
+<?= csrfField() ?><input type="hidden" name="demo_role" value="<?= h($demoRole) ?>">
+<span class="demo-role-icon"><?= sdoIcon($demoIcons[$demoRole]??'home') ?></span><span class="demo-role-badge">Только просмотр</span><h3><?= h($demoAccount['label']) ?></h3><p><?= h($demoDescriptions[$demoRole]??'Знакомство с рабочим пространством.') ?></p><button class="btn btn-secondary" type="submit" aria-label="<?= h('Открыть демо: ' . $demoAccount['label']) ?>">Открыть демо<?= sdoIcon('chevron') ?></button>
+</form>
+<?php endforeach; ?>
+</div>
+<a class="btn btn-secondary demo-download-link" href="<?= h(rtrim($BASE_URL, '/') . '/download-release.php') ?>">Скачать для своего хостинга</a>
+<?php endif ?>
 <form method="post" action="<?= h($loginAction) ?>" class="auth-form">
 <?= csrfField() ?>
 <div class="form-group"><label for="username">Логин</label><input class="form-control" type="text" name="username" id="username" value="<?= h($username ?? '') ?>" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="50" required></div>
@@ -85,5 +123,6 @@ $loginStyles = rtrim($BASE_URL, '/') . '/style.css?v=' . rawurlencode((string)fi
 </section>
 <footer class="auth-footer"><?php if (appSetting('footer_text') !== ''): ?><p><?= nl2br(h(appSetting('footer_text'))) ?></p><?php endif ?><p><?= h(organizationName()) ?></p></footer>
 </main>
+<?= sdo_attribution_html('login') ?>
 </body>
 </html>

@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   if(stopped)return;const target=Number(node.dataset.count);if(!Number.isFinite(target)||target<=0)return;
   node.setAttribute('aria-label',node.textContent);const start=performance.now(),duration=650;let frameId=null;
   function schedule(){frameId=requestAnimationFrame(frame);frames.add(frameId);}
-  function frame(now){if(frameId!==null)frames.delete(frameId);if(stopped)return;const progress=Math.min(1,(now-start)/duration),eased=1-Math.pow(1-progress,3);node.textContent=format.format(Math.round(target*eased));if(progress<1)schedule();}
+  function frame(now){if(frameId!==null)frames.delete(frameId);if(stopped)return;const progress=Math.max(0,Math.min(1,(now-start)/duration)),eased=1-Math.pow(1-progress,3);node.textContent=format.format(Math.round(target*eased));if(progress<1)schedule();}
   schedule();
  }
  if('IntersectionObserver' in window){observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){animate(entry.target);observer.unobserve(entry.target);}});},{threshold:.2});counters.forEach(node=>observer.observe(node));}else counters.forEach(animate);

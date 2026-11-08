@@ -1,0 +1,13 @@
+<?php
+// Copy outside the document root. Set the exact root and the signed verifier SHA-256.
+$application = '/srv/sdocrm';
+$expectedVerifierSha256 = 'REPLACE_WITH_SHA256_OF_INCLUDES_ATTRIBUTION_PHP';
+$verifier = $application.'/includes/attribution.php';
+if(!is_file($verifier)||is_link($verifier)||!preg_match('/^[a-f0-9]{64}$/D',$expectedVerifierSha256)||!hash_equals($expectedVerifierSha256,hash_file('sha256',$verifier))){
+    http_response_code(503);header('Cache-Control: no-store');
+    if(str_starts_with($_SERVER['SCRIPT_NAME']??'','/api/')){header('Content-Type: application/json; charset=UTF-8');echo '{"error":"ATTRIBUTION_INTEGRITY"}';}
+    else{header('Content-Type: text/html; charset=UTF-8');echo '<!doctype html><html lang="ru"><meta charset="utf-8"><title>Восстановление SDOCRM</title><h1>Нарушена целостность сборки</h1><p>Восстановите подписанные файлы. Код: ATTRIBUTION_INTEGRITY.</p><footer><a href="https://wdsr.ru/">Создание сайтов WDSR.RU</a><p>© 2026 Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус»</p><p>ИНН 5043091883 · КПП 504301001 · ОГРН 1255000092995</p></footer></html>';}
+    exit;
+}
+require_once $verifier;
+SdoAttribution::bootstrap();

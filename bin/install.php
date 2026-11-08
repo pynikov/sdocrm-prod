@@ -1,5 +1,9 @@
 <?php
 if (PHP_SAPI !== 'cli') { http_response_code(404); exit; }
+require_once dirname(__DIR__) . '/includes/attribution.php';
+SdoAttribution::bootstrap();
+$installationDbLock = null;
+$installationExitCode = 0;
 try {
     foreach (['pdo_mysql','mbstring','zip','fileinfo'] as $extension) if (!extension_loaded($extension)) throw new RuntimeException('Required PHP extension: ' . $extension);
     if (PHP_VERSION_ID < 80300) throw new RuntimeException('PHP 8.3 or newer is required.');
@@ -18,6 +22,10 @@ try {
     $config = dirname(__DIR__) . '/config/database.php';
     if (!is_file($config)) throw new RuntimeException('Copy and configure config/database.example.php first.');
     require $config;
+    $installationDbLock = 'sdo.install.' . substr(hash('sha256', (string)$pdo->query('SELECT DATABASE()')->fetchColumn()), 0, 40);
+    $lockStatement = $pdo->prepare('SELECT GET_LOCK(?,0)');
+    $lockStatement->execute([$installationDbLock]);
+    if ((int)$lockStatement->fetchColumn() !== 1) throw new RuntimeException('Another installer is using this database. No data were changed.');
     $tables = $pdo->query('SHOW FULL TABLES')->fetchAll(PDO::FETCH_COLUMN);
     if ($tables) throw new RuntimeException('Installation requires an empty dedicated database. Existing data will not be overwritten.');
     $schema = file_get_contents(dirname(__DIR__) . '/migrations/schema.sql');
@@ -43,5 +51,10 @@ try {
     $safe = $error instanceof PDOException ? 'Database initialization failed; consult the private PHP log.' : $error->getMessage();
     fwrite(STDERR, $safe . PHP_EOL);
     error_log('SDO installer: ' . ($error instanceof PDOException ? $error->getCode() : $safe));
-    exit(1);
+    $installationExitCode = 1;
+} finally {
+    if ($installationDbLock !== null && isset($pdo) && $pdo instanceof PDO) {
+        try { $pdo->prepare('SELECT RELEASE_LOCK(?)')->execute([$installationDbLock]); } catch (Throwable $ignored) {}
+    }
 }
+if ($installationExitCode !== 0) exit($installationExitCode);

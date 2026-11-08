@@ -12,3 +12,18 @@
 .env
 .env.*
 !/.env.example
+
+# Hosting installation state and private signing material
+/config/install.pointer.json
+/config/install.lock
+/config/install-state.json
+*.key
+*.p12
+*.pfx
+*.pem
+!/resources/attribution-public.pem
+/dist/
+/test-results/
+/outputs/
+
+/config/.install.guard

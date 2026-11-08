@@ -26,6 +26,16 @@ document.addEventListener('DOMContentLoaded',()=>{
   const target=event.target.closest('a.delete-link,[data-confirm]');if(target&&!confirm(target.dataset.confirm||'Удалить запись?'))event.preventDefault();
   const modalClose=event.target.closest('.modal-close,.modal .close');if(modalClose){const modal=modalClose.closest('.modal');if(modal){modal.classList.remove('show');document.querySelector(`[data-modal-target="${modal.id}"]`)?.focus();}}
  });
+ if(document.body.dataset?.demoReadonly==='true'){
+  const notice=document.querySelector('[data-demo-status]');
+  const explain=()=>{if(notice)notice.textContent='Это демонстрация: данные и настройки можно изучать, но нельзя изменять. Для своей организации скачайте и установите программу.';};
+  const protectedForm=form=>{const action=form.getAttribute('action')||window.location.pathname;const method=(form.getAttribute('method')||'get').toLowerCase();return !form.classList.contains('logout-form')&&!/(?:^|\/)(?:login|logout)\.php(?:[?#]|$)/.test(action)&&(method==='post'||form.id==='sdo-quick-form');};
+  document.querySelectorAll('form').forEach(form=>{if(!protectedForm(form))return;form.classList.add('demo-readonly-form');Array.from(form.elements).forEach(control=>{if(control.type==='hidden')return;if(control.tagName==='BUTTON'||['submit','button','file','checkbox','radio'].includes(control.type)||control.tagName==='SELECT'){control.disabled=true;control.setAttribute('aria-disabled','true');}else control.readOnly=true;});});
+  document.querySelectorAll('.sdo-quick-add').forEach(button=>{button.disabled=true;button.setAttribute('aria-disabled','true');});
+  document.addEventListener('submit',event=>{if(protectedForm(event.target)){event.preventDefault();event.stopImmediatePropagation();explain();}},true);
+  document.addEventListener('drop',event=>{if(event.target.closest('.file-upload-component')){event.preventDefault();event.stopImmediatePropagation();explain();}},true);
+  document.querySelectorAll('a[href]').forEach(link=>{const path=link.getAttribute('href')?.split(/[?#]/)[0]||'';if(/(?:^|\/)(?:backup_db|backup_files)\.php$|\/admin\/(?:backup|download)\.php$/.test(path)||link.classList.contains('delete-link')){link.setAttribute('aria-disabled','true');link.classList.add('demo-disabled-link');link.addEventListener('click',event=>{event.preventDefault();event.stopImmediatePropagation();explain();},true);}});
+ }
  document.querySelectorAll('.container table').forEach(table=>{
   if(table.classList.contains('visually-hidden'))return;
   let wrapper=table.closest('.table-scroll');

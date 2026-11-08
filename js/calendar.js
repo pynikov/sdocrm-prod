@@ -2,6 +2,7 @@
 class Calendar {
     constructor(containerId) {
         this.container = document.getElementById(containerId);
+        this.readOnly=document.body?.dataset?.demoReadonly==='true';
         this.currentDate = new Date(); this.currentDate.setDate(1);
         this.selectedDate = this.formatDate(new Date());
         this.tasks = {}; this.editingTask = null; this.loadSequence = 0; this.saving = false; this.modalGeneration = 0; this.uncertainSave = false; this.conflictedSave = false;
@@ -17,7 +18,7 @@ class Calendar {
     }
     escapeHtml(value) { const node = document.createElement('span'); node.textContent = String(value); return node.innerHTML; }
     render() {
-        this.container.innerHTML = `<div class="calendar-widget"><h3>Личный календарь задач</h3><p class="text-muted">Задачи видны только вам.</p><div class="calendar-nav-section"><strong id="currentMonth" aria-live="polite"></strong><div class="calendar-nav"><button type="button" id="prevMonth" aria-label="Предыдущий месяц">‹</button><button type="button" id="todayMonth">Сегодня</button><button type="button" id="nextMonth" aria-label="Следующий месяц">›</button></div></div><div class="calendar-grid" id="calendarGrid" aria-label="Выберите дату"></div><div id="calendarMessage" role="status" aria-live="polite"></div><div class="tasks-header"><h4 id="tasksHeading">Задачи</h4><button type="button" id="addTaskBtn" class="btn">+ Добавить</button></div><div id="tasksList" aria-labelledby="tasksHeading"></div></div><dialog id="taskModal" class="crm-dialog" aria-labelledby="modalTitle"><form id="taskForm"><div class="dialog-heading"><h3 id="modalTitle">Новая задача</h3><button type="button" id="closeModal" aria-label="Закрыть">×</button></div><div class="form-group"><label for="taskDate">Дата</label><input type="date" name="taskDate" id="taskDate" required min="1900-01-01" max="2100-12-31"></div><div class="form-group"><label for="taskTitle">Название задачи</label><input type="text" name="taskTitle" id="taskTitle" required maxlength="255"></div><div class="form-group"><label for="taskDescription">Описание</label><textarea name="taskDescription" id="taskDescription" maxlength="10000" rows="4"></textarea></div><p id="taskStatus" class="text-muted" role="status" aria-live="polite"></p><p id="taskError" role="alert" class="form-error"></p><div class="form-actions"><button type="button" id="cancelTask" class="btn btn-secondary">Отмена</button><button type="submit" class="btn" id="saveTaskBtn">Сохранить</button></div></form></dialog>`;
+        this.container.innerHTML = `<div class="calendar-widget"><h3>Личный календарь задач</h3><p class="text-muted">Задачи видны только вам.</p><div class="calendar-nav-section"><strong id="currentMonth" aria-live="polite"></strong><div class="calendar-nav"><button type="button" id="prevMonth" aria-label="Предыдущий месяц">‹</button><button type="button" id="todayMonth">Сегодня</button><button type="button" id="nextMonth" aria-label="Следующий месяц">›</button></div></div><div class="calendar-grid" id="calendarGrid" aria-label="Выберите дату"></div><div id="calendarMessage" role="status" aria-live="polite"></div><div class="tasks-header"><h4 id="tasksHeading">Задачи</h4><button type="button" id="addTaskBtn" class="btn" ${this.readOnly?'disabled aria-disabled="true" title="В демонстрации доступен только просмотр"':''}>+ Добавить</button></div><div id="tasksList" aria-labelledby="tasksHeading"></div></div><dialog id="taskModal" class="crm-dialog" aria-labelledby="modalTitle"><form id="taskForm"><div class="dialog-heading"><h3 id="modalTitle">Новая задача</h3><button type="button" id="closeModal" aria-label="Закрыть">×</button></div><div class="form-group"><label for="taskDate">Дата</label><input type="date" name="taskDate" id="taskDate" required min="1900-01-01" max="2100-12-31"></div><div class="form-group"><label for="taskTitle">Название задачи</label><input type="text" name="taskTitle" id="taskTitle" required maxlength="255"></div><div class="form-group"><label for="taskDescription">Описание</label><textarea name="taskDescription" id="taskDescription" maxlength="10000" rows="4"></textarea></div><p id="taskStatus" class="text-muted" role="status" aria-live="polite"></p><p id="taskError" role="alert" class="form-error"></p><div class="form-actions"><button type="button" id="cancelTask" class="btn btn-secondary">Отмена</button><button type="submit" class="btn" id="saveTaskBtn">Сохранить</button></div></form></dialog>`;
     }
     renderCalendarGrid() {
         const year=this.currentDate.getFullYear(), month=this.currentDate.getMonth();
@@ -85,7 +86,7 @@ class Calendar {
         const list=document.getElementById('tasksList'), tasks=this.tasks[key]||[];
         const active=document.activeElement;
         const taskFocus=active && list.contains(active) ? {id:active.dataset?.taskId,action:active.dataset?.action} : null;
-        list.innerHTML=tasks.length?tasks.map(task=>`<article class="task-item"><h4>${this.escapeHtml(task.title)}</h4><p class="task-description">${this.escapeHtml(task.description||'')}</p><div class="task-actions"><button type="button" class="btn btn-secondary" data-action="edit" data-task-id="${Number(task.id)}">Изменить</button><button type="button" class="btn btn-danger" data-action="delete" data-task-id="${Number(task.id)}">Удалить</button></div></article>`).join(''):'<p class="no-tasks">Нет задач на эту дату.</p>';
+        list.innerHTML=tasks.length?tasks.map(task=>`<article class="task-item"><h4>${this.escapeHtml(task.title)}</h4><p class="task-description">${this.escapeHtml(task.description||'')}</p><div class="task-actions"><button type="button" class="btn btn-secondary" data-action="edit" data-task-id="${Number(task.id)}" ${this.readOnly?'disabled aria-disabled="true"':''}>Изменить</button><button type="button" class="btn btn-danger" data-action="delete" data-task-id="${Number(task.id)}" ${this.readOnly?'disabled aria-disabled="true"':''}>Удалить</button></div></article>`).join(''):'<p class="no-tasks">Нет задач на эту дату.</p>';
         if(taskFocus){const replacement=taskFocus.id?list.querySelector(`[data-task-id="${Number(taskFocus.id)}"][data-action="${taskFocus.action==='delete'?'delete':'edit'}"]`):null;(replacement||document.getElementById('addTaskBtn')).focus({preventScroll:true});}
     }
     async request(method,path='',body) {
@@ -117,7 +118,9 @@ class Calendar {
             this.tasks={}; this.updateCalendar(); document.getElementById('tasksList').textContent='Задачи не загружены.'; message.textContent=error.message;
         } finally { if(sequence===this.loadSequence) document.getElementById('tasksList').removeAttribute('aria-busy'); }
     }
+    demoNotice(){document.getElementById('calendarMessage').textContent='В демонстрации задачи доступны только для просмотра.';}
     openTaskModal(task=null) {
+        if(this.readOnly){this.demoNotice();return;}
         if(this.saving)return;
         this.modalGeneration++;this.uncertainSave=false;this.conflictedSave=false;
         ['saveTaskBtn','cancelTask','closeModal'].forEach(id=>document.getElementById(id).disabled=false);
@@ -134,6 +137,7 @@ class Calendar {
     }
     closeTaskModal() { if(this.saving)return;document.getElementById('taskModal').close();this.editingTask=null; }
     async saveTask() {
+        if(this.readOnly){this.demoNotice();return;}
         if(this.saving||this.uncertainSave||this.conflictedSave)return;
         const form=document.getElementById('taskForm');if(!form.reportValidity())return;
         const data={task_date:form.elements.taskDate.value,title:form.elements.taskTitle.value.trim(),description:form.elements.taskDescription.value};
@@ -161,6 +165,7 @@ class Calendar {
     }
     editTask(id) { const task=Object.values(this.tasks).flat().find(task=>Number(task.id)===id); if(task) this.openTaskModal(task); }
     async deleteTask(id) {
+        if(this.readOnly){this.demoNotice();return;}
         const task=Object.values(this.tasks).flat().find(item=>Number(item.id)===id);
         if(!task){document.getElementById('calendarMessage').textContent='Задача больше не найдена. Обновите список задач.';return;}
         // Capture the exact version the user saw before any confirmation or async work.

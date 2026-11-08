@@ -19,6 +19,8 @@ function navItem(string $href,string $label,string $key=''): void {
 $organizationLabel=appSetting('organization_name');
 $productLabel=appSetting('app_name');
 $navigation=appNavigation();
+$demoMode=function_exists('sdoDemoMode')&&sdoDemoMode();
+$publicDemo=function_exists('sdoPublicDemo')&&sdoPublicDemo();
 ?>
 <!doctype html>
 <html lang="ru"><head>
@@ -28,12 +30,12 @@ $navigation=appNavigation();
 <link rel="stylesheet" href="<?= h(sdoAssetUrl('css/calendar.css')) ?>">
 <meta name="csrf-token" content="<?= h(csrfToken()) ?>"><meta name="app-base" content="<?= h(rtrim($BASE_URL??'','/')) ?>">
 <script src="<?= h(sdoAssetUrl('script.js')) ?>" defer></script>
-</head><body<?= !empty($isPrint)?' class="print-view"':'' ?>>
+</head><body<?= !empty($isPrint)?' class="print-view"':'' ?><?= $demoMode?' data-demo-readonly="true"':'' ?>>
 <a class="skip-link" href="#main-content">К содержанию</a>
 <header class="app-header header">
     <?php if(!empty($currentUser)): ?><button type="button" id="menuToggle" class="menu-toggle" aria-label="Открыть навигацию" aria-expanded="false" aria-controls="navbar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><?php endif; ?>
     <a class="app-brand" href="<?= h(rtrim($BASE_URL??'','/').'/index.php') ?>"><span class="brand-symbol" aria-hidden="true"><?= sdoIcon('internal') ?></span><span class="brand-copy"><span class="brand-title"><?= h($productLabel) ?></span><span class="brand-subtitle"><?= h($organizationLabel) ?></span></span></a>
-    <?php if(!empty($currentUser)): ?><div class="user-info"><div class="user-details"><strong class="user-name"><?= h($currentUser['name']??'') ?></strong><?php if(mb_strtolower(trim((string)($currentUser['name']??'')))!==mb_strtolower(trim((string)($ROLE_NAMES[$currentUser['role']]??'')))): ?><span class="user-role"><?= h($ROLE_NAMES[$currentUser['role']]??'') ?></span><?php endif; ?></div><?php if(($currentUser['role']??null)==='admin'): ?><a class="btn btn-secondary" href="<?= h(rtrim($BASE_URL??'','/').'/admin/settings.php') ?>" aria-label="Настройки системы" title="Настройки системы"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3" fill="white"/><circle cx="15" cy="17" r="3" fill="white"/></svg></a><?php endif; ?><form class="logout-form" method="post" action="<?= h(rtrim($BASE_URL??'','/').'/logout.php') ?>"><?= csrfField() ?><button type="submit" class="btn btn-secondary">Выйти</button></form></div><?php endif; ?>
+    <?php if(!empty($currentUser)): ?><div class="user-info"><div class="user-details"><strong class="user-name"><?= h($currentUser['name']??'') ?></strong><?php if(mb_strtolower(trim((string)($currentUser['name']??'')))!==mb_strtolower(trim((string)($ROLE_NAMES[$currentUser['role']]??'')))): ?><span class="user-role"><?= h($ROLE_NAMES[$currentUser['role']]??'') ?></span><?php endif; ?></div><?php if(($currentUser['role']??null)==='admin'): ?><a class="btn btn-secondary" href="<?= h(rtrim($BASE_URL??'','/').'/admin/settings.php') ?>" aria-label="Настройки системы" title="Настройки системы"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3" fill="white"/><circle cx="15" cy="17" r="3" fill="white"/></svg></a><?php endif; ?><form class="logout-form" method="post" action="<?= h(rtrim($BASE_URL??'','/').'/logout.php') ?>"><?= csrfField() ?><button type="submit" class="btn btn-secondary"><?= $demoMode?'Сменить роль':'Выйти' ?></button></form></div><?php endif; ?>
 </header>
 <button class="drawer-backdrop" id="navBackdrop" type="button" aria-label="Закрыть навигацию" tabindex="-1"></button>
 <div class="app-shell">
@@ -46,5 +48,6 @@ $navigation=appNavigation();
 <div class="sidebar-meta"><p><?= h($organizationLabel) ?></p><?php if(appSetting('support_email')!==''): ?><a href="mailto:<?= h(appSetting('support_email')) ?>">Связаться с поддержкой</a><?php endif; ?></div>
 </nav>
 <div class="container" id="main-content" tabindex="-1">
+<?php if($demoMode): ?><section class="demo-notice" aria-label="Режим демонстрации"><span class="demo-notice-icon"><?= sdoIcon('admin') ?></span><div><strong>Демонстрация · <?= h($ROLE_NAMES[$currentUser['role']??'observer']??'Наблюдатель') ?></strong><p data-demo-status>Учебные данные. Можно изучать разделы и формы; сохранение и удаление отключены.</p></div><?php if($publicDemo): ?><a class="btn btn-secondary demo-download-link" href="<?= h(rtrim($BASE_URL??'','/').'/download-release.php') ?>"><?= sdoIcon('incoming') ?>Скачать для своего хостинга</a><?php endif; ?></section><?php endif; ?>
 
 
