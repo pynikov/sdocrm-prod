@@ -9,8 +9,8 @@
     "docs/STRUCTURE.md"
   ],
   "counts": {
-    "files": 160,
-    "directories_excluding_root": 19,
+    "files": 169,
+    "directories_excluding_root": 20,
     "types": {
       "CJS": 1,
       "CSS": 4,
@@ -19,15 +19,16 @@
       "INI": 1,
       "JPG": 5,
       "JS": 8,
-      "JSON": 4,
+      "JSON": 5,
       "MD": 22,
       "PEM": 1,
       "PHP": 75,
       "PY": 4,
       "SIG": 1,
       "SQL": 1,
-      "SVG": 19,
+      "SVG": 26,
       "TEXT": 9,
+      "TXT": 1,
       "YML": 1
     }
   },
@@ -37,8 +38,8 @@
       "purpose": "Корневые страницы, запуск приложения, стили и документы продукта.",
       "direct_files": 26,
       "direct_directories": 15,
-      "recursive_files": 160,
-      "recursive_directories": 19
+      "recursive_files": 169,
+      "recursive_directories": 20
     },
     {
       "path": ".github",
@@ -109,16 +110,16 @@
       "purpose": "Пользовательские и технические руководства, схемы и каталоги продукта.",
       "direct_files": 23,
       "direct_directories": 1,
-      "recursive_files": 44,
-      "recursive_directories": 2
+      "recursive_files": 53,
+      "recursive_directories": 3
     },
     {
       "path": "docs/assets",
       "purpose": "Иллюстрации и векторные схемы технической документации.",
       "direct_files": 7,
-      "direct_directories": 1,
-      "recursive_files": 21,
-      "recursive_directories": 1
+      "direct_directories": 2,
+      "recursive_files": 30,
+      "recursive_directories": 2
     },
     {
       "path": "docs/assets/technology-logos",
@@ -126,6 +127,14 @@
       "direct_files": 14,
       "direct_directories": 0,
       "recursive_files": 14,
+      "recursive_directories": 0
+    },
+    {
+      "path": "docs/assets/wdsr",
+      "purpose": "Семь SVG-значков социальных профилей разработчика, источники и лицензия CC0.",
+      "direct_files": 9,
+      "direct_directories": 0,
+      "recursive_files": 9,
       "recursive_directories": 0
     },
     {
@@ -198,8 +207,8 @@
       "path": ".gitattributes",
       "type": "TEXT",
       "purpose": "Сохраняет точные байты файлов Git, включая подписанный код, без преобразования окончаний строк.",
-      "size_bytes": 49,
-      "sha256": "aa8ffe69656f8255102cf9bda902565c02ff198573807d3d8f8e92285bfc88f1",
+      "size_bytes": 2563,
+      "sha256": "4f811cb4ff6bca36df3379c54098558e938dbbe5dd9d3f6a55d1e193cfebb861",
       "symbols": []
     },
     {
@@ -262,16 +271,16 @@
       "path": "NOTICE",
       "type": "TEXT",
       "purpose": "Уведомление об авторстве WDSR и обязательном сохранении указания автора.",
-      "size_bytes": 1317,
-      "sha256": "a971f97e8c66ea652b256f4f67f45b757f96bdeb3f5bd94758e1eb003bfc7112",
+      "size_bytes": 2260,
+      "sha256": "e89e4586630fc277a4600c65dfa736ef27b1f3e5bf6f900412ba2f4ec5721188",
       "symbols": []
     },
     {
       "path": "README.md",
       "type": "MD",
       "purpose": "Обзор документооборота, основных сценариев, семи журналов, демонстрации и установки.",
-      "size_bytes": 36270,
-      "sha256": "a6c3376ef7dd18bab7e970e5408ecf83ece29a6634a6468d5492d2a4dbdb096b",
+      "size_bytes": 37994,
+      "sha256": "e4d72e5ad3df1dc29e53cbf460a0349545d711c897d975f6282aa1912c1eb8a7",
       "symbols": []
     },
     {
@@ -460,8 +469,8 @@
       "path": "bin/build-release.py",
       "type": "PY",
       "purpose": "Детерминированно собирает source и hosting ZIP по разрешённым путям и исключает рабочие данные и секреты.",
-      "size_bytes": 6364,
-      "sha256": "a206e6b1d8313ddfe508151aaa149e7e2fa1931e6b6880f9fb9ad88df8ca82b0",
+      "size_bytes": 6503,
+      "sha256": "ba02e280d2ae8d0199b25dbb8376eb79e545161f2ce27daada6ee68107577308",
       "symbols": []
     },
     {
@@ -476,8 +485,8 @@
       "path": "bin/docs-inventory.py",
       "type": "PY",
       "purpose": "Пересчитывает полный каталог файлов, каталоги папок и SHA-256 реестр; --check проверяет воспроизводимость документов.",
-      "size_bytes": 37051,
-      "sha256": "ff15e4963c6bc03a4ca8dd582ad84554a292332fd0aa84d0ab56d3cd6111d202",
+      "size_bytes": 38046,
+      "sha256": "9561082cfb8d754ed4b36b91c7bbbb03b25b42c261ff76cacb282f425547668b",
       "symbols": []
     },
     {
@@ -724,8 +733,8 @@
       "path": "docs/THIRD_PARTY_GRAPHICS.md",
       "type": "MD",
       "purpose": "Происхождение оригинальных логотипов технологий, лицензия Devicon и ссылки на сохранённые источники.",
-      "size_bytes": 859,
-      "sha256": "656276fbf25f85de1af8e503e188c013b033a595714cc90f784eece9a0c6a971",
+      "size_bytes": 1145,
+      "sha256": "dc56bc78b65b41ab16ce4e12a892a07534b1bd336e727e16afaf7472e44733eb",
       "symbols": []
     },
     {
@@ -902,6 +911,78 @@
       "purpose": "Оригинальный логотип технологии python из Devicon для схемы технологического стека.",
       "size_bytes": 2300,
       "sha256": "71493b4a732f0532b3a03a7a95da3ee11a65766367c8303b901ffbe7bf91a3a2",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/wdsr/LICENSE-CC0.txt",
+      "type": "TXT",
+      "purpose": "Текст CC0 1.0 для использованных SVG-контуров Simple Icons в социальных значках WDSR.",
+      "size_bytes": 6569,
+      "sha256": "9046848b63a5c92bff14e4accca80bd987e0623b74adf9226ce5198d312b79d5",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/wdsr/SOURCES.json",
+      "type": "JSON",
+      "purpose": "Источники социальных значков: commit Simple Icons, CC0, оригинальные векторы и публичные профили разработчика.",
+      "size_bytes": 2027,
+      "sha256": "ad6842601eb54dbc795bf3376c88435820d28856221fc302b7ef3ba2c6a6e930",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/wdsr/dzen.svg",
+      "type": "SVG",
+      "purpose": "SVG-значок ссылки на профиль разработчика @pynikovdd в Дзен для блока авторства документации.",
+      "size_bytes": 669,
+      "sha256": "7c8ee44812d9a72ce7cd2bef482076aea41aa1ce87535ac8f19fd4540a9979ed",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/wdsr/max.svg",
+      "type": "SVG",
+      "purpose": "SVG-значок ссылки на профиль разработчика @pynikovdd в MAX для блока авторства документации.",
+      "size_bytes": 566,
+      "sha256": "635e0c5af5d149e748f2398e7d69ad44f9a7488e96fde3ab689956be73b9f369",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/wdsr/rutube.svg",
+      "type": "SVG",
+      "purpose": "SVG-значок ссылки на профиль разработчика @pynikovdd в RUTUBE для блока авторства документации.",
+      "size_bytes": 627,
+      "sha256": "5bf94d65131196296a5c46575d3a1fbdabf931872b8267c201337015f912c3d2",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/wdsr/telegram.svg",
+      "type": "SVG",
+      "purpose": "SVG-значок ссылки на профиль разработчика @pynikovdd в Telegram для блока авторства документации.",
+      "size_bytes": 1098,
+      "sha256": "5325137c9f3fab626c9501c123dd3eafcd4daae88b587f400faca5e45a93e2fc",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/wdsr/vk.svg",
+      "type": "SVG",
+      "purpose": "SVG-значок ссылки на профиль разработчика @pynikovdd в ВКонтакте для блока авторства документации.",
+      "size_bytes": 1660,
+      "sha256": "135ea7f04408aeff6382798865f5ec1accafb626be6f9ca602a6c93aac31732f",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/wdsr/x.svg",
+      "type": "SVG",
+      "purpose": "SVG-значок ссылки на профиль разработчика @pynikovdd в X для блока авторства документации.",
+      "size_bytes": 648,
+      "sha256": "2db80201039e0f78ea34f718dcf1ee2c43be149ab122002d5ea0aea72ea2c1b3",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/wdsr/youtube.svg",
+      "type": "SVG",
+      "purpose": "SVG-значок ссылки на профиль разработчика @pynikovdd в YouTube для блока авторства документации.",
+      "size_bytes": 814,
+      "sha256": "70f9e17f3889c0b8a7dfab81e920263c3c39d3b19197970b12a04e545232569f",
       "symbols": []
     },
     {
@@ -1574,7 +1655,7 @@
       "type": "JSON",
       "purpose": "Манифест авторства и SHA-256 защищённых файлов приложения.",
       "size_bytes": 9037,
-      "sha256": "2456df9f20cfb65561afdfa65ed9a784e5948ae7d22a9f6b26442a16551220d6",
+      "sha256": "dd4212bb25c103b54232a0369d5b475893e3e4dba6d0e3120f1030c9fe4a6a45",
       "symbols": []
     },
     {
@@ -1582,7 +1663,7 @@
       "type": "SIG",
       "purpose": "RSA-подпись манифеста авторства, проверяемая открытым ключом.",
       "size_bytes": 513,
-      "sha256": "c9266f3a22e30d9befd2063a827ce8cd08977093a87a35eb97ed9a2477686454",
+      "sha256": "f4d3ad18d6af9ad1e7e0cb87c33871dbbffc961d6856b2ae72eccd7cd3d6d2bb",
       "symbols": []
     },
     {

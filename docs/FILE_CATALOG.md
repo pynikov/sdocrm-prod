@@ -1,6 +1,6 @@
 # Полный каталог файлов SDOCRM 0.2.0
 
-**Файлы: 160. Каталоги: 19.** Каждый файл перечислен один раз; раскройте нужную папку.
+**Файлы: 169. Каталоги: 20.** Каждый файл перечислен один раз; раскройте нужную папку.
 
 [Структура](STRUCTURE.md) · [Машинный реестр](REPOSITORY_INVENTORY.json) · [Документация](INDEX.md)
 
@@ -189,6 +189,23 @@
 <tr><td><a href="../docs/assets/technology-logos/nodejs.svg"><code>docs/assets/technology-logos/nodejs.svg</code></a></td><td>Оригинальный логотип технологии nodejs из Devicon для схемы технологического стека.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/technology-logos/php.svg"><code>docs/assets/technology-logos/php.svg</code></a></td><td>Оригинальный логотип технологии php из Devicon для схемы технологического стека.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/technology-logos/python.svg"><code>docs/assets/technology-logos/python.svg</code></a></td><td>Оригинальный логотип технологии python из Devicon для схемы технологического стека.</td><td>SVG</td></tr>
+</tbody></table>
+
+</details>
+
+<details>
+<summary><strong>docs/assets/wdsr/</strong> — 9 файлов</summary>
+
+<table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th><th align="left">Тип</th></tr></thead><tbody>
+<tr><td><a href="../docs/assets/wdsr/LICENSE-CC0.txt"><code>docs/assets/wdsr/LICENSE-CC0.txt</code></a></td><td>Текст CC0 1.0 для использованных SVG-контуров Simple Icons в социальных значках WDSR.</td><td>TXT</td></tr>
+<tr><td><a href="../docs/assets/wdsr/SOURCES.json"><code>docs/assets/wdsr/SOURCES.json</code></a></td><td>Источники социальных значков: commit Simple Icons, CC0, оригинальные векторы и публичные профили разработчика.</td><td>JSON</td></tr>
+<tr><td><a href="../docs/assets/wdsr/dzen.svg"><code>docs/assets/wdsr/dzen.svg</code></a></td><td>SVG-значок ссылки на профиль разработчика @pynikovdd в Дзен для блока авторства документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/wdsr/max.svg"><code>docs/assets/wdsr/max.svg</code></a></td><td>SVG-значок ссылки на профиль разработчика @pynikovdd в MAX для блока авторства документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/wdsr/rutube.svg"><code>docs/assets/wdsr/rutube.svg</code></a></td><td>SVG-значок ссылки на профиль разработчика @pynikovdd в RUTUBE для блока авторства документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/wdsr/telegram.svg"><code>docs/assets/wdsr/telegram.svg</code></a></td><td>SVG-значок ссылки на профиль разработчика @pynikovdd в Telegram для блока авторства документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/wdsr/vk.svg"><code>docs/assets/wdsr/vk.svg</code></a></td><td>SVG-значок ссылки на профиль разработчика @pynikovdd в ВКонтакте для блока авторства документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/wdsr/x.svg"><code>docs/assets/wdsr/x.svg</code></a></td><td>SVG-значок ссылки на профиль разработчика @pynikovdd в X для блока авторства документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/wdsr/youtube.svg"><code>docs/assets/wdsr/youtube.svg</code></a></td><td>SVG-значок ссылки на профиль разработчика @pynikovdd в YouTube для блока авторства документации.</td><td>SVG</td></tr>
 </tbody></table>
 
 </details>

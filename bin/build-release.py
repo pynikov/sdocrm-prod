@@ -40,9 +40,10 @@ def collect(root):
     return result
 
 def hosting(rel):
-    if rel in {'.gitignore','.gitattributes','CHANGELOG.md'} or rel.split('/')[0] in {'tests','screenshots','.github','deploy'}:return False
+    if rel in {'.gitignore','.gitattributes','CHANGELOG.md'} or rel.split('/')[0] in {'tests','screenshots','.github'}:return False
+    if rel.startswith('deploy/'):return rel=='deploy/attribution-prepend.php.example'
     if rel.startswith('docs/'):
-        return rel in {'docs/INSTALL.md','docs/OPERATIONS.md','docs/ATTRIBUTION.md','docs/DEMO.md','docs/ROADMAP.md','docs/RELEASE-0.2.0.md','docs/RELEASE.md','docs/HOSTING-README.md'}
+        return rel in {'docs/INSTALL.md','docs/OPERATIONS.md','docs/ATTRIBUTION.md','docs/DEMO.md','docs/ROADMAP.md','docs/RELEASE-0.2.0.md','docs/RELEASE.md','docs/HOSTING-README.md','docs/nginx-location.conf.example','docs/apache.conf.example'}
     return not (rel.startswith('bin/') and rel not in {'bin/install.php','bin/migrate.php','bin/check.php','bin/seed-demo.php'})
 
 def build(root,output,php='php'):
