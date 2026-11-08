@@ -773,8 +773,8 @@
       "path": "docs/assets/mobile/data-overview.svg",
       "type": "SVG",
       "purpose": "Вертикальная мобильная SVG-схема: 25 таблиц и связи служебных данных с журналами и архивами. Выбирается через picture/media в README.",
-      "size_bytes": 2953,
-      "sha256": "f26032f8c66e62c2c673de0b77656e52d9ff835507b46fc8eca675fa351c0793",
+      "size_bytes": 2937,
+      "sha256": "1ec0b777ca35f01c6b7644e52011ec7b76c2ee478abb96038960b5939fa1b54d",
       "symbols": []
     },
     {
