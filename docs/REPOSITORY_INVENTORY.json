@@ -264,8 +264,8 @@
       "path": "CHANGELOG.md",
       "type": "MD",
       "purpose": "История изменений продукта по выпускам.",
-      "size_bytes": 3600,
-      "sha256": "a5057f1e1a6a43f07d64e68744101076ceeb27ac84e549f28b1ca349bc0a90c4",
+      "size_bytes": 3862,
+      "sha256": "69d4255e2acec02f881049120e79b38023eceea6a9aca68920a361178b583844",
       "symbols": []
     },
     {
@@ -582,8 +582,8 @@
       "path": "css/help.css",
       "type": "CSS",
       "purpose": "Общий адаптивный стиль руководств трёх CRM: шапка, содержание, разделы, поиск и подвал.",
-      "size_bytes": 14194,
-      "sha256": "f2f442840cb347969f310eeb4cc668cc38825bf08e869f7e1ed82d759329c816",
+      "size_bytes": 7591,
+      "sha256": "b26745056a70ae66b3484da85ee27b71cc405eb843259b30bf9add6cbee26983",
       "symbols": []
     },
     {
@@ -1133,8 +1133,8 @@
       "path": "help.html",
       "type": "HTML",
       "purpose": "Публичное пользовательское руководство: роли, семь журналов, документы, файлы, задачи, архив и администрирование.",
-      "size_bytes": 13430,
-      "sha256": "a10e34c2e0208bc4a13f5c4fd3b485ccca1f44280e2abbf5ef4576f8faaf115e",
+      "size_bytes": 36292,
+      "sha256": "5615918aacb36992a3f174f760d3fe378c975916f770db03c4c8bc0f37b40944",
       "symbols": []
     },
     {
