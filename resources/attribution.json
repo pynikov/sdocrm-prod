@@ -1,12 +1,10 @@
 {
-  "schema": 1,
-  "product": "SDOCRM",
-  "since": 2026,
-  "owner": "Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус»",
   "developer_url": "https://wdsr.ru/",
   "inn": "5043091883",
   "kpp": "504301001",
   "ogrn": "1255000092995",
+  "owner": "Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус»",
+  "product": "SDOCRM",
   "protected_files": {
     ".htaccess": "71e95691d70b4d0053bba5db20c5cea7c5b297e79461b3c7d6babbf1da8b5fb6",
     ".user.ini": "ae40b7a4e37fd19260b664252a43e184c7d1a47ee2edab1c626a0cf6e56688b9",
@@ -67,9 +65,9 @@
     "includes/installer.php": "54b6fe4720a19d9fd02b500ff5696097aa9561963d1c449f9cdee8a31217690a",
     "includes/installer_view.php": "84d5027208a25024315a935ec64c294f16aeb5ec2516d46d5db08b71507ecff2",
     "includes/pagination.php": "9a92807a03d79862c00eef6098760ad4bdcc6550ee2536a9387f395821797739",
-    "includes/security.php": "fcfa3ebc954c25d5705b74dd7e6b479fc704bfb5ef86e24befe16a5ce2dea934",
+    "includes/security.php": "e9c09735a566410cdde0550d3d271bbdc9781cd037d64d442f314157ab90037e",
     "includes/settings.php": "3dd231b8040b37bdd0ad386415757a6ec1a881b3f9c9d73d10bdde77258f38e0",
-    "index.php": "1ddc4491a147590abaf40c7e100dea50d959ad4711d5447d649ef38a47fa6ace",
+    "index.php": "726b5be33d1c228b3e3ffca49e5b3113b7b7a76578ef83eb22821ce9876b12bf",
     "install.php": "8b0c4da9774105b892aa3121efecc55fa3d2ea560b3ad1ed746682c1dc35bac6",
     "journals/appeals_form.php": "2db663385ea14141f0e4fe4a1663ddb0b7b08d0dca630e6346b06891e68b30cd",
     "journals/appeals_list.php": "0e5f221ac0f75a06faba2c82e3a4c167d6b6914ddc2cc7dd3e4a9313ae4bedce",
@@ -95,9 +93,11 @@
     "js/file-upload.js": "aaec3288862b6adb540a9d023dcae92e0725a4d0127f414aef11050f302ae3b8",
     "js/installer.js": "08036e5b855ed1ed492e5621691d143229179f23eb0c433cc3a33030474576dc",
     "js/modal.js": "7d1777f77be8f586e6f2184c8b90db0b05c2c1fa5fc6481dfbd50c7d943b78bc",
-    "login.php": "4f8e99c4ee88b8e7955d54fb3563da9f71dff2f5b442139d67bfae785bf475fc",
+    "login.php": "2737c8626dfb5e20e9f8fbb740912b54947ecc137c2538a5c817b8c62185e151",
     "logout.php": "f28e5dd6314d469acc64844ed3bb557baddc87af9c8653f212159f4a09f5ce8a",
     "script.js": "109748a5ebbf25f394531d51374e8dc056347821e9a0a1f595176c52050d50a1",
     "style.css": "ad5bcdf550c7938b52a96882ea31f5b1a25be7fa86837a8244dcff924df52dab"
-  }
+  },
+  "schema": 1,
+  "since": 2026
 }

@@ -8,6 +8,9 @@ EXCLUDED_PARTS={'.git','__pycache__','node_modules','vendor','.venv','venv','dis
 PRIVATE_PATHS={'config/database.php','config/install.pointer.json','config/install.lock','config/install-state.json','config/.install.guard','config/.installer-rate.json'}
 PURPOSE={
 '.gitattributes':'Сохраняет точные байты файлов Git, включая подписанный код, без преобразования окончаний строк.',
+'robots.txt':'Правила обхода канонической публичной страницы и закрытых рабочих маршрутов.',
+'sitemap.xml':'Карта единственной публичной страницы для поисковых систем.',
+'docs/PUBLIC_ENTRY.md':'Прямые адреса, единое оформление и безопасная индексация публичного входа.',
 '.gitignore':'Исключает подключения, рабочие вложения, логи, резервные копии, установочные состояния и закрытые ключи.',
 '.htaccess':'Закрывает служебные каталоги и файлы Apache, сохраняя доступ к рабочим страницам и установщику.',
 '.user.ini':'Задаёт локальные параметры PHP для развёртывания на совместимом хостинге.',

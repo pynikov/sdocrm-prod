@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . '/auth.php';
+if (!$currentUser) { require __DIR__ . '/login.php'; return; }
 ensureLoggedIn();
 $PAGE_TITLE = getMenuLabel('home');
 $defaultYear=(int)date('Y');

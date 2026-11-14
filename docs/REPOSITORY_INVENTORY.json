@@ -9,7 +9,7 @@
     "docs/STRUCTURE.md"
   ],
   "counts": {
-    "files": 175,
+    "files": 178,
     "directories_excluding_root": 21,
     "types": {
       "CJS": 1,
@@ -20,7 +20,7 @@
       "JPG": 5,
       "JS": 8,
       "JSON": 5,
-      "MD": 22,
+      "MD": 23,
       "PEM": 1,
       "PHP": 75,
       "PY": 4,
@@ -28,7 +28,8 @@
       "SQL": 1,
       "SVG": 32,
       "TEXT": 9,
-      "TXT": 1,
+      "TXT": 2,
+      "XML": 1,
       "YML": 1
     }
   },
@@ -36,9 +37,9 @@
     {
       "path": ".",
       "purpose": "Корневые страницы, запуск приложения, стили и документы продукта.",
-      "direct_files": 26,
+      "direct_files": 28,
       "direct_directories": 15,
-      "recursive_files": 175,
+      "recursive_files": 178,
       "recursive_directories": 21
     },
     {
@@ -108,9 +109,9 @@
     {
       "path": "docs",
       "purpose": "Пользовательские и технические руководства, схемы и каталоги продукта.",
-      "direct_files": 23,
+      "direct_files": 24,
       "direct_directories": 1,
-      "recursive_files": 59,
+      "recursive_files": 60,
       "recursive_directories": 4
     },
     {
@@ -255,8 +256,8 @@
       "path": "CHANGELOG.md",
       "type": "MD",
       "purpose": "История изменений продукта по выпускам.",
-      "size_bytes": 2190,
-      "sha256": "e276ac0fa944cecc375dc373751bbae27df78078b7aeae88a74f6a72a0eb9484",
+      "size_bytes": 2971,
+      "sha256": "90b9f538b255ef82ac9f778a4dc2c073a8b45db51db20173631182cc29590d1f",
       "symbols": []
     },
     {
@@ -287,8 +288,8 @@
       "path": "README.md",
       "type": "MD",
       "purpose": "Обзор документооборота, основных сценариев, семи журналов, демонстрации и установки.",
-      "size_bytes": 38578,
-      "sha256": "93ce4530dc89f99bd43ac1358ad3d73bc16c1acde24d79c35d6a3ad7ac40c4af",
+      "size_bytes": 38749,
+      "sha256": "c8dbaca5c6e590fd384d354f0aa723f8680b6e955281fec9317a5b19e86bd98a",
       "symbols": []
     },
     {
@@ -477,8 +478,8 @@
       "path": "bin/build-release.py",
       "type": "PY",
       "purpose": "Детерминированно собирает source и hosting ZIP по разрешённым путям и исключает рабочие данные и секреты.",
-      "size_bytes": 6503,
-      "sha256": "ba02e280d2ae8d0199b25dbb8376eb79e545161f2ce27daada6ee68107577308",
+      "size_bytes": 6530,
+      "sha256": "251a3ecddf67c278652aabecc10e5d9bc10fe734d0eaf0f9d3d491818d591528",
       "symbols": []
     },
     {
@@ -493,8 +494,8 @@
       "path": "bin/docs-inventory.py",
       "type": "PY",
       "purpose": "Пересчитывает полный каталог файлов, каталоги папок и SHA-256 реестр; --check проверяет воспроизводимость документов.",
-      "size_bytes": 39008,
-      "sha256": "21334bb2a1030e066fdfce676d06a8dcd65b90a2e4bc4c2f891232050f846f54",
+      "size_bytes": 39241,
+      "sha256": "dcc8c335db68ff44cf16081dff931a5d300e90f92663dd990ce70c3559da8aa4",
       "symbols": []
     },
     {
@@ -637,8 +638,8 @@
       "path": "docs/INDEX.md",
       "type": "MD",
       "purpose": "Основная навигация по пользовательской, эксплуатационной и технической документации продукта.",
-      "size_bytes": 6247,
-      "sha256": "ef5f571a48d95cd07a4b647339294059305261d53d90b57b96b9cadbb654ab40",
+      "size_bytes": 6301,
+      "sha256": "ac2bd16bd14433febf75e6f92f7baf72617b728c906f84e904201fd94131d72c",
       "symbols": []
     },
     {
@@ -655,6 +656,14 @@
       "purpose": "Эксплуатация, резервное копирование, восстановление, миграции и параметры хостинга.",
       "size_bytes": 6575,
       "sha256": "5233edd0c60ccc070cd8c287d631c61d83c02efb20be1e9412eebc9591b4650d",
+      "symbols": []
+    },
+    {
+      "path": "docs/PUBLIC_ENTRY.md",
+      "type": "MD",
+      "purpose": "Прямые адреса, единое оформление и безопасная индексация публичного входа.",
+      "size_bytes": 2214,
+      "sha256": "84ddb973464a3d38432c8d79467fcfe837f17290eed9854c36d920d45933a4ae",
       "symbols": []
     },
     {
@@ -1053,8 +1062,8 @@
       "path": "docs/nginx-location.conf.example",
       "type": "EXAMPLE",
       "purpose": "Пример Nginx locations для PHP, загрузок и запрета служебных каталогов.",
-      "size_bytes": 1018,
-      "sha256": "bf5f3b243dc95794f4ebf204a831d68330bdf317043dc8ef077552d758b09645",
+      "size_bytes": 1124,
+      "sha256": "48172689819b40b8c770f2da2b9045b5c4eaefa7e02c61624da3c53ed2b51983",
       "symbols": []
     },
     {
@@ -1422,8 +1431,8 @@
       "path": "includes/security.php",
       "type": "PHP",
       "purpose": "Общие CSRF-токены, проверки структуры запроса, JSON/HTML-ошибки и безопасные вспомогательные формы.",
-      "size_bytes": 3678,
-      "sha256": "fcfa3ebc954c25d5705b74dd7e6b479fc704bfb5ef86e24befe16a5ce2dea934",
+      "size_bytes": 3699,
+      "sha256": "e9c09735a566410cdde0550d3d271bbdc9781cd037d64d442f314157ab90037e",
       "symbols": [
         "csrfToken",
         "csrfField",
@@ -1452,8 +1461,8 @@
       "path": "index.php",
       "type": "PHP",
       "purpose": "Рабочий стол: статистика журналов, внимание к срокам, последние документы, распределение статусов и личный календарь.",
-      "size_bytes": 15097,
-      "sha256": "1ddc4491a147590abaf40c7e100dea50d959ad4711d5447d649ef38a47fa6ace",
+      "size_bytes": 15072,
+      "sha256": "726b5be33d1c228b3e3ffca49e5b3113b7b7a76578ef83eb22821ce9876b12bf",
       "symbols": []
     },
     {
@@ -1660,8 +1669,8 @@
       "path": "login.php",
       "type": "PHP",
       "purpose": "Вход по логину и паролю, ограничение попыток и новый токен сессии; отдельный вход по ролям синтетической демонстрации.",
-      "size_bytes": 10339,
-      "sha256": "4f8e99c4ee88b8e7955d54fb3563da9f71dff2f5b442139d67bfae785bf475fc",
+      "size_bytes": 19751,
+      "sha256": "2737c8626dfb5e20e9f8fbb740912b54947ecc137c2538a5c817b8c62185e151",
       "symbols": []
     },
     {
@@ -1711,7 +1720,7 @@
       "type": "JSON",
       "purpose": "Манифест авторства и SHA-256 защищённых файлов приложения.",
       "size_bytes": 9037,
-      "sha256": "dd4212bb25c103b54232a0369d5b475893e3e4dba6d0e3120f1030c9fe4a6a45",
+      "sha256": "2d05d4e8d703b8101a52c7b4bf296d4919741e34260fec1c08df45dc61962a17",
       "symbols": []
     },
     {
@@ -1719,7 +1728,15 @@
       "type": "SIG",
       "purpose": "RSA-подпись манифеста авторства, проверяемая открытым ключом.",
       "size_bytes": 513,
-      "sha256": "f4d3ad18d6af9ad1e7e0cb87c33871dbbffc961d6856b2ae72eccd7cd3d6d2bb",
+      "sha256": "48edca96a00f6f0524e04b80894f0aa5cd40e2d356e7ed35ea9139239286161b",
+      "symbols": []
+    },
+    {
+      "path": "robots.txt",
+      "type": "TXT",
+      "purpose": "Правила обхода канонической публичной страницы и закрытых рабочих маршрутов.",
+      "size_bytes": 135,
+      "sha256": "eb7dc6e7223f679073b806c2f8f682a4b609d5d9f2b66b6dc512a0dbb94c9b1d",
       "symbols": []
     },
     {
@@ -1776,6 +1793,14 @@
       "purpose": "Управляет мобильной навигацией, фокусом, закрытием окон и прокручиваемыми таблицами.",
       "size_bytes": 5262,
       "sha256": "109748a5ebbf25f394531d51374e8dc056347821e9a0a1f595176c52050d50a1",
+      "symbols": []
+    },
+    {
+      "path": "sitemap.xml",
+      "type": "XML",
+      "purpose": "Карта единственной публичной страницы для поисковых систем.",
+      "size_bytes": 154,
+      "sha256": "24256249c4d43933ed8b34e91d3f1a335f1a42213c0029c6cc841a6f68d1ef2f",
       "symbols": []
     },
     {

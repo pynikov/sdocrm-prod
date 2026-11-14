@@ -1,13 +1,13 @@
 # Полный каталог файлов SDOCRM 0.2.0
 
-**Файлы: 175. Каталоги: 21.** Каждый файл перечислен один раз; раскройте нужную папку.
+**Файлы: 178. Каталоги: 21.** Каждый файл перечислен один раз; раскройте нужную папку.
 
 [Структура](STRUCTURE.md) · [Машинный реестр](REPOSITORY_INVENTORY.json) · [Документация](INDEX.md)
 
 Учитываются Git-tracked файлы и неигнорируемые новые файлы рабочей копии. .git, секретные подключения, установочное состояние, рабочие данные, архивы выпуска и зависимости исключены правилами Git и явным списком приватных/runtime-путей генератора. Сам генерируемый реестр и его два Markdown-представления учитываются в количествах, но имеют size_bytes/sha256=null, чтобы избежать самоссылочных сумм. SHA-256 остальных файлов считается по точным байтам, без нормализации.
 
 <details>
-<summary><strong>Корневые файлы</strong> — 26 файлов</summary>
+<summary><strong>Корневые файлы</strong> — 28 файлов</summary>
 
 <table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th><th align="left">Тип</th></tr></thead><tbody>
 <tr><td><a href="../.gitattributes"><code>.gitattributes</code></a></td><td>Сохраняет точные байты файлов Git, включая подписанный код, без преобразования окончаний строк.</td><td>TEXT</td></tr>
@@ -34,7 +34,9 @@
 <tr><td><a href="../install.php"><code>install.php</code></a></td><td>Вход в браузерный мастер свежей установки с ранней проверкой PHP, обязательным авторством и перенаправлением после POST.</td><td>PHP</td></tr>
 <tr><td><a href="../login.php"><code>login.php</code></a></td><td>Вход по логину и паролю, ограничение попыток и новый токен сессии; отдельный вход по ролям синтетической демонстрации.</td><td>PHP</td></tr>
 <tr><td><a href="../logout.php"><code>logout.php</code></a></td><td>Завершает пользовательскую сессию через защищённый запрос.</td><td>PHP</td></tr>
+<tr><td><a href="../robots.txt"><code>robots.txt</code></a></td><td>Правила обхода канонической публичной страницы и закрытых рабочих маршрутов.</td><td>TXT</td></tr>
 <tr><td><a href="../script.js"><code>script.js</code></a></td><td>Управляет мобильной навигацией, фокусом, закрытием окон и прокручиваемыми таблицами.</td><td>JS</td></tr>
+<tr><td><a href="../sitemap.xml"><code>sitemap.xml</code></a></td><td>Карта единственной публичной страницы для поисковых систем.</td><td>XML</td></tr>
 <tr><td><a href="../style.css"><code>style.css</code></a></td><td>Общее адаптивное оформление рабочего стола, журналов, форм, администрирования и печати.</td><td>CSS</td></tr>
 </tbody></table>
 
@@ -126,7 +128,7 @@
 </details>
 
 <details>
-<summary><strong>docs/</strong> — 23 файла</summary>
+<summary><strong>docs/</strong> — 24 файла</summary>
 
 <table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th><th align="left">Тип</th></tr></thead><tbody>
 <tr><td><a href="../docs/API.md"><code>docs/API.md</code></a></td><td>Контракты внутренних JSON и файловых HTTP-маршрутов, аутентификация, CSRF и коды ошибок.</td><td>MD</td></tr>
@@ -138,6 +140,7 @@
 <tr><td><a href="../docs/INDEX.md"><code>docs/INDEX.md</code></a></td><td>Основная навигация по пользовательской, эксплуатационной и технической документации продукта.</td><td>MD</td></tr>
 <tr><td><a href="../docs/INSTALL.md"><code>docs/INSTALL.md</code></a></td><td>Установка на выделенный Linux/PHP/MySQL-домен, требования и безопасное восстановление прерванного мастера.</td><td>MD</td></tr>
 <tr><td><a href="../docs/OPERATIONS.md"><code>docs/OPERATIONS.md</code></a></td><td>Эксплуатация, резервное копирование, восстановление, миграции и параметры хостинга.</td><td>MD</td></tr>
+<tr><td><a href="../docs/PUBLIC_ENTRY.md"><code>docs/PUBLIC_ENTRY.md</code></a></td><td>Прямые адреса, единое оформление и безопасная индексация публичного входа.</td><td>MD</td></tr>
 <tr><td><a href="../docs/README.md"><code>docs/README.md</code></a></td><td>Короткий переход к основному указателю документации INDEX.md.</td><td>MD</td></tr>
 <tr><td><a href="../docs/RELEASE-0.2.0.md"><code>docs/RELEASE-0.2.0.md</code></a></td><td>Состав и изменения выпуска0.2.0, установка и ограничения.</td><td>MD</td></tr>
 <tr><td><a href="../docs/RELEASE.md"><code>docs/RELEASE.md</code></a></td><td>Постоянная процедура сборки, подписи, проверки и публикации архивов выпуска.</td><td>MD</td></tr>

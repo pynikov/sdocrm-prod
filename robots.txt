@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /
+Allow: /$
+Allow: /css/
+Allow: /robots.txt$
+Allow: /sitemap.xml$
+
+Sitemap: https://sdocrm.wdsr.ru/sitemap.xml

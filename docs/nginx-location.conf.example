@@ -4,7 +4,8 @@ client_max_body_size 25m;
 add_header X-Content-Type-Options nosniff always;
 add_header Referrer-Policy strict-origin-when-cross-origin always;
 add_header X-Frame-Options SAMEORIGIN always;
-add_header X-Robots-Tag "noindex, nofollow, noarchive" always;
+# PHP sets noindex on private responses and index only on the public demo root.
+# Do not add a blanket server noindex header: it would override the public entry policy.
 location ~ /\. { return 404; }
 location ~ ^/(?:config|includes|bin|migrations|docs|resources|tests|deploy|uploads|backups|logs|storage)(?:/|$) { return 404; }
 location ~ ^/(?:db|auth|functions|helpers|header|footer|backup_db|backup_files)\.php$ { return 404; }

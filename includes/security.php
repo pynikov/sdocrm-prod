@@ -1,6 +1,7 @@
 <?php
 require_once __DIR__ . '/attribution.php';
 SdoAttribution::bootstrap();
+if (PHP_SAPI !== 'cli') { header('X-Robots-Tag: noindex, nofollow, noarchive'); }
 require_once __DIR__ . '/demo.php';
 /** Shared request security. This file must never emit output on a valid request. */
 if (PHP_SAPI !== 'cli' && session_status() === PHP_SESSION_NONE) {
