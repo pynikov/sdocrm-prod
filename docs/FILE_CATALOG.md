@@ -1,13 +1,13 @@
 # Полный каталог файлов SDOCRM 0.2.0
 
-**Файлы: 178. Каталоги: 21.** Каждый файл перечислен один раз; раскройте нужную папку.
+**Файлы: 182. Каталоги: 22.** Каждый файл перечислен один раз; раскройте нужную папку.
 
 [Структура](STRUCTURE.md) · [Машинный реестр](REPOSITORY_INVENTORY.json) · [Документация](INDEX.md)
 
 Учитываются Git-tracked файлы и неигнорируемые новые файлы рабочей копии. .git, секретные подключения, установочное состояние, рабочие данные, архивы выпуска и зависимости исключены правилами Git и явным списком приватных/runtime-путей генератора. Сам генерируемый реестр и его два Markdown-представления учитываются в количествах, но имеют size_bytes/sha256=null, чтобы избежать самоссылочных сумм. SHA-256 остальных файлов считается по точным байтам, без нормализации.
 
 <details>
-<summary><strong>Корневые файлы</strong> — 28 файлов</summary>
+<summary><strong>Корневые файлы</strong> — 29 файлов</summary>
 
 <table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th><th align="left">Тип</th></tr></thead><tbody>
 <tr><td><a href="../.gitattributes"><code>.gitattributes</code></a></td><td>Сохраняет точные байты файлов Git, включая подписанный код, без преобразования окончаний строк.</td><td>TEXT</td></tr>
@@ -29,6 +29,7 @@
 <tr><td><a href="../footer.php"><code>footer.php</code></a></td><td>Закрывает рабочий контейнер и оболочку страницы, подключает общий футер.</td><td>PHP</td></tr>
 <tr><td><a href="../functions.php"><code>functions.php</code></a></td><td>Записывает аудит действий в audit_log и проверяет ссылки документов на удаляемые справочники.</td><td>PHP</td></tr>
 <tr><td><a href="../header.php"><code>header.php</code></a></td><td>Формирует общий HTML-каркас, боковую навигацию, контекст организации и подключение общих стилей и сценариев.</td><td>PHP</td></tr>
+<tr><td><a href="../help.html"><code>help.html</code></a></td><td>Публичное пользовательское руководство: роли, семь журналов, документы, файлы, задачи, архив и администрирование.</td><td>HTML</td></tr>
 <tr><td><a href="../helpers.php"><code>helpers.php</code></a></td><td>Вычисляет контрастный цвет текста для цветного статуса документа.</td><td>PHP</td></tr>
 <tr><td><a href="../index.php"><code>index.php</code></a></td><td>Рабочий стол: статистика журналов, внимание к срокам, последние документы, распределение статусов и личный календарь.</td><td>PHP</td></tr>
 <tr><td><a href="../install.php"><code>install.php</code></a></td><td>Вход в браузерный мастер свежей установки с ранней проверкой PHP, обязательным авторством и перенаправлением после POST.</td><td>PHP</td></tr>
@@ -83,6 +84,15 @@
 </details>
 
 <details>
+<summary><strong>assets/</strong> — 1 файл</summary>
+
+<table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th><th align="left">Тип</th></tr></thead><tbody>
+<tr><td><a href="../assets/sdocrm-mark.svg"><code>assets/sdocrm-mark.svg</code></a></td><td>Локальный знак SDOCRM для шапки и иллюстрации публичного руководства.</td><td>SVG</td></tr>
+</tbody></table>
+
+</details>
+
+<details>
 <summary><strong>bin/</strong> — 6 файлов</summary>
 
 <table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th><th align="left">Тип</th></tr></thead><tbody>
@@ -108,11 +118,12 @@
 </details>
 
 <details>
-<summary><strong>css/</strong> — 3 файла</summary>
+<summary><strong>css/</strong> — 4 файла</summary>
 
 <table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th><th align="left">Тип</th></tr></thead><tbody>
 <tr><td><a href="../css/attribution.css"><code>css/attribution.css</code></a></td><td>Оформление обязательной подписи автора в рабочих страницах, входе и установщике.</td><td>CSS</td></tr>
 <tr><td><a href="../css/calendar.css"><code>css/calendar.css</code></a></td><td>Оформление месячной сетки, задач и диалога календаря.</td><td>CSS</td></tr>
+<tr><td><a href="../css/help.css"><code>css/help.css</code></a></td><td>Общий адаптивный стиль руководств трёх CRM: шапка, содержание, разделы, поиск и подвал.</td><td>CSS</td></tr>
 <tr><td><a href="../css/installer.css"><code>css/installer.css</code></a></td><td>Самостоятельное адаптивное оформление шагов и форм браузерной установки.</td><td>CSS</td></tr>
 </tbody></table>
 
@@ -282,7 +293,7 @@
 </details>
 
 <details>
-<summary><strong>js/</strong> — 7 файлов</summary>
+<summary><strong>js/</strong> — 8 файлов</summary>
 
 <table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th><th align="left">Тип</th></tr></thead><tbody>
 <tr><td><a href="../js/attribution.js"><code>js/attribution.js</code></a></td><td>Поддерживает обязательное указание автора в браузерном интерфейсе.</td><td>JS</td></tr>
@@ -290,6 +301,7 @@
 <tr><td><a href="../js/dashboard.js"><code>js/dashboard.js</code></a></td><td>Анимирует статистику с точными значениями при печати и reduced-motion; ограничивает диапазон промежуточного счётчика.</td><td>JS</td></tr>
 <tr><td><a href="../js/date-mask.js"><code>js/date-mask.js</code></a></td><td>Совместимый пустой модуль: сохраняет нативный календарный ввод и ISO-отправку дат.</td><td>JS</td></tr>
 <tr><td><a href="../js/file-upload.js"><code>js/file-upload.js</code></a></td><td>Синхронизирует drag/drop и input.files, лимиты пакета, список и удаление ещё не загруженных файлов.</td><td>JS</td></tr>
+<tr><td><a href="../js/help.js"><code>js/help.js</code></a></td><td>Локальный поиск по руководству, раскрытие содержания и подсветка текущего раздела.</td><td>JS</td></tr>
 <tr><td><a href="../js/installer.js"><code>js/installer.js</code></a></td><td>Фокус ошибок, показ пароля и защита кнопки финальной установки от повторной отправки.</td><td>JS</td></tr>
 <tr><td><a href="../js/modal.js"><code>js/modal.js</code></a></td><td>Класс Modal и вспомогательные модальные окна быстрого добавления; работает с разметкой .modal.</td><td>JS</td></tr>
 </tbody></table>

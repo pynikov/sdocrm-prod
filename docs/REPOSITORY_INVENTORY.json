@@ -9,16 +9,16 @@
     "docs/STRUCTURE.md"
   ],
   "counts": {
-    "files": 178,
-    "directories_excluding_root": 21,
+    "files": 182,
+    "directories_excluding_root": 22,
     "types": {
       "CJS": 1,
-      "CSS": 4,
+      "CSS": 5,
       "EXAMPLE": 3,
-      "HTML": 1,
+      "HTML": 2,
       "INI": 1,
       "JPG": 5,
-      "JS": 8,
+      "JS": 9,
       "JSON": 5,
       "MD": 23,
       "PEM": 1,
@@ -26,7 +26,7 @@
       "PY": 4,
       "SIG": 1,
       "SQL": 1,
-      "SVG": 32,
+      "SVG": 33,
       "TEXT": 9,
       "TXT": 2,
       "XML": 1,
@@ -37,10 +37,10 @@
     {
       "path": ".",
       "purpose": "Корневые страницы, запуск приложения, стили и документы продукта.",
-      "direct_files": 28,
-      "direct_directories": 15,
-      "recursive_files": 178,
-      "recursive_directories": 21
+      "direct_files": 29,
+      "direct_directories": 16,
+      "recursive_files": 182,
+      "recursive_directories": 22
     },
     {
       "path": ".github",
@@ -75,6 +75,14 @@
       "recursive_directories": 0
     },
     {
+      "path": "assets",
+      "purpose": "Изображения и схемы технической документации.",
+      "direct_files": 1,
+      "direct_directories": 0,
+      "recursive_files": 1,
+      "recursive_directories": 0
+    },
+    {
       "path": "bin",
       "purpose": "CLI-инструменты установки, миграции, диагностики, наполнения демонстрации, сборки и документации.",
       "direct_files": 6,
@@ -93,9 +101,9 @@
     {
       "path": "css",
       "purpose": "Локальные стили календаря, установщика и обязательной подписи автора.",
-      "direct_files": 3,
+      "direct_files": 4,
       "direct_directories": 0,
-      "recursive_files": 3,
+      "recursive_files": 4,
       "recursive_directories": 0
     },
     {
@@ -165,9 +173,9 @@
     {
       "path": "js",
       "purpose": "Браузерные сценарии календаря, статистики, загрузки, диалогов, установки и авторства.",
-      "direct_files": 7,
+      "direct_files": 8,
       "direct_directories": 0,
-      "recursive_files": 7,
+      "recursive_files": 8,
       "recursive_directories": 0
     },
     {
@@ -256,8 +264,8 @@
       "path": "CHANGELOG.md",
       "type": "MD",
       "purpose": "История изменений продукта по выпускам.",
-      "size_bytes": 2971,
-      "sha256": "90b9f538b255ef82ac9f778a4dc2c073a8b45db51db20173631182cc29590d1f",
+      "size_bytes": 3600,
+      "sha256": "a5057f1e1a6a43f07d64e68744101076ceeb27ac84e549f28b1ca349bc0a90c4",
       "symbols": []
     },
     {
@@ -444,6 +452,14 @@
       "symbols": []
     },
     {
+      "path": "assets/sdocrm-mark.svg",
+      "type": "SVG",
+      "purpose": "Локальный знак SDOCRM для шапки и иллюстрации публичного руководства.",
+      "size_bytes": 1333,
+      "sha256": "aa255ced1f3ffee8824dfa73ff81d1217a8ec7e4c4ab387353af8d1c79cd4eb9",
+      "symbols": []
+    },
+    {
       "path": "auth.php",
       "type": "PHP",
       "purpose": "Проверяет актуальную сессию и роли; блокирует отложенные записи при отзыве прав или сессии.",
@@ -478,8 +494,8 @@
       "path": "bin/build-release.py",
       "type": "PY",
       "purpose": "Детерминированно собирает source и hosting ZIP по разрешённым путям и исключает рабочие данные и секреты.",
-      "size_bytes": 6530,
-      "sha256": "251a3ecddf67c278652aabecc10e5d9bc10fe734d0eaf0f9d3d491818d591528",
+      "size_bytes": 6551,
+      "sha256": "b1a5b9b67dc3b0f8dd5a75fb822c9979b1382a0785d0d583afb8526da60b0b61",
       "symbols": []
     },
     {
@@ -494,8 +510,8 @@
       "path": "bin/docs-inventory.py",
       "type": "PY",
       "purpose": "Пересчитывает полный каталог файлов, каталоги папок и SHA-256 реестр; --check проверяет воспроизводимость документов.",
-      "size_bytes": 39241,
-      "sha256": "dcc8c335db68ff44cf16081dff931a5d300e90f92663dd990ce70c3559da8aa4",
+      "size_bytes": 39961,
+      "sha256": "cac414c84b93e36ab0a85697878778fb58b324312fe8b773549e891743374651",
       "symbols": []
     },
     {
@@ -560,6 +576,14 @@
       "purpose": "Оформление месячной сетки, задач и диалога календаря.",
       "size_bytes": 3691,
       "sha256": "b5eb2aeda957e980dd6793d327fc7772a276b404a096210b8afba9bac1677fa2",
+      "symbols": []
+    },
+    {
+      "path": "css/help.css",
+      "type": "CSS",
+      "purpose": "Общий адаптивный стиль руководств трёх CRM: шапка, содержание, разделы, поиск и подвал.",
+      "size_bytes": 14194,
+      "sha256": "f2f442840cb347969f310eeb4cc668cc38825bf08e869f7e1ed82d759329c816",
       "symbols": []
     },
     {
@@ -662,8 +686,8 @@
       "path": "docs/PUBLIC_ENTRY.md",
       "type": "MD",
       "purpose": "Прямые адреса, единое оформление и безопасная индексация публичного входа.",
-      "size_bytes": 2214,
-      "sha256": "84ddb973464a3d38432c8d79467fcfe837f17290eed9854c36d920d45933a4ae",
+      "size_bytes": 2990,
+      "sha256": "ba72b4585626e40ef3d91e744c47ebfcd4488f0c0937222a9a7f39c3d4cbf13b",
       "symbols": []
     },
     {
@@ -1104,6 +1128,14 @@
         "sdoAssetUrl",
         "navItem"
       ]
+    },
+    {
+      "path": "help.html",
+      "type": "HTML",
+      "purpose": "Публичное пользовательское руководство: роли, семь журналов, документы, файлы, задачи, архив и администрирование.",
+      "size_bytes": 13430,
+      "sha256": "a10e34c2e0208bc4a13f5c4fd3b485ccca1f44280e2abbf5ef4576f8faaf115e",
+      "symbols": []
     },
     {
       "path": "helpers.php",
@@ -1650,6 +1682,14 @@
       "symbols": []
     },
     {
+      "path": "js/help.js",
+      "type": "JS",
+      "purpose": "Локальный поиск по руководству, раскрытие содержания и подсветка текущего раздела.",
+      "size_bytes": 2359,
+      "sha256": "c3b2c7a082a28583a0169da0d3c184ef8bc5a6d3c9fc615871f2c75db6aadf77",
+      "symbols": []
+    },
+    {
       "path": "js/installer.js",
       "type": "JS",
       "purpose": "Фокус ошибок, показ пароля и защита кнопки финальной установки от повторной отправки.",
@@ -1669,8 +1709,8 @@
       "path": "login.php",
       "type": "PHP",
       "purpose": "Вход по логину и паролю, ограничение попыток и новый токен сессии; отдельный вход по ролям синтетической демонстрации.",
-      "size_bytes": 19751,
-      "sha256": "049e60121ee6a9da8d9147f064a3f61b00cc1464bd06d3a2de3a099492766db8",
+      "size_bytes": 19904,
+      "sha256": "257321bac01bb0225e60fda33ac8781508696c3d2faadbb4d24825e6ffcd76d7",
       "symbols": []
     },
     {
@@ -1720,7 +1760,7 @@
       "type": "JSON",
       "purpose": "Манифест авторства и SHA-256 защищённых файлов приложения.",
       "size_bytes": 9037,
-      "sha256": "61493cf413381e4ada59b3aa84bd3ee52f30b2cf8d42f4588bf4b18176ad223c",
+      "sha256": "589827b8148ffb161365e0ba206eff5c735b218af2575493129cb47f81369814",
       "symbols": []
     },
     {
@@ -1728,7 +1768,7 @@
       "type": "SIG",
       "purpose": "RSA-подпись манифеста авторства, проверяемая открытым ключом.",
       "size_bytes": 513,
-      "sha256": "670f4bac7032461b49f20be3c2ea4d680729b87b6997100abd26d97b5a0e5653",
+      "sha256": "297ad9446ba690dabaeaef2fd00e3ac56389cea9edabdacddbf56583fe9e60f3",
       "symbols": []
     },
     {

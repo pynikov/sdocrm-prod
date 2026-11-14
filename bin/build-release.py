@@ -6,8 +6,8 @@ production configuration, database or uploaded documents belong in a release.
 import argparse,hashlib,json,re,stat,subprocess,zipfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
-ROOT_FILES={'.gitignore','.gitattributes','.htaccess','.user.ini','VERSION','LICENSE','NOTICE','README.md','CHANGELOG.md','robots.txt','sitemap.xml','INSTALL.html','archive.php','auth.php','backup_db.php','backup_files.php','db.php','download-release.php','footer.php','functions.php','header.php','helpers.php','index.php','install.php','login.php','logout.php','script.js','style.css'}
-SOURCE_DIRS={'admin','api','bin','config','css','docs','includes','journals','js','resources','tests','deploy','screenshots','.github'}
+ROOT_FILES={'.gitignore','.gitattributes','.htaccess','.user.ini','VERSION','LICENSE','NOTICE','README.md','CHANGELOG.md','robots.txt','sitemap.xml','INSTALL.html','help.html','archive.php','auth.php','backup_db.php','backup_files.php','db.php','download-release.php','footer.php','functions.php','header.php','helpers.php','index.php','install.php','login.php','logout.php','script.js','style.css'}
+SOURCE_DIRS={'assets','admin','api','bin','config','css','docs','includes','journals','js','resources','tests','deploy','screenshots','.github'}
 SKIP_PARTS={'.git','node_modules','vendor','__pycache__','dist','outputs','storage','logs','uploads','backups','test-results','.auth'}
 PRIVATE_PATHS={'config/database.php','config/install.pointer.json','config/install.lock','config/install-state.json'}
 PUBLIC_RESOURCES={'resources/.htaccess','resources/attribution.json','resources/attribution.sig','resources/attribution-public.pem'}
