@@ -6,15 +6,69 @@
 
 ## Журналы и стабильные ключи
 
-| Ключ маршрута и вложений | Активная таблица | Архив | Главная дата | Особые поля |
-|---|---|---|---|---|
-|appeals|appeals|appeals_archive|reg_date|applicant_info, resolution, execution_note, status_id|
-|incoming|incoming|incoming_archive|reg_date|counterparty_id, ext_number, ext_date, responsible_id, due_date, execution_note, status_id|
-|incoming_dtszn|incoming_dtszn|incoming_dtszn_archive|reg_date|Те же поля, что incoming; самостоятельная нумерация|
-|internal|internal_docs|internal_docs_archive|reg_date|responsible_id, status_id|
-|outgoing|outgoing|outgoing_archive|reg_date|counterparty_id|
-|correspondence|correspondence|correspondence_archive|reg_date|counterparty_id|
-|orders|orders|orders_archive|order_date|subject вместо content|
+<table width="100%">
+<thead>
+<tr>
+<th align="left">Ключ маршрута и вложений</th>
+<th align="left">Активная таблица</th>
+<th align="left">Архив</th>
+<th align="left">Главная дата</th>
+<th align="left">Особые поля</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>appeals</td>
+<td>appeals</td>
+<td>appeals_archive</td>
+<td>reg_date</td>
+<td>applicant_info, resolution, execution_note, status_id</td>
+</tr>
+<tr>
+<td>incoming</td>
+<td>incoming</td>
+<td>incoming_archive</td>
+<td>reg_date</td>
+<td>counterparty_id, ext_number, ext_date, responsible_id, due_date, execution_note, status_id</td>
+</tr>
+<tr>
+<td>incoming_dtszn</td>
+<td>incoming_dtszn</td>
+<td>incoming_dtszn_archive</td>
+<td>reg_date</td>
+<td>Те же поля, что incoming; самостоятельная нумерация</td>
+</tr>
+<tr>
+<td>internal</td>
+<td>internal_docs</td>
+<td>internal_docs_archive</td>
+<td>reg_date</td>
+<td>responsible_id, status_id</td>
+</tr>
+<tr>
+<td>outgoing</td>
+<td>outgoing</td>
+<td>outgoing_archive</td>
+<td>reg_date</td>
+<td>counterparty_id</td>
+</tr>
+<tr>
+<td>correspondence</td>
+<td>correspondence</td>
+<td>correspondence_archive</td>
+<td>reg_date</td>
+<td>counterparty_id</td>
+</tr>
+<tr>
+<td>orders</td>
+<td>orders</td>
+<td>orders_archive</td>
+<td>order_date</td>
+<td>subject вместо content</td>
+</tr>
+</tbody>
+</table>
+
 
 Названия журналов и меню находятся в `settings`, SQL-имена и ключи остаются стабильными. Переименование «Дополнительных входящих» не переименовывает `incoming_dtszn` и не перемещает файлы.
 
@@ -33,19 +87,61 @@
 
 ## Служебные таблицы
 
-| Таблица | Назначение |
-|---|---|
-|users|Логины, bcrypt-хеши, роль, блокировка входа и текущий токен сессии|
-|settings|Уникальные ключи настройки организации, меню, журналов и служебных маркеров установки/миграции/демонстрации|
-|statuses|Имя, цвет и отдельная семантика завершения документа|
-|responsibles|Исполнители с должностью, контактами и active/inactive; не тождественны пользователям|
-|counterparties|Имена, контакты и необязательный ИНН участников документооборота|
-|login_log|Успехи/ошибки входа, время, логин и IP|
-|audit_log|Действие, объект, пользователь, старые/новые значения и контекст запроса|
-|calendar_tasks|Личные календарные задачи владельца|
-|record_locks|Совместимая таблица блокировок записей; текущая защита конкурирующего сохранения использует snapshots и named lock, а не обещание live-блокировки редактора|
-|saved_filters|Личные сохранённые критерии фильтра обращений в JSON-тексте|
-|attachments|Метаданные, версии и связь приватного файла с документом|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Таблица</th>
+<th align="left" width="670">Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>users</td>
+<td>Логины, bcrypt-хеши, роль, блокировка входа и текущий токен сессии</td>
+</tr>
+<tr>
+<td>settings</td>
+<td>Уникальные ключи настройки организации, меню, журналов и служебных маркеров установки/миграции/демонстрации</td>
+</tr>
+<tr>
+<td>statuses</td>
+<td>Имя, цвет и отдельная семантика завершения документа</td>
+</tr>
+<tr>
+<td>responsibles</td>
+<td>Исполнители с должностью, контактами и active/inactive; не тождественны пользователям</td>
+</tr>
+<tr>
+<td>counterparties</td>
+<td>Имена, контакты и необязательный ИНН участников документооборота</td>
+</tr>
+<tr>
+<td>login_log</td>
+<td>Успехи/ошибки входа, время, логин и IP</td>
+</tr>
+<tr>
+<td>audit_log</td>
+<td>Действие, объект, пользователь, старые/новые значения и контекст запроса</td>
+</tr>
+<tr>
+<td>calendar_tasks</td>
+<td>Личные календарные задачи владельца</td>
+</tr>
+<tr>
+<td>record_locks</td>
+<td>Совместимая таблица блокировок записей; текущая защита конкурирующего сохранения использует snapshots и named lock, а не обещание live-блокировки редактора</td>
+</tr>
+<tr>
+<td>saved_filters</td>
+<td>Личные сохранённые критерии фильтра обращений в JSON-тексте</td>
+</tr>
+<tr>
+<td>attachments</td>
+<td>Метаданные, версии и связь приватного файла с документом</td>
+</tr>
+</tbody>
+</table>
+
 
 ## Даты и настройки соединения
 
@@ -58,16 +154,49 @@
 <details>
 <summary><strong>users</strong> — 8 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`username`|`varchar(50) NOT NULL`|
-|`password`|`varchar(255) NOT NULL`|
-|`name`|`varchar(100) NOT NULL`|
-|`role`|`enum('admin','editor','observer') NOT NULL`|
-|`failed_attempts`|`int DEFAULT '0'`|
-|`locked_until`|`datetime DEFAULT NULL`|
-|`session_token`|`varchar(64) DEFAULT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>username</code></td>
+<td><code>varchar(50) NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>password</code></td>
+<td><code>varchar(255) NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>name</code></td>
+<td><code>varchar(100) NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>role</code></td>
+<td><code>enum('admin','editor','observer') NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>failed_attempts</code></td>
+<td><code>int DEFAULT '0'</code></td>
+</tr>
+<tr>
+<td><code>locked_until</code></td>
+<td><code>datetime DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>session_token</code></td>
+<td><code>varchar(64) DEFAULT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -83,13 +212,37 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>settings</strong> — 5 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`setting_key`|`varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL`|
-|`setting_value`|`text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci`|
-|`created_at`|`timestamp NULL DEFAULT CURRENT_TIMESTAMP`|
-|`updated_at`|`timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>setting_key</code></td>
+<td><code>varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>setting_value</code></td>
+<td><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>updated_at</code></td>
+<td><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -105,12 +258,33 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci.
 <details>
 <summary><strong>statuses</strong> — 4 поля</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`name`|`varchar(50) NOT NULL`|
-|`color`|`varchar(20) NOT NULL`|
-|`is_completed`|`tinyint(1) NOT NULL DEFAULT '0'`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>name</code></td>
+<td><code>varchar(50) NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>color</code></td>
+<td><code>varchar(20) NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>is_completed</code></td>
+<td><code>tinyint(1) NOT NULL DEFAULT '0'</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -126,13 +300,37 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>responsibles</strong> — 5 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`name`|`varchar(100) NOT NULL`|
-|`position`|`varchar(255) DEFAULT NULL`|
-|`contact_info`|`text`|
-|`status`|`enum('active','inactive') DEFAULT 'active'`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>name</code></td>
+<td><code>varchar(100) NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>position</code></td>
+<td><code>varchar(255) DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>contact_info</code></td>
+<td><code>text</code></td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td><code>enum('active','inactive') DEFAULT 'active'</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -148,13 +346,37 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>counterparties</strong> — 5 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`name`|`varchar(255) NOT NULL`|
-|`contact_info`|`text`|
-|`inn`|`varchar(16) DEFAULT NULL`|
-|`created_at`|`timestamp NULL DEFAULT CURRENT_TIMESTAMP`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>name</code></td>
+<td><code>varchar(255) NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>contact_info</code></td>
+<td><code>text</code></td>
+</tr>
+<tr>
+<td><code>inn</code></td>
+<td><code>varchar(16) DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -170,14 +392,41 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>login_log</strong> — 6 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`user_id`|`int DEFAULT NULL`|
-|`username`|`varchar(50) DEFAULT NULL`|
-|`login_time`|`datetime NOT NULL`|
-|`success`|`tinyint(1) NOT NULL`|
-|`ip_address`|`varchar(45) NOT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>user_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>username</code></td>
+<td><code>varchar(50) DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>login_time</code></td>
+<td><code>datetime NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>success</code></td>
+<td><code>tinyint(1) NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>ip_address</code></td>
+<td><code>varchar(45) NOT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -194,19 +443,61 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>audit_log</strong> — 11 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`user_id`|`int DEFAULT NULL`|
-|`username`|`varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL`|
-|`action`|`varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL`|
-|`table_name`|`varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL`|
-|`record_id`|`int DEFAULT NULL`|
-|`old_values`|`text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci`|
-|`new_values`|`text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci`|
-|`ip_address`|`varchar(45) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL`|
-|`user_agent`|`text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci`|
-|`created_at`|`timestamp NULL DEFAULT CURRENT_TIMESTAMP`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>user_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>username</code></td>
+<td><code>varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>action</code></td>
+<td><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>table_name</code></td>
+<td><code>varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>record_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>old_values</code></td>
+<td><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td>
+</tr>
+<tr>
+<td><code>new_values</code></td>
+<td><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td>
+</tr>
+<tr>
+<td><code>ip_address</code></td>
+<td><code>varchar(45) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>user_agent</code></td>
+<td><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -225,15 +516,45 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci.
 <details>
 <summary><strong>calendar_tasks</strong> — 7 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`user_id`|`int NOT NULL`|
-|`task_date`|`date NOT NULL`|
-|`title`|`varchar(255) NOT NULL`|
-|`description`|`text`|
-|`created_at`|`timestamp NULL DEFAULT CURRENT_TIMESTAMP`|
-|`updated_at`|`timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>user_id</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>task_date</code></td>
+<td><code>date NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>title</code></td>
+<td><code>varchar(255) NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td><code>text</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>updated_at</code></td>
+<td><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -250,14 +571,41 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>record_locks</strong> — 6 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`journal`|`varchar(20) NOT NULL`|
-|`record_id`|`int NOT NULL`|
-|`user_id`|`int NOT NULL`|
-|`lock_time`|`datetime NOT NULL`|
-|`lock_expires`|`datetime NOT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>journal</code></td>
+<td><code>varchar(20) NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>record_id</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>user_id</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>lock_time</code></td>
+<td><code>datetime NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>lock_expires</code></td>
+<td><code>datetime NOT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -275,13 +623,37 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>saved_filters</strong> — 5 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`user_id`|`int NOT NULL`|
-|`journal`|`varchar(50) NOT NULL`|
-|`name`|`varchar(255) NOT NULL`|
-|`criteria`|`text`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>user_id</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>journal</code></td>
+<td><code>varchar(50) NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>name</code></td>
+<td><code>varchar(255) NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>criteria</code></td>
+<td><code>text</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -298,17 +670,53 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>attachments</strong> — 9 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`journal`|`varchar(20) NOT NULL`|
-|`record_id`|`int NOT NULL`|
-|`group_id`|`int DEFAULT NULL`|
-|`orig_name`|`varchar(255) NOT NULL`|
-|`stored_name`|`varchar(255) NOT NULL`|
-|`version`|`int NOT NULL`|
-|`uploaded_by`|`int DEFAULT NULL`|
-|`uploaded_at`|`datetime NOT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>journal</code></td>
+<td><code>varchar(20) NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>record_id</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>group_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>orig_name</code></td>
+<td><code>varchar(255) NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>stored_name</code></td>
+<td><code>varchar(255) NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>version</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>uploaded_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>uploaded_at</code></td>
+<td><code>datetime NOT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -327,21 +735,69 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>appeals</strong> — 13 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`reg_no`|`varchar(50) NOT NULL`|
-|`year`|`year NOT NULL`|
-|`reg_date`|`date NOT NULL`|
-|`applicant_info`|`text NOT NULL`|
-|`content`|`text NOT NULL`|
-|`resolution`|`text`|
-|`execution_note`|`text`|
-|`status_id`|`int DEFAULT NULL`|
-|`created_at`|`datetime DEFAULT CURRENT_TIMESTAMP`|
-|`updated_at`|`datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP`|
-|`created_by`|`int DEFAULT NULL`|
-|`updated_by`|`int DEFAULT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>reg_no</code></td>
+<td><code>varchar(50) NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td><code>year NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>reg_date</code></td>
+<td><code>date NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>applicant_info</code></td>
+<td><code>text NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>content</code></td>
+<td><code>text NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>resolution</code></td>
+<td><code>text</code></td>
+</tr>
+<tr>
+<td><code>execution_note</code></td>
+<td><code>text</code></td>
+</tr>
+<tr>
+<td><code>status_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>updated_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>created_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>updated_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -365,24 +821,81 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>incoming</strong> — 16 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`reg_no`|`int NOT NULL`|
-|`year`|`year NOT NULL`|
-|`reg_date`|`date NOT NULL`|
-|`counterparty_id`|`int NOT NULL`|
-|`ext_number`|`varchar(100) DEFAULT ''`|
-|`ext_date`|`date DEFAULT NULL`|
-|`content`|`text NOT NULL`|
-|`responsible_id`|`int DEFAULT NULL`|
-|`due_date`|`date DEFAULT NULL`|
-|`execution_note`|`text`|
-|`status_id`|`int DEFAULT NULL`|
-|`created_at`|`datetime DEFAULT CURRENT_TIMESTAMP`|
-|`updated_at`|`datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP`|
-|`created_by`|`int DEFAULT NULL`|
-|`updated_by`|`int DEFAULT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>reg_no</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td><code>year NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>reg_date</code></td>
+<td><code>date NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>counterparty_id</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>ext_number</code></td>
+<td><code>varchar(100) DEFAULT ''</code></td>
+</tr>
+<tr>
+<td><code>ext_date</code></td>
+<td><code>date DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>content</code></td>
+<td><code>text NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>responsible_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>due_date</code></td>
+<td><code>date DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>execution_note</code></td>
+<td><code>text</code></td>
+</tr>
+<tr>
+<td><code>status_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>updated_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>created_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>updated_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -409,24 +922,81 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>incoming_dtszn</strong> — 16 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`reg_no`|`int NOT NULL`|
-|`year`|`year NOT NULL`|
-|`reg_date`|`date NOT NULL`|
-|`counterparty_id`|`int NOT NULL`|
-|`ext_number`|`varchar(100) DEFAULT ''`|
-|`ext_date`|`date DEFAULT NULL`|
-|`content`|`text NOT NULL`|
-|`responsible_id`|`int DEFAULT NULL`|
-|`due_date`|`date DEFAULT NULL`|
-|`execution_note`|`text`|
-|`status_id`|`int DEFAULT NULL`|
-|`created_at`|`datetime DEFAULT CURRENT_TIMESTAMP`|
-|`updated_at`|`datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP`|
-|`created_by`|`int DEFAULT NULL`|
-|`updated_by`|`int DEFAULT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>reg_no</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td><code>year NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>reg_date</code></td>
+<td><code>date NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>counterparty_id</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>ext_number</code></td>
+<td><code>varchar(100) DEFAULT ''</code></td>
+</tr>
+<tr>
+<td><code>ext_date</code></td>
+<td><code>date DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>content</code></td>
+<td><code>text NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>responsible_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>due_date</code></td>
+<td><code>date DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>execution_note</code></td>
+<td><code>text</code></td>
+</tr>
+<tr>
+<td><code>status_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>updated_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>created_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>updated_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -453,19 +1023,61 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>internal_docs</strong> — 11 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`reg_no`|`int NOT NULL`|
-|`year`|`year NOT NULL`|
-|`reg_date`|`date NOT NULL`|
-|`content`|`text NOT NULL`|
-|`responsible_id`|`int DEFAULT NULL`|
-|`status_id`|`int DEFAULT NULL`|
-|`created_at`|`datetime DEFAULT CURRENT_TIMESTAMP`|
-|`updated_at`|`datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP`|
-|`created_by`|`int DEFAULT NULL`|
-|`updated_by`|`int DEFAULT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>reg_no</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td><code>year NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>reg_date</code></td>
+<td><code>date NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>content</code></td>
+<td><code>text NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>responsible_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>status_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>updated_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>created_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>updated_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -490,18 +1102,57 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>outgoing</strong> — 10 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`reg_no`|`int NOT NULL`|
-|`year`|`year NOT NULL`|
-|`reg_date`|`date NOT NULL`|
-|`counterparty_id`|`int NOT NULL`|
-|`content`|`text NOT NULL`|
-|`created_at`|`datetime DEFAULT CURRENT_TIMESTAMP`|
-|`updated_at`|`datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP`|
-|`created_by`|`int DEFAULT NULL`|
-|`updated_by`|`int DEFAULT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>reg_no</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td><code>year NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>reg_date</code></td>
+<td><code>date NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>counterparty_id</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>content</code></td>
+<td><code>text NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>updated_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>created_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>updated_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -524,18 +1175,57 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>correspondence</strong> — 10 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`reg_no`|`int NOT NULL`|
-|`year`|`year NOT NULL`|
-|`reg_date`|`date NOT NULL`|
-|`counterparty_id`|`int NOT NULL`|
-|`content`|`text NOT NULL`|
-|`created_at`|`datetime DEFAULT CURRENT_TIMESTAMP`|
-|`updated_at`|`datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP`|
-|`created_by`|`int DEFAULT NULL`|
-|`updated_by`|`int DEFAULT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>reg_no</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td><code>year NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>reg_date</code></td>
+<td><code>date NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>counterparty_id</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>content</code></td>
+<td><code>text NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>updated_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>created_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>updated_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -558,17 +1248,53 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>orders</strong> — 9 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`reg_no`|`int NOT NULL`|
-|`year`|`year NOT NULL`|
-|`order_date`|`date NOT NULL`|
-|`subject`|`text NOT NULL`|
-|`created_at`|`datetime DEFAULT CURRENT_TIMESTAMP`|
-|`updated_at`|`datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP`|
-|`created_by`|`int DEFAULT NULL`|
-|`updated_by`|`int DEFAULT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>reg_no</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td><code>year NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>order_date</code></td>
+<td><code>date NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>subject</code></td>
+<td><code>text NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>updated_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>created_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>updated_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -589,21 +1315,69 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>appeals_archive</strong> — 13 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`reg_no`|`varchar(50) NOT NULL`|
-|`year`|`year NOT NULL`|
-|`reg_date`|`date NOT NULL`|
-|`applicant_info`|`text NOT NULL`|
-|`content`|`text NOT NULL`|
-|`resolution`|`text`|
-|`execution_note`|`text`|
-|`status_id`|`int DEFAULT NULL`|
-|`created_at`|`datetime DEFAULT CURRENT_TIMESTAMP`|
-|`updated_at`|`datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP`|
-|`created_by`|`int DEFAULT NULL`|
-|`updated_by`|`int DEFAULT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>reg_no</code></td>
+<td><code>varchar(50) NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td><code>year NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>reg_date</code></td>
+<td><code>date NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>applicant_info</code></td>
+<td><code>text NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>content</code></td>
+<td><code>text NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>resolution</code></td>
+<td><code>text</code></td>
+</tr>
+<tr>
+<td><code>execution_note</code></td>
+<td><code>text</code></td>
+</tr>
+<tr>
+<td><code>status_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>updated_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>created_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>updated_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -624,24 +1398,81 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>incoming_archive</strong> — 16 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`reg_no`|`int NOT NULL`|
-|`year`|`year NOT NULL`|
-|`reg_date`|`date NOT NULL`|
-|`counterparty_id`|`int NOT NULL`|
-|`ext_number`|`varchar(100) DEFAULT ''`|
-|`ext_date`|`date DEFAULT NULL`|
-|`content`|`text NOT NULL`|
-|`responsible_id`|`int DEFAULT NULL`|
-|`due_date`|`date DEFAULT NULL`|
-|`execution_note`|`text`|
-|`status_id`|`int DEFAULT NULL`|
-|`created_at`|`datetime DEFAULT CURRENT_TIMESTAMP`|
-|`updated_at`|`datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP`|
-|`created_by`|`int DEFAULT NULL`|
-|`updated_by`|`int DEFAULT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>reg_no</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td><code>year NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>reg_date</code></td>
+<td><code>date NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>counterparty_id</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>ext_number</code></td>
+<td><code>varchar(100) DEFAULT ''</code></td>
+</tr>
+<tr>
+<td><code>ext_date</code></td>
+<td><code>date DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>content</code></td>
+<td><code>text NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>responsible_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>due_date</code></td>
+<td><code>date DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>execution_note</code></td>
+<td><code>text</code></td>
+</tr>
+<tr>
+<td><code>status_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>updated_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>created_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>updated_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -663,24 +1494,81 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>incoming_dtszn_archive</strong> — 16 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`reg_no`|`int NOT NULL`|
-|`year`|`year NOT NULL`|
-|`reg_date`|`date NOT NULL`|
-|`counterparty_id`|`int NOT NULL`|
-|`ext_number`|`varchar(100) DEFAULT ''`|
-|`ext_date`|`date DEFAULT NULL`|
-|`content`|`text NOT NULL`|
-|`responsible_id`|`int DEFAULT NULL`|
-|`due_date`|`date DEFAULT NULL`|
-|`execution_note`|`text`|
-|`status_id`|`int DEFAULT NULL`|
-|`created_at`|`datetime DEFAULT CURRENT_TIMESTAMP`|
-|`updated_at`|`datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP`|
-|`created_by`|`int DEFAULT NULL`|
-|`updated_by`|`int DEFAULT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>reg_no</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td><code>year NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>reg_date</code></td>
+<td><code>date NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>counterparty_id</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>ext_number</code></td>
+<td><code>varchar(100) DEFAULT ''</code></td>
+</tr>
+<tr>
+<td><code>ext_date</code></td>
+<td><code>date DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>content</code></td>
+<td><code>text NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>responsible_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>due_date</code></td>
+<td><code>date DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>execution_note</code></td>
+<td><code>text</code></td>
+</tr>
+<tr>
+<td><code>status_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>updated_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>created_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>updated_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -702,19 +1590,61 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>internal_docs_archive</strong> — 11 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`reg_no`|`int NOT NULL`|
-|`year`|`year NOT NULL`|
-|`reg_date`|`date NOT NULL`|
-|`content`|`text NOT NULL`|
-|`responsible_id`|`int DEFAULT NULL`|
-|`status_id`|`int DEFAULT NULL`|
-|`created_at`|`datetime DEFAULT CURRENT_TIMESTAMP`|
-|`updated_at`|`datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP`|
-|`created_by`|`int DEFAULT NULL`|
-|`updated_by`|`int DEFAULT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>reg_no</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td><code>year NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>reg_date</code></td>
+<td><code>date NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>content</code></td>
+<td><code>text NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>responsible_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>status_id</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>updated_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>created_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>updated_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -735,18 +1665,57 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>outgoing_archive</strong> — 10 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`reg_no`|`int NOT NULL`|
-|`year`|`year NOT NULL`|
-|`reg_date`|`date NOT NULL`|
-|`counterparty_id`|`int NOT NULL`|
-|`content`|`text NOT NULL`|
-|`created_at`|`datetime DEFAULT CURRENT_TIMESTAMP`|
-|`updated_at`|`datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP`|
-|`created_by`|`int DEFAULT NULL`|
-|`updated_by`|`int DEFAULT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>reg_no</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td><code>year NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>reg_date</code></td>
+<td><code>date NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>counterparty_id</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>content</code></td>
+<td><code>text NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>updated_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>created_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>updated_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -766,18 +1735,57 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>correspondence_archive</strong> — 10 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`reg_no`|`int NOT NULL`|
-|`year`|`year NOT NULL`|
-|`reg_date`|`date NOT NULL`|
-|`counterparty_id`|`int NOT NULL`|
-|`content`|`text NOT NULL`|
-|`created_at`|`datetime DEFAULT CURRENT_TIMESTAMP`|
-|`updated_at`|`datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP`|
-|`created_by`|`int DEFAULT NULL`|
-|`updated_by`|`int DEFAULT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>reg_no</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td><code>year NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>reg_date</code></td>
+<td><code>date NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>counterparty_id</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>content</code></td>
+<td><code>text NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>updated_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>created_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>updated_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 
@@ -797,17 +1805,53 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <details>
 <summary><strong>orders_archive</strong> — 9 полей</summary>
 
-| Поле | SQL-определение |
-|---|---|
-|`id`|`int NOT NULL AUTO_INCREMENT`|
-|`reg_no`|`int NOT NULL`|
-|`year`|`year NOT NULL`|
-|`order_date`|`date NOT NULL`|
-|`subject`|`text NOT NULL`|
-|`created_at`|`datetime DEFAULT CURRENT_TIMESTAMP`|
-|`updated_at`|`datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP`|
-|`created_by`|`int DEFAULT NULL`|
-|`updated_by`|`int DEFAULT NULL`|
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Поле</th>
+<th align="left" width="670">SQL-определение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+</tr>
+<tr>
+<td><code>reg_no</code></td>
+<td><code>int NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>year</code></td>
+<td><code>year NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>order_date</code></td>
+<td><code>date NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>subject</code></td>
+<td><code>text NOT NULL</code></td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>updated_at</code></td>
+<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+</tr>
+<tr>
+<td><code>created_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+<tr>
+<td><code>updated_by</code></td>
+<td><code>int DEFAULT NULL</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Индексы и ограничения:
 

@@ -1,0 +1,26 @@
+{
+  "purpose": "Точно проверенные публичные контрольные суммы и идентификаторы, не данные авторизации. Новые хеши текущих файлов проверяются по байтам отдельно.",
+  "reviewed_public_values": [
+    {
+      "file": "includes/attribution.php",
+      "values": [
+        "72214f57e80e000dba510e1d367d4d61e9d377827b71035688138bbe1cf32e57"
+      ]
+    },
+    {
+      "file": "resources/attribution.json",
+      "values": [
+        "55018e675937c6607dc1fde70f74fc5723c251f03d54cd8b666ab3af05b31c41",
+        "71e95691d70b4d0053bba5db20c5cea7c5b297e79461b3c7d6babbf1da8b5fb6"
+      ]
+    },
+    {
+      "file": "tools/security_public_values.json",
+      "values": [
+        "55018e675937c6607dc1fde70f74fc5723c251f03d54cd8b666ab3af05b31c41",
+        "71e95691d70b4d0053bba5db20c5cea7c5b297e79461b3c7d6babbf1da8b5fb6",
+        "72214f57e80e000dba510e1d367d4d61e9d377827b71035688138bbe1cf32e57"
+      ]
+    }
+  ]
+}

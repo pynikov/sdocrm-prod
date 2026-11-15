@@ -6,13 +6,49 @@
 
 ## Рабочее пространство
 
-| Экран | Маршрут | Кто открывает | Основные состояния |
-|---|---|---|---|
-| Вход | `login.php` | Без входа | Обычный вход; ошибка; ограничение попыток; в публичной демонстрации — выбор роли |
-| Главная | `index.php` | Все три роли | Выбранный год; заполненная или пустая статистика; контроль сроков входящих за все годы; последние документы; личный календарь |
-| Архив | `archive.php` | Все три роли читают; операции — по правам | Журнал, год, поиск; пустая выборка; документы и версии вложений |
-| Файл документа | `journals/download.php` | Авторизованные пользователи по правам | Скачивание доступной версии; отказ; отсутствующий или повреждённый файл |
-| Выход / смена роли | `logout.php` (POST) | Авторизованные | Завершение текущей сессии |
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="190">Экран</th>
+<th align="left" width="170">Маршрут</th>
+<th align="left" width="250">Кто открывает</th>
+<th align="left" width="390">Основные состояния</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Вход</td>
+<td><code>login.php</code></td>
+<td>Без входа</td>
+<td>Обычный вход; ошибка; ограничение попыток; в публичной демонстрации — выбор роли</td>
+</tr>
+<tr>
+<td>Главная</td>
+<td><code>index.php</code></td>
+<td>Все три роли</td>
+<td>Выбранный год; заполненная или пустая статистика; контроль сроков входящих за все годы; последние документы; личный календарь</td>
+</tr>
+<tr>
+<td>Архив</td>
+<td><code>archive.php</code></td>
+<td>Все три роли читают; операции — по правам</td>
+<td>Журнал, год, поиск; пустая выборка; документы и версии вложений</td>
+</tr>
+<tr>
+<td>Файл документа</td>
+<td><code>journals/download.php</code></td>
+<td>Авторизованные пользователи по правам</td>
+<td>Скачивание доступной версии; отказ; отсутствующий или повреждённый файл</td>
+</tr>
+<tr>
+<td>Выход / смена роли</td>
+<td><code>logout.php</code> (POST)</td>
+<td>Авторизованные</td>
+<td>Завершение текущей сессии</td>
+</tr>
+</tbody>
+</table>
+
 
 Общая оболочка: боковая навигация на широком экране, выдвижное меню на узком, переход к содержимому с клавиатуры, ссылка настроек администратора. Широкие таблицы прокручиваются по горизонтали; печать использует отдельное оформление без рабочей навигации.
 
@@ -20,15 +56,61 @@
 
 Каждый журнал имеет список с поиском, фильтрами, пагинацией и печатью, а также форму документа. Списки доступны всем трём ролям; создание и изменение — редактору и администратору. Наблюдатель не получает доступ к редакторской форме.
 
-| Стандартное название | Ключ | Список | Форма |
-|---|---|---|---|
-| Обращения | `appeals` | `journals/appeals_list.php` | `journals/appeals_form.php` |
-| Входящие документы | `incoming` | `journals/incoming_list.php` | `journals/incoming_form.php` |
-| Дополнительные входящие | `incoming_dtszn` | `journals/incoming_dtszn_list.php` | `journals/incoming_dtszn_form.php` |
-| Исходящие документы | `outgoing` | `journals/outgoing_list.php` | `journals/outgoing_form.php` |
-| Внутренние документы | `internal` | `journals/internal_list.php` | `journals/internal_form.php` |
-| Переписка | `correspondence` | `journals/correspondence_list.php` | `journals/correspondence_form.php` |
-| Приказы | `orders` | `journals/orders_list.php` | `journals/orders_form.php` |
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="190">Стандартное название</th>
+<th align="left" width="170">Ключ</th>
+<th align="left" width="250">Список</th>
+<th align="left" width="390">Форма</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Обращения</td>
+<td><code>appeals</code></td>
+<td><code>journals/appeals_list.php</code></td>
+<td><code>journals/appeals_form.php</code></td>
+</tr>
+<tr>
+<td>Входящие документы</td>
+<td><code>incoming</code></td>
+<td><code>journals/incoming_list.php</code></td>
+<td><code>journals/incoming_form.php</code></td>
+</tr>
+<tr>
+<td>Дополнительные входящие</td>
+<td><code>incoming_dtszn</code></td>
+<td><code>journals/incoming_dtszn_list.php</code></td>
+<td><code>journals/incoming_dtszn_form.php</code></td>
+</tr>
+<tr>
+<td>Исходящие документы</td>
+<td><code>outgoing</code></td>
+<td><code>journals/outgoing_list.php</code></td>
+<td><code>journals/outgoing_form.php</code></td>
+</tr>
+<tr>
+<td>Внутренние документы</td>
+<td><code>internal</code></td>
+<td><code>journals/internal_list.php</code></td>
+<td><code>journals/internal_form.php</code></td>
+</tr>
+<tr>
+<td>Переписка</td>
+<td><code>correspondence</code></td>
+<td><code>journals/correspondence_list.php</code></td>
+<td><code>journals/correspondence_form.php</code></td>
+</tr>
+<tr>
+<td>Приказы</td>
+<td><code>orders</code></td>
+<td><code>journals/orders_list.php</code></td>
+<td><code>journals/orders_form.php</code></td>
+</tr>
+</tbody>
+</table>
+
 
 Общий интерфейс формы реализован в [`includes/document_form.php`](../includes/document_form.php). Поля зависят от журнала: номер и год, даты, содержание, участники, статус, исполнитель и срок там, где они предусмотрены схемой. Вложения поддерживают несколько файлов и версии. Перед сохранением проверяются поля и ограничения загрузки; устаревшая форма не должна перезаписать более новую запись. При ошибке ввода показывается сообщение и сохраняется введённый текст. Удаление требует отдельного подтверждения.
 
@@ -40,16 +122,58 @@
 
 Все маршруты этого раздела доступны только администратору.
 
-| Раздел | Маршруты | Содержание |
-|---|---|---|
-| Обзор | `admin/index.php` | Переходы к управлению системой |
-| Пользователи | `admin/users.php`, `admin/user_form.php` | Учётные записи, роли и состояние доступа |
-| Контрагенты | `admin/counterparties.php`, `admin/counterparty_form.php` | Список и карточка контрагента |
-| Исполнители | `admin/responsibles.php`, `admin/responsible_form.php` | Список и карточка исполнителя |
-| Статусы | `admin/statuses.php` | Названия, цвета и признак завершения; защита от устаревшего изменения |
-| Настройки | `admin/settings.php` | Организация, подписи журналов, меню, контакты и размер страницы |
-| Журнал действий | `admin/audit_log.php` | Фильтры событий и раскрываемые подробности |
-| Резервные копии | `admin/backup.php`, `admin/download.php` | Создание и получение копий по административным правам |
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="250">Раздел</th>
+<th align="left" width="450">Маршруты</th>
+<th align="left" width="300">Содержание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Обзор</td>
+<td><code>admin/index.php</code></td>
+<td>Переходы к управлению системой</td>
+</tr>
+<tr>
+<td>Пользователи</td>
+<td><code>admin/users.php</code>, <code>admin/user_form.php</code></td>
+<td>Учётные записи, роли и состояние доступа</td>
+</tr>
+<tr>
+<td>Контрагенты</td>
+<td><code>admin/counterparties.php</code>, <code>admin/counterparty_form.php</code></td>
+<td>Список и карточка контрагента</td>
+</tr>
+<tr>
+<td>Исполнители</td>
+<td><code>admin/responsibles.php</code>, <code>admin/responsible_form.php</code></td>
+<td>Список и карточка исполнителя</td>
+</tr>
+<tr>
+<td>Статусы</td>
+<td><code>admin/statuses.php</code></td>
+<td>Названия, цвета и признак завершения; защита от устаревшего изменения</td>
+</tr>
+<tr>
+<td>Настройки</td>
+<td><code>admin/settings.php</code></td>
+<td>Организация, подписи журналов, меню, контакты и размер страницы</td>
+</tr>
+<tr>
+<td>Журнал действий</td>
+<td><code>admin/audit_log.php</code></td>
+<td>Фильтры событий и раскрываемые подробности</td>
+</tr>
+<tr>
+<td>Резервные копии</td>
+<td><code>admin/backup.php</code>, <code>admin/download.php</code></td>
+<td>Создание и получение копий по административным правам</td>
+</tr>
+</tbody>
+</table>
+
 
 В публичной демонстрации административные страницы доступны администратору для предварительного просмотра, кроме раздела резервных копий: его открытие и скачивание запрещены. Сервер запрещает изменения; обычные роли не повышаются до администратора. [Подробности режимов](DEMO.md).
 
@@ -57,14 +181,41 @@
 
 Маршрут `install.php` использует [`includes/installer_view.php`](../includes/installer_view.php) и отдельный движок установки. Поддерживается отдельный HTTPS-сайт в корне домена.
 
-| Шаг | Состояние интерфейса |
-|---|---|
-| `welcome` | Приветствие и подготовка доступа к хостингу |
-| `requirements` | Основные проверки; ошибки и предупреждения; успешные технические проверки в раскрываемом блоке |
-| `database` | Доступ к пустой базе; дополнительные параметры хранилища и часового пояса |
-| `administrator` | Организация, администратор и необязательный учебный пример |
-| `review` | Сводка без паролей и явное подтверждение установки |
-| `complete` | Результат и переход ко входу |
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="330">Шаг</th>
+<th align="left" width="670">Состояние интерфейса</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>welcome</code></td>
+<td>Приветствие и подготовка доступа к хостингу</td>
+</tr>
+<tr>
+<td><code>requirements</code></td>
+<td>Основные проверки; ошибки и предупреждения; успешные технические проверки в раскрываемом блоке</td>
+</tr>
+<tr>
+<td><code>database</code></td>
+<td>Доступ к пустой базе; дополнительные параметры хранилища и часового пояса</td>
+</tr>
+<tr>
+<td><code>administrator</code></td>
+<td>Организация, администратор и необязательный учебный пример</td>
+</tr>
+<tr>
+<td><code>review</code></td>
+<td>Сводка без паролей и явное подтверждение установки</td>
+</tr>
+<tr>
+<td><code>complete</code></td>
+<td>Результат и переход ко входу</td>
+</tr>
+</tbody>
+</table>
+
 
 Дополнительные состояния: ошибки заполнения, недоступная база, неготовый хостинг, заблокированный повторный запуск. Пароли не возвращаются в HTML-сводку. [Инструкция хостинга](INSTALL.md).
 

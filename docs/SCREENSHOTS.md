@@ -38,13 +38,43 @@
 
 ## Каталог оригиналов
 
-| Файл | Размер JPEG | Роль и состояние |
-|---|---:|---|
-| [Главная](../screenshots/0.2.0/sdocrm-public-demo-dashboard.jpg) | 1897 × 1900 | Администратор; заполненная публичная демонстрация |
-| [Вход](../screenshots/0.2.0/sdocrm-public-demo-login.jpg) | 1897 × 1276 | Без входа; выбор роли |
-| [Вход на телефоне](../screenshots/0.2.0/sdocrm-public-demo-mobile.jpg) | 375 × 1656 | Без входа; карточки ролей в одну колонку |
-| [Установщик](../screenshots/0.2.0/sdocrm-installer-desktop.jpg) | 1912 × 901 | Приветствие, до установки |
-| [Установщик на телефоне](../screenshots/0.2.0/sdocrm-installer-mobile.jpg) | 375 × 1183 | Приветствие, до установки |
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="250">Файл</th>
+<th align="left" width="450">Размер JPEG</th>
+<th align="left" width="300">Роль и состояние</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../screenshots/0.2.0/sdocrm-public-demo-dashboard.jpg">Главная</a></td>
+<td style="text-align:right">1897 × 1900</td>
+<td>Администратор; заполненная публичная демонстрация</td>
+</tr>
+<tr>
+<td><a href="../screenshots/0.2.0/sdocrm-public-demo-login.jpg">Вход</a></td>
+<td style="text-align:right">1897 × 1276</td>
+<td>Без входа; выбор роли</td>
+</tr>
+<tr>
+<td><a href="../screenshots/0.2.0/sdocrm-public-demo-mobile.jpg">Вход на телефоне</a></td>
+<td style="text-align:right">375 × 1656</td>
+<td>Без входа; карточки ролей в одну колонку</td>
+</tr>
+<tr>
+<td><a href="../screenshots/0.2.0/sdocrm-installer-desktop.jpg">Установщик</a></td>
+<td style="text-align:right">1912 × 901</td>
+<td>Приветствие, до установки</td>
+</tr>
+<tr>
+<td><a href="../screenshots/0.2.0/sdocrm-installer-mobile.jpg">Установщик на телефоне</a></td>
+<td style="text-align:right">375 × 1183</td>
+<td>Приветствие, до установки</td>
+</tr>
+</tbody>
+</table>
+
 
 Дата всех снимков — 08.11.2026, версия — 0.2.0. [Манифест](../screenshots/0.2.0/manifest.json) содержит роли, состояния, размеры и SHA-256 каждого оригинала. Снимки иллюстрируют указанные состояния; карта остальных экранов и состояний находится в [UI_MAP.md](UI_MAP.md).
 

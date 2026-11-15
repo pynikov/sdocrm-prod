@@ -1,19 +1,21 @@
 # Полный каталог файлов SDOCRM 0.2.0
 
-**Файлы: 182. Каталоги: 22.** Каждый файл перечислен один раз; раскройте нужную папку.
+**Файлы: 205. Каталоги: 24.** Каждый файл перечислен один раз; раскройте нужную папку.
 
 [Структура](STRUCTURE.md) · [Машинный реестр](REPOSITORY_INVENTORY.json) · [Документация](INDEX.md)
 
 Учитываются Git-tracked файлы и неигнорируемые новые файлы рабочей копии. .git, секретные подключения, установочное состояние, рабочие данные, архивы выпуска и зависимости исключены правилами Git и явным списком приватных/runtime-путей генератора. Сам генерируемый реестр и его два Markdown-представления учитываются в количествах, но имеют size_bytes/sha256=null, чтобы избежать самоссылочных сумм. SHA-256 остальных файлов считается по точным байтам, без нормализации.
 
 <details>
-<summary><strong>Корневые файлы</strong> — 29 файлов</summary>
+<summary><strong>Корневые файлы</strong> — 31 файл</summary>
 
 <table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th><th align="left">Тип</th></tr></thead><tbody>
+<tr><td><a href="../.editorconfig"><code>.editorconfig</code></a></td><td>Единые кодировка, окончания строк и пробелы.</td><td>TEXT</td></tr>
 <tr><td><a href="../.gitattributes"><code>.gitattributes</code></a></td><td>Сохраняет точные байты файлов Git, включая подписанный код, без преобразования окончаний строк.</td><td>TEXT</td></tr>
 <tr><td><a href="../.gitignore"><code>.gitignore</code></a></td><td>Исключает подключения, рабочие вложения, логи, резервные копии, установочные состояния и закрытые ключи.</td><td>TEXT</td></tr>
 <tr><td><a href="../.htaccess"><code>.htaccess</code></a></td><td>Закрывает служебные каталоги и файлы Apache, сохраняя доступ к рабочим страницам и установщику.</td><td>TEXT</td></tr>
 <tr><td><a href="../.user.ini"><code>.user.ini</code></a></td><td>Задаёт локальные параметры PHP для развёртывания на совместимом хостинге.</td><td>INI</td></tr>
+
 <tr><td><a href="../CHANGELOG.md"><code>CHANGELOG.md</code></a></td><td>История изменений продукта по выпускам.</td><td>MD</td></tr>
 <tr><td><a href="../INSTALL.html"><code>INSTALL.html</code></a></td><td>Самостоятельная инструкция установки через панель хостинга и браузерный мастер.</td><td>HTML</td></tr>
 <tr><td><a href="../LICENSE"><code>LICENSE</code></a></td><td>Условия лицензии исходного кода и распространения продукта.</td><td>TEXT</td></tr>
@@ -44,10 +46,12 @@
 </details>
 
 <details>
-<summary><strong>.github/workflows/</strong> — 1 файл</summary>
+<summary><strong>.github/workflows/</strong> — 3 файла</summary>
 
 <table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th><th align="left">Тип</th></tr></thead><tbody>
 <tr><td><a href="../.github/workflows/documentation.yml"><code>.github/workflows/documentation.yml</code></a></td><td>Сценарий GitHub Actions «documentation.yml»: ссылки и схемы документации, подпись исходников и локальные PHP/Node-проверки.</td><td>YML</td></tr>
+<tr><td><a href="../.github/workflows/publication.yml"><code>.github/workflows/publication.yml</code></a></td><td>Проверка всей доступной истории и публикуемых файлов на секреты.</td><td>YML</td></tr>
+
 </tbody></table>
 
 </details>
@@ -181,6 +185,30 @@
 <tr><td><a href="../docs/assets/structure.svg"><code>docs/assets/structure.svg</code></a></td><td>Векторная схема «Устройство репозитория» для документации.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/technologies.svg"><code>docs/assets/technologies.svg</code></a></td><td>Векторная схема «Технологии приложения и разработки» для документации.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/workflow.svg"><code>docs/assets/workflow.svg</code></a></td><td>Векторная схема «Рабочий путь документа» для документации.</td><td>SVG</td></tr>
+</tbody></table>
+
+</details>
+
+<details>
+<summary><strong>docs/assets/menu/</strong> — 16 файлов</summary>
+
+<table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th><th align="left">Тип</th></tr></thead><tbody>
+<tr><td><a href="../docs/assets/menu/01.svg"><code>docs/assets/menu/01.svg</code></a></td><td>Векторная схема «📌 О б з о р» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/02.svg"><code>docs/assets/menu/02.svg</code></a></td><td>Векторная схема «🔑 Д е м о и д о с т у п ы» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/03.svg"><code>docs/assets/menu/03.svg</code></a></td><td>Векторная схема «🛠️ У с т а н о в к а» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/04.svg"><code>docs/assets/menu/04.svg</code></a></td><td>Векторная схема «💻 О с н о в н ы е э к р а н ы» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/05.svg"><code>docs/assets/menu/05.svg</code></a></td><td>Векторная схема «🧭 А р х и т е к т у р а» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/06.svg"><code>docs/assets/menu/06.svg</code></a></td><td>Векторная схема «📂 С т р у к т у р а» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/07.svg"><code>docs/assets/menu/07.svg</code></a></td><td>Векторная схема «🌐 П у б л и ч н а я ч а с т ь» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/08.svg"><code>docs/assets/menu/08.svg</code></a></td><td>Векторная схема «👥 К а б и н е т ы» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/09.svg"><code>docs/assets/menu/09.svg</code></a></td><td>Векторная схема «🔐 А д м и н и с т р и р о в а н и е» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/10.svg"><code>docs/assets/menu/10.svg</code></a></td><td>Векторная схема «🔧 С е р в е р н а я ч а с т ь» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/11.svg"><code>docs/assets/menu/11.svg</code></a></td><td>Векторная схема «🧰 Т е х н о л о г и и» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/12.svg"><code>docs/assets/menu/12.svg</code></a></td><td>Векторная схема «💾 Б а з а д а н н ы х» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/13.svg"><code>docs/assets/menu/13.svg</code></a></td><td>Векторная схема «🕘 И с т о р и я» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/14.svg"><code>docs/assets/menu/14.svg</code></a></td><td>Векторная схема «📚 Д о к у м е н т а ц и я» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/15.svg"><code>docs/assets/menu/15.svg</code></a></td><td>Векторная схема «📦 С к а ч а т ь в е р с и ю» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/16.svg"><code>docs/assets/menu/16.svg</code></a></td><td>Векторная схема «🚀 О т к р ы т ь д е м о» для документации.</td><td>SVG</td></tr>
 </tbody></table>
 
 </details>
@@ -352,6 +380,17 @@
 <tr><td><a href="../tests/attribution.php"><code>tests/attribution.php</code></a></td><td>Проверяет RSA-подпись, защищённые файлы и серверную границу обязательного авторства.</td><td>PHP</td></tr>
 <tr><td><a href="../tests/dashboard.cjs"><code>tests/dashboard.cjs</code></a></td><td>Node-тест статистики: печать точных значений, отмена анимации, reduced-motion и отрицательный RAF timestamp.</td><td>CJS</td></tr>
 <tr><td><a href="../tests/documentation.py"><code>tests/documentation.py</code></a></td><td>Проверяет локальные ссылки/якоря, HTML-таблицы, SVG, снимки и SHA-256 неизменённых подписанных исходников.</td><td>PY</td></tr>
+</tbody></table>
+
+</details>
+
+<details>
+<summary><strong>tools/</strong> — 3 файла</summary>
+
+<table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th><th align="left">Тип</th></tr></thead><tbody>
+<tr><td><a href="../tools/check_publication.py"><code>tools/check_publication.py</code></a></td><td>Проверка Gitleaks с подтверждением публичных хешей вместо исключения каталогов.</td><td>PY</td></tr>
+
+<tr><td><a href="../tools/security_public_values.json"><code>tools/security_public_values.json</code></a></td><td>Проверенные открытые отпечатки и идентификаторы; данные авторизации отсутствуют.</td><td>JSON</td></tr>
 </tbody></table>
 
 </details>
