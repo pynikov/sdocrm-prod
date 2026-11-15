@@ -193,22 +193,22 @@
 <summary><strong>docs/assets/menu/</strong> — 16 файлов</summary>
 
 <table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th><th align="left">Тип</th></tr></thead><tbody>
-<tr><td><a href="../docs/assets/menu/01.svg"><code>docs/assets/menu/01.svg</code></a></td><td>Векторная схема «📌 О б з о р» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/02.svg"><code>docs/assets/menu/02.svg</code></a></td><td>Векторная схема «🔑 Д е м о и д о с т у п ы» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/03.svg"><code>docs/assets/menu/03.svg</code></a></td><td>Векторная схема «🛠️ У с т а н о в к а» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/04.svg"><code>docs/assets/menu/04.svg</code></a></td><td>Векторная схема «💻 О с н о в н ы е э к р а н ы» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/05.svg"><code>docs/assets/menu/05.svg</code></a></td><td>Векторная схема «🧭 А р х и т е к т у р а» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/06.svg"><code>docs/assets/menu/06.svg</code></a></td><td>Векторная схема «📂 С т р у к т у р а» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/07.svg"><code>docs/assets/menu/07.svg</code></a></td><td>Векторная схема «🌐 П у б л и ч н а я ч а с т ь» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/08.svg"><code>docs/assets/menu/08.svg</code></a></td><td>Векторная схема «👥 К а б и н е т ы» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/09.svg"><code>docs/assets/menu/09.svg</code></a></td><td>Векторная схема «🔐 А д м и н и с т р и р о в а н и е» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/10.svg"><code>docs/assets/menu/10.svg</code></a></td><td>Векторная схема «🔧 С е р в е р н а я ч а с т ь» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/11.svg"><code>docs/assets/menu/11.svg</code></a></td><td>Векторная схема «🧰 Т е х н о л о г и и» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/12.svg"><code>docs/assets/menu/12.svg</code></a></td><td>Векторная схема «💾 Б а з а д а н н ы х» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/13.svg"><code>docs/assets/menu/13.svg</code></a></td><td>Векторная схема «🕘 И с т о р и я» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/14.svg"><code>docs/assets/menu/14.svg</code></a></td><td>Векторная схема «📚 Д о к у м е н т а ц и я» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/15.svg"><code>docs/assets/menu/15.svg</code></a></td><td>Векторная схема «📦 С к а ч а т ь в е р с и ю» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/16.svg"><code>docs/assets/menu/16.svg</code></a></td><td>Векторная схема «🚀 О т к р ы т ь д е м о» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/01.svg"><code>docs/assets/menu/01.svg</code></a></td><td>Векторная схема «📌 Обзор» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/02.svg"><code>docs/assets/menu/02.svg</code></a></td><td>Векторная схема «🔑 Демо и доступы» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/03.svg"><code>docs/assets/menu/03.svg</code></a></td><td>Векторная схема «🛠️ Установка» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/04.svg"><code>docs/assets/menu/04.svg</code></a></td><td>Векторная схема «💻 Основные экраны» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/05.svg"><code>docs/assets/menu/05.svg</code></a></td><td>Векторная схема «🧭 Архитектура» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/06.svg"><code>docs/assets/menu/06.svg</code></a></td><td>Векторная схема «📂 Структура» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/07.svg"><code>docs/assets/menu/07.svg</code></a></td><td>Векторная схема «🌐 Публичная часть» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/08.svg"><code>docs/assets/menu/08.svg</code></a></td><td>Векторная схема «👥 Кабинеты» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/09.svg"><code>docs/assets/menu/09.svg</code></a></td><td>Векторная схема «🔐 Администрирование» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/10.svg"><code>docs/assets/menu/10.svg</code></a></td><td>Векторная схема «🔧 Серверная часть» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/11.svg"><code>docs/assets/menu/11.svg</code></a></td><td>Векторная схема «🧰 Технологии» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/12.svg"><code>docs/assets/menu/12.svg</code></a></td><td>Векторная схема «💾 База данных» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/13.svg"><code>docs/assets/menu/13.svg</code></a></td><td>Векторная схема «🕘 История» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/14.svg"><code>docs/assets/menu/14.svg</code></a></td><td>Векторная схема «📚 Документация» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/15.svg"><code>docs/assets/menu/15.svg</code></a></td><td>Векторная схема «📦 Скачать версию» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/16.svg"><code>docs/assets/menu/16.svg</code></a></td><td>Векторная схема «🚀 Открыть демо» для документации.</td><td>SVG</td></tr>
 </tbody></table>
 
 </details>
