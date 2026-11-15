@@ -194,15 +194,6 @@ def collect():
         children=[d for d in dirs if d!='.' and str(Path(d).parent).replace('\\','/')==path]
         description=FOLDERS.get(path)
         if path=='tools':description='Инструменты контроля оформления и безопасной публикации.'
-        if path=='tools':description='Инструменты контроля оформления и безопасной публикации.'
-        if path=='tools':description='Инструменты контроля оформления и безопасной публикации.'
-        if path=='tools':description='Инструменты контроля оформления и безопасной публикации.'
-        if path=='tools':description='Инструменты контроля оформления и безопасной публикации.'
-        if path=='tools':description='Инструменты контроля оформления и безопасной публикации.'
-        if path=='tools':description='Инструменты контроля оформления и безопасной публикации.'
-        if path=='tools':description='Инструменты контроля оформления и безопасной публикации.'
-        if path=='tools':description='Инструменты контроля оформления и безопасной публикации.'
-        if path=='tools':description='Инструменты контроля оформления и безопасной публикации.'
         if not description:
             if path.startswith('screenshots/'):description='Снимки экранов: '+path.removeprefix('screenshots/')+'.'
             elif path.startswith(('assets/','docs/assets/')):description='Иллюстрации документации: '+Path(path).name+'.'

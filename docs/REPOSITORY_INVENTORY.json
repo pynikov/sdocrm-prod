@@ -9,7 +9,7 @@
     "docs/STRUCTURE.md"
   ],
   "counts": {
-    "files": 205,
+    "files": 221,
     "directories_excluding_root": 24,
     "types": {
       "CJS": 1,
@@ -26,7 +26,7 @@
       "PY": 6,
       "SIG": 1,
       "SQL": 1,
-      "SVG": 49,
+      "SVG": 65,
       "TEXT": 10,
       "TXT": 2,
       "XML": 1,
@@ -39,7 +39,7 @@
       "purpose": "Корневые страницы, запуск приложения, стили и документы продукта.",
       "direct_files": 31,
       "direct_directories": 17,
-      "recursive_files": 205,
+      "recursive_files": 221,
       "recursive_directories": 24
     },
     {
@@ -119,7 +119,7 @@
       "purpose": "Пользовательские и технические руководства, схемы и каталоги продукта.",
       "direct_files": 24,
       "direct_directories": 1,
-      "recursive_files": 76,
+      "recursive_files": 92,
       "recursive_directories": 5
     },
     {
@@ -127,15 +127,15 @@
       "purpose": "Иллюстрации и векторные схемы технической документации.",
       "direct_files": 7,
       "direct_directories": 4,
-      "recursive_files": 52,
+      "recursive_files": 68,
       "recursive_directories": 4
     },
     {
       "path": "docs/assets/menu",
       "purpose": "Иллюстрации документации: menu.",
-      "direct_files": 16,
+      "direct_files": 32,
       "direct_directories": 0,
-      "recursive_files": 16,
+      "recursive_files": 32,
       "recursive_directories": 0
     },
     {
@@ -328,8 +328,8 @@
       "path": "README.md",
       "type": "MD",
       "purpose": "Обзор документооборота, основных сценариев, семи журналов, демонстрации и установки.",
-      "size_bytes": 39805,
-      "sha256": "b9cab0d90a8f2ff46435e3eaba5da32cb7fb75aceac516d7044342cf1c868bb8",
+      "size_bytes": 40973,
+      "sha256": "c3037af76d6d9b62963bd66f81a570c581b8c9fd1a59b129527255fad2d80372",
       "symbols": []
     },
     {
@@ -542,8 +542,8 @@
       "path": "bin/docs-inventory.py",
       "type": "PY",
       "purpose": "Пересчитывает полный каталог файлов, каталоги папок и SHA-256 реестр; --check проверяет воспроизводимость документов.",
-      "size_bytes": 42549,
-      "sha256": "4b0a514dd60f3d2cdafe5777d9d371b1823852bd4ea40c84e7c35c4cbc1d6f7b",
+      "size_bytes": 41235,
+      "sha256": "d8a029e9aafe83005f5df770deaef8ba1ea4bb109614bcb24d5802887364ff96",
       "symbols": []
     },
     {
@@ -835,131 +835,259 @@
       "symbols": []
     },
     {
+      "path": "docs/assets/menu/01-mobile.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «📌 Обзор» для документации.",
+      "size_bytes": 472,
+      "sha256": "aeff043d3c6361b4fd78a057819da68e14652b55e47e0b41460c9f04de2e7b56",
+      "symbols": []
+    },
+    {
       "path": "docs/assets/menu/01.svg",
       "type": "SVG",
       "purpose": "Векторная схема «📌 Обзор» для документации.",
-      "size_bytes": 311,
-      "sha256": "4ce78812cb6e2230274cfe807e55b14abfd532f52ca194998b42afad3a766bca",
+      "size_bytes": 467,
+      "sha256": "acab6ee74d360f9baf4c9b8bb6247bf6cdfc94458094c773d4fea4df86110e99",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/menu/02-mobile.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «🔑 Демо и доступы» для документации.",
+      "size_bytes": 559,
+      "sha256": "46947a79c691c52d69b1b189227583f42bc2931bb65cf8c9d1ecb781e1397598",
       "symbols": []
     },
     {
       "path": "docs/assets/menu/02.svg",
       "type": "SVG",
       "purpose": "Векторная схема «🔑 Демо и доступы» для документации.",
-      "size_bytes": 327,
-      "sha256": "8fb9a54fd99ce39ad897651055bcd2b6da7710eed28ffb9c069048c0aec098a4",
+      "size_bytes": 499,
+      "sha256": "f0b7b3606b1b74279b969b0fa5ebd79ffe59b47379965b19e3e2c8f9225bae1c",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/menu/03-mobile.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «🛠️ Установка» для документации.",
+      "size_bytes": 522,
+      "sha256": "61a333af5d646922d7d053960643a68ddf010d467348a1acbd342d8551ef4e54",
       "symbols": []
     },
     {
       "path": "docs/assets/menu/03.svg",
       "type": "SVG",
       "purpose": "Векторная схема «🛠️ Установка» для документации.",
-      "size_bytes": 325,
-      "sha256": "20b9e8458013c3cab82451ed3eb2eeecc1f19e72cd0f9bd9c98a70c67c3cb7a3",
+      "size_bytes": 489,
+      "sha256": "77ff068f040416838eecfacdd3da1875508da7361df751cfc907dbc917cdc259",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/menu/04-mobile.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «💻 Основные экраны» для документации.",
+      "size_bytes": 566,
+      "sha256": "b35d141dcd9bc1e617548a49e64266a796eec83fbb0fec57cf166df266973951",
       "symbols": []
     },
     {
       "path": "docs/assets/menu/04.svg",
       "type": "SVG",
       "purpose": "Векторная схема «💻 Основные экраны» для документации.",
-      "size_bytes": 330,
-      "sha256": "5383d77e458a238ca9884bda60cdb06ac0cbdf2c7169548338bb2ee6b20bef6d",
+      "size_bytes": 505,
+      "sha256": "fe0ba2ffd7deed944d018ce58757ea40d10ed2ccee41506d6c042ea83157bcac",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/menu/05-mobile.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «🧭 Архитектура» для документации.",
+      "size_bytes": 552,
+      "sha256": "37001a278a376bbd8801e7415b0426e935401436f8edbdb029e779f35940254c",
       "symbols": []
     },
     {
       "path": "docs/assets/menu/05.svg",
       "type": "SVG",
       "purpose": "Векторная схема «🧭 Архитектура» для документации.",
-      "size_bytes": 323,
-      "sha256": "70056c1ae182c770e0bda55816b4faf86ef1ba22b47939fad27104bc142a3867",
+      "size_bytes": 491,
+      "sha256": "f11233ea5e4e468722d9052a44b81af545509e054a206cf64d61825a1fd28dca",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/menu/06-mobile.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «📂 Структура» для документации.",
+      "size_bytes": 516,
+      "sha256": "48ffe5bb358029a1e3b14bcbb4ca37682a311ad7c8b29dd6f7998f6a3c2b646a",
       "symbols": []
     },
     {
       "path": "docs/assets/menu/06.svg",
       "type": "SVG",
       "purpose": "Векторная схема «📂 Структура» для документации.",
-      "size_bytes": 319,
-      "sha256": "1c0ce367d6dd5b28405daad01557caae82195a220309284fa07ca7a46b1ae4c3",
+      "size_bytes": 483,
+      "sha256": "87906d876e60ada018937e4ec2adf254ef57f470c4862c4ba66af933bc731d4b",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/menu/07-mobile.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «🌐 Публичная часть» для документации.",
+      "size_bytes": 565,
+      "sha256": "7845a1f74df1310e409dc7152532edfae6b57050c5721ae4c33b1f157bf66d1f",
       "symbols": []
     },
     {
       "path": "docs/assets/menu/07.svg",
       "type": "SVG",
       "purpose": "Векторная схема «🌐 Публичная часть» для документации.",
-      "size_bytes": 330,
-      "sha256": "23ce6ffacecee522726fe3e0d1b77cc22a8ca583b548f6312537a4fe0c548895",
+      "size_bytes": 505,
+      "sha256": "6ba88a77b9166cc14355107f2f5d68dc8c3188e932e75898cf61b50944fbf8a5",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/menu/08-mobile.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «👥 Кабинеты» для документации.",
+      "size_bytes": 512,
+      "sha256": "30bf1be81b97472e2ed6905ad962796ba7a0026248be1b1ebcceed1a12abfadc",
       "symbols": []
     },
     {
       "path": "docs/assets/menu/08.svg",
       "type": "SVG",
       "purpose": "Векторная схема «👥 Кабинеты» для документации.",
-      "size_bytes": 317,
-      "sha256": "91a6c1927099d7e2b9d2dcdefbc239405554ef574e8a235d883e6eb561e24316",
+      "size_bytes": 479,
+      "sha256": "8a9ff62e1d431951b8cdc40faa60076a4acbb7f367c4ca6ed1197bb2d67d8869",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/menu/09-mobile.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «🔐 Администрирование» для документации.",
+      "size_bytes": 604,
+      "sha256": "2e69f88a9ea5bdbd56fe07a0010b0f2089a6fab797d4a84db5640e197f427923",
       "symbols": []
     },
     {
       "path": "docs/assets/menu/09.svg",
       "type": "SVG",
       "purpose": "Векторная схема «🔐 Администрирование» для документации.",
-      "size_bytes": 335,
-      "sha256": "333bbe4eb0cd3d7e9e82d888a22e1207a8ebdc7e0fb4d0ac590c858dba4293bb",
+      "size_bytes": 515,
+      "sha256": "59f19f951d890db52af49ec120452cb027a5bb99217314c4dc3df9576baec59d",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/menu/10-mobile.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «🔧 Серверная часть» для документации.",
+      "size_bytes": 565,
+      "sha256": "cf8d013e2436bb6385ed4a9ddffa1379be98e674f87030dcdfc8f47fc5d93806",
       "symbols": []
     },
     {
       "path": "docs/assets/menu/10.svg",
       "type": "SVG",
       "purpose": "Векторная схема «🔧 Серверная часть» для документации.",
-      "size_bytes": 330,
-      "sha256": "c7d44e96749e49d24d3f440f36f1da9323b44d22fb048313d7fc6fb87c08dd24",
+      "size_bytes": 505,
+      "sha256": "72e87069a04bb46ad6d153fcc7876a58844b65b4413639a12f26957f919a26ef",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/menu/11-mobile.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «🧰 Технологии» для документации.",
+      "size_bytes": 520,
+      "sha256": "53212fd4c5a045f41ebe3bd07e276d09e472569a68669fff33fe0d3c7812a8af",
       "symbols": []
     },
     {
       "path": "docs/assets/menu/11.svg",
       "type": "SVG",
       "purpose": "Векторная схема «🧰 Технологии» для документации.",
-      "size_bytes": 321,
-      "sha256": "f7e9f9f814fffea1cd23363d2c4bd9c7fa3160d78da225ad82fcad7860e114b0",
+      "size_bytes": 487,
+      "sha256": "05cb12b3cd31304d92aac3b5c254c26b25d807951dc30eeea1d658a08ca2f906",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/menu/12-mobile.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «💾 База данных» для документации.",
+      "size_bytes": 549,
+      "sha256": "a77c9ad7668c32ee8aef23d138050fcbb42481608b6d018eb283cd2edbe391c1",
       "symbols": []
     },
     {
       "path": "docs/assets/menu/12.svg",
       "type": "SVG",
       "purpose": "Векторная схема «💾 База данных» для документации.",
-      "size_bytes": 322,
-      "sha256": "08a8cacac1a4d57aad98268769e3d49900d16d8dc8cb74fad6a3167f73bfe753",
+      "size_bytes": 489,
+      "sha256": "e8f1c20201dba7886fa5cd0a95f6bf36b80135602dd3acd6af915f2dd0807f59",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/menu/13-mobile.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «🕘 История» для документации.",
+      "size_bytes": 508,
+      "sha256": "fd0b84647027840e7839f9a0cfa9391f0f89b4f45ac84be27014299201b19e99",
       "symbols": []
     },
     {
       "path": "docs/assets/menu/13.svg",
       "type": "SVG",
       "purpose": "Векторная схема «🕘 История» для документации.",
-      "size_bytes": 315,
-      "sha256": "190816336a8f02c3a14072785aafaaeb57577ff16d931b8ca46d4bd35184305a",
+      "size_bytes": 475,
+      "sha256": "c6bb0b628de97451ce2aeb0f33b8a947894cc036f2f5bf3e3654b489adaa59bf",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/menu/14-mobile.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «📚 Документация» для документации.",
+      "size_bytes": 556,
+      "sha256": "dfea3ad6b79ef55900ae6c5bb94e58b2ae22b42094d01d3fc4c820d2ee634ca9",
       "symbols": []
     },
     {
       "path": "docs/assets/menu/14.svg",
       "type": "SVG",
       "purpose": "Векторная схема «📚 Документация» для документации.",
-      "size_bytes": 325,
-      "sha256": "04e1a3cfa7b1e0479be43188b4e8747b335b50a6912c1bcce83ba4f630fa4e8d",
+      "size_bytes": 495,
+      "sha256": "2ebb7e464e9bd63d79c9d77597c30a7ffa640bf5e09044bdd3fd2e80d4f7c57c",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/menu/15-mobile.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «📦 Скачать версию» для документации.",
+      "size_bytes": 562,
+      "sha256": "8f7ae14b1c15405dc637a82025f5fd91267338785b2d8c00573f51139e10be79",
       "symbols": []
     },
     {
       "path": "docs/assets/menu/15.svg",
       "type": "SVG",
       "purpose": "Векторная схема «📦 Скачать версию» для документации.",
-      "size_bytes": 328,
-      "sha256": "cbfbd3820b12d7c570fa3f0d93c8c97421cda5d66996ae1ddad9888b73f5d229",
+      "size_bytes": 501,
+      "sha256": "1081b63916a53fe38be508672543846769b2522aeeb831465b0e1f4a8935c5d8",
+      "symbols": []
+    },
+    {
+      "path": "docs/assets/menu/16-mobile.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «🚀 Открыть демо» для документации.",
+      "size_bytes": 554,
+      "sha256": "88d16a4db95fec20e3903ef0c87c669c01d84a090008f4fb6a2529263d5cec28",
       "symbols": []
     },
     {
       "path": "docs/assets/menu/16.svg",
       "type": "SVG",
       "purpose": "Векторная схема «🚀 Открыть демо» для документации.",
-      "size_bytes": 324,
-      "sha256": "92dec34507d4aa1906458ebfbcd354bc0d2e6b63b5ddf9474f6a3a8274a398c4",
+      "size_bytes": 493,
+      "sha256": "f2c4f41a7e63d78efc3042fee4405f899890cfe983bf5330e2f8822cd69d452e",
       "symbols": []
     },
     {

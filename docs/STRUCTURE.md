@@ -1,13 +1,13 @@
 # Структура SDOCRM 0.2.0
 
-**Файлы: 205 · Каталоги без корня: 24 · Строк с корнем: 25.**
+**Файлы: 221 · Каталоги без корня: 24 · Строк с корнем: 25.**
 
 Прямые количества относятся только к содержимому указанного каталога; рекурсивные включают всё его поддерево. Пустые неотслеживаемые папки не учитываются.
 
 [Все файлы](FILE_CATALOG.md) · [JSON-реестр](REPOSITORY_INVENTORY.json) · [Документация](INDEX.md)
 
 <table width="100%"><thead><tr><th align="left">Каталог</th><th align="left">Назначение</th><th align="left">Файлы напрямую</th><th align="left">Папки напрямую</th><th align="left">Файлы рекурсивно</th><th align="left">Папки рекурсивно</th></tr></thead><tbody>
-<tr><td><code>.</code></td><td>Корневые страницы, запуск приложения, стили и документы продукта.</td><td>31</td><td>17</td><td>205</td><td>24</td></tr>
+<tr><td><code>.</code></td><td>Корневые страницы, запуск приложения, стили и документы продукта.</td><td>31</td><td>17</td><td>221</td><td>24</td></tr>
 <tr><td><code>.github</code></td><td>Настройки репозитория и автоматических проверок GitHub.</td><td>0</td><td>1</td><td>3</td><td>1</td></tr>
 <tr><td><code>.github/workflows</code></td><td>Сценарии CI: проверка исходников, документации и тестов.</td><td>3</td><td>0</td><td>3</td><td>0</td></tr>
 <tr><td><code>admin</code></td><td>Административные страницы пользователей, справочников, настроек, аудита и резервных копий.</td><td>12</td><td>0</td><td>12</td><td>0</td></tr>
@@ -17,9 +17,9 @@
 <tr><td><code>config</code></td><td>Публичные шаблоны настройки и правила запрета доступа; рабочее подключение исключено из Git.</td><td>3</td><td>0</td><td>3</td><td>0</td></tr>
 <tr><td><code>css</code></td><td>Локальные стили календаря, установщика и обязательной подписи автора.</td><td>4</td><td>0</td><td>4</td><td>0</td></tr>
 <tr><td><code>deploy</code></td><td>Примеры интеграции проверки подписи в серверный запуск PHP.</td><td>1</td><td>0</td><td>1</td><td>0</td></tr>
-<tr><td><code>docs</code></td><td>Пользовательские и технические руководства, схемы и каталоги продукта.</td><td>24</td><td>1</td><td>76</td><td>5</td></tr>
-<tr><td><code>docs/assets</code></td><td>Иллюстрации и векторные схемы технической документации.</td><td>7</td><td>4</td><td>52</td><td>4</td></tr>
-<tr><td><code>docs/assets/menu</code></td><td>Иллюстрации документации: menu.</td><td>16</td><td>0</td><td>16</td><td>0</td></tr>
+<tr><td><code>docs</code></td><td>Пользовательские и технические руководства, схемы и каталоги продукта.</td><td>24</td><td>1</td><td>92</td><td>5</td></tr>
+<tr><td><code>docs/assets</code></td><td>Иллюстрации и векторные схемы технической документации.</td><td>7</td><td>4</td><td>68</td><td>4</td></tr>
+<tr><td><code>docs/assets/menu</code></td><td>Иллюстрации документации: menu.</td><td>32</td><td>0</td><td>32</td><td>0</td></tr>
 <tr><td><code>docs/assets/mobile</code></td><td>Шесть самостоятельных вертикальных SVG-схем для узкого экрана README.</td><td>6</td><td>0</td><td>6</td><td>0</td></tr>
 <tr><td><code>docs/assets/technology-logos</code></td><td>Оригинальные логотипы Devicon с лицензией и источниками.</td><td>14</td><td>0</td><td>14</td><td>0</td></tr>
 <tr><td><code>docs/assets/wdsr</code></td><td>Семь SVG-значков социальных профилей разработчика, источники и лицензия CC0.</td><td>9</td><td>0</td><td>9</td><td>0</td></tr>
