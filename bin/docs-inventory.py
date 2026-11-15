@@ -199,6 +199,7 @@ def collect():
         if path=='tools':description='Инструменты контроля оформления и безопасной публикации.'
         if path=='tools':description='Инструменты контроля оформления и безопасной публикации.'
         if path=='tools':description='Инструменты контроля оформления и безопасной публикации.'
+        if path=='tools':description='Инструменты контроля оформления и безопасной публикации.'
         if not description:
             if path.startswith('screenshots/'):description='Снимки экранов: '+path.removeprefix('screenshots/')+'.'
             elif path.startswith(('assets/','docs/assets/')):description='Иллюстрации документации: '+Path(path).name+'.'

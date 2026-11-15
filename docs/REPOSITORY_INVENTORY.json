@@ -542,8 +542,8 @@
       "path": "bin/docs-inventory.py",
       "type": "PY",
       "purpose": "Пересчитывает полный каталог файлов, каталоги папок и SHA-256 реестр; --check проверяет воспроизводимость документов.",
-      "size_bytes": 41965,
-      "sha256": "9833b878e0a2c1cc5ed95d741cfed7320673abf2b6e09ac03992165255dc4a99",
+      "size_bytes": 42111,
+      "sha256": "30c2cdab3d552ed76ba00e726349963c776bb1ef339fc45a54448121f2b06fa3",
       "symbols": []
     },
     {
