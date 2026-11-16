@@ -1,6 +1,6 @@
 # Полный каталог файлов SDOCRM 0.2.0
 
-**Файлы: 382. Каталоги: 25.** Каждый файл перечислен один раз; раскройте нужную папку.
+**Файлы: 383. Каталоги: 25.** Каждый файл перечислен один раз; раскройте нужную папку.
 
 [Структура](STRUCTURE.md) · [Машинный реестр](REPOSITORY_INVENTORY.json) · [Документация](INDEX.md)
 
@@ -141,7 +141,7 @@
 </details>
 
 <details>
-<summary><strong>docs/</strong> — 24 файла</summary>
+<summary><strong>docs/</strong> — 25 файлов</summary>
 
 <table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th><th align="left">Тип</th></tr></thead><tbody>
 <tr><td><a href="../docs/API.md"><code>docs/API.md</code></a></td><td>Контракты внутренних JSON и файловых HTTP-маршрутов, аутентификация, CSRF и коды ошибок.</td><td>MD</td></tr>
@@ -166,6 +166,7 @@
 <tr><td><a href="../docs/SUPPLY.md"><code>docs/SUPPLY.md</code></a></td><td>Состав репозитория и архивов, исключение секретов и рабочих данных, воспроизводимость поставки.</td><td>MD</td></tr>
 <tr><td><a href="../docs/THIRD_PARTY_GRAPHICS.md"><code>docs/THIRD_PARTY_GRAPHICS.md</code></a></td><td>Происхождение оригинальных логотипов технологий, лицензия Devicon и ссылки на сохранённые источники.</td><td>MD</td></tr>
 <tr><td><a href="../docs/UI_MAP.md"><code>docs/UI_MAP.md</code></a></td><td>Карта экранов, действий и переходов рабочего интерфейса и установки.</td><td>MD</td></tr>
+<tr><td><a href="../docs/USER_GUIDE.md"><code>docs/USER_GUIDE.md</code></a></td><td>Руководство «Работа с документами SDOCRM».</td><td>MD</td></tr>
 <tr><td><a href="../docs/apache.conf.example"><code>docs/apache.conf.example</code></a></td><td>Пример Apache virtual host с закрытием служебных путей.</td><td>EXAMPLE</td></tr>
 <tr><td><a href="../docs/nginx-location.conf.example"><code>docs/nginx-location.conf.example</code></a></td><td>Пример Nginx locations для PHP, загрузок и запрета служебных каталогов.</td><td>EXAMPLE</td></tr>
 </tbody></table>
@@ -193,12 +194,12 @@
 <table width="100%"><thead><tr><th align="left">Файл</th><th align="left">Назначение</th><th align="left">Тип</th></tr></thead><tbody>
 <tr><td><a href="../docs/assets/menu/01-mobile.svg"><code>docs/assets/menu/01-mobile.svg</code></a></td><td>Векторная схема «📌 Обзор» для документации.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/01.svg"><code>docs/assets/menu/01.svg</code></a></td><td>Векторная схема «📌 Обзор» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/02-mobile.svg"><code>docs/assets/menu/02-mobile.svg</code></a></td><td>Векторная схема «🔑 Демо и доступы» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/02.svg"><code>docs/assets/menu/02.svg</code></a></td><td>Векторная схема «🔑 Демо и доступы» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/02-mobile.svg"><code>docs/assets/menu/02-mobile.svg</code></a></td><td>Векторная схема «🔑 Демо» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/02.svg"><code>docs/assets/menu/02.svg</code></a></td><td>Векторная схема «🔑 Демо» для документации.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/03-mobile.svg"><code>docs/assets/menu/03-mobile.svg</code></a></td><td>Векторная схема «🛠️ Установка» для документации.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/03.svg"><code>docs/assets/menu/03.svg</code></a></td><td>Векторная схема «🛠️ Установка» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/04-mobile.svg"><code>docs/assets/menu/04-mobile.svg</code></a></td><td>Векторная схема «💻 Основные экраны» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/04.svg"><code>docs/assets/menu/04.svg</code></a></td><td>Векторная схема «💻 Основные экраны» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/04-mobile.svg"><code>docs/assets/menu/04-mobile.svg</code></a></td><td>Векторная схема «💻 Экраны» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/04.svg"><code>docs/assets/menu/04.svg</code></a></td><td>Векторная схема «💻 Экраны» для документации.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/05-mobile.svg"><code>docs/assets/menu/05-mobile.svg</code></a></td><td>Векторная схема «🧭 Архитектура» для документации.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/05.svg"><code>docs/assets/menu/05.svg</code></a></td><td>Векторная схема «🧭 Архитектура» для документации.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/06-mobile.svg"><code>docs/assets/menu/06-mobile.svg</code></a></td><td>Векторная схема «📂 Структура» для документации.</td><td>SVG</td></tr>
@@ -207,14 +208,14 @@
 <tr><td><a href="../docs/assets/menu/07.svg"><code>docs/assets/menu/07.svg</code></a></td><td>Векторная схема «🌐 Публичная часть» для документации.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/08-mobile.svg"><code>docs/assets/menu/08-mobile.svg</code></a></td><td>Векторная схема «👥 Кабинеты» для документации.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/08.svg"><code>docs/assets/menu/08.svg</code></a></td><td>Векторная схема «👥 Кабинеты» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/09-mobile.svg"><code>docs/assets/menu/09-mobile.svg</code></a></td><td>Векторная схема «🔐 Администрирование» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/09.svg"><code>docs/assets/menu/09.svg</code></a></td><td>Векторная схема «🔐 Администрирование» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/10-mobile.svg"><code>docs/assets/menu/10-mobile.svg</code></a></td><td>Векторная схема «🔧 Серверная часть» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/10.svg"><code>docs/assets/menu/10.svg</code></a></td><td>Векторная схема «🔧 Серверная часть» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/09-mobile.svg"><code>docs/assets/menu/09-mobile.svg</code></a></td><td>Векторная схема «🔐 Управление» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/09.svg"><code>docs/assets/menu/09.svg</code></a></td><td>Векторная схема «🔐 Управление» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/10-mobile.svg"><code>docs/assets/menu/10-mobile.svg</code></a></td><td>Векторная схема «🔧 Компоненты» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/10.svg"><code>docs/assets/menu/10.svg</code></a></td><td>Векторная схема «🔧 Компоненты» для документации.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/11-mobile.svg"><code>docs/assets/menu/11-mobile.svg</code></a></td><td>Векторная схема «🧰 Технологии» для документации.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/11.svg"><code>docs/assets/menu/11.svg</code></a></td><td>Векторная схема «🧰 Технологии» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/12-mobile.svg"><code>docs/assets/menu/12-mobile.svg</code></a></td><td>Векторная схема «💾 База данных» для документации.</td><td>SVG</td></tr>
-<tr><td><a href="../docs/assets/menu/12.svg"><code>docs/assets/menu/12.svg</code></a></td><td>Векторная схема «💾 База данных» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/12-mobile.svg"><code>docs/assets/menu/12-mobile.svg</code></a></td><td>Векторная схема «💾 Данные» для документации.</td><td>SVG</td></tr>
+<tr><td><a href="../docs/assets/menu/12.svg"><code>docs/assets/menu/12.svg</code></a></td><td>Векторная схема «💾 Данные» для документации.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/13-mobile.svg"><code>docs/assets/menu/13-mobile.svg</code></a></td><td>Векторная схема «🕘 История» для документации.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/13.svg"><code>docs/assets/menu/13.svg</code></a></td><td>Векторная схема «🕘 История» для документации.</td><td>SVG</td></tr>
 <tr><td><a href="../docs/assets/menu/14-mobile.svg"><code>docs/assets/menu/14-mobile.svg</code></a></td><td>Векторная схема «📚 Документация» для документации.</td><td>SVG</td></tr>

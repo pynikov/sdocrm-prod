@@ -1,26 +1,47 @@
 <p align="center"><img src="docs/assets/product-mark.svg" width="112" alt="SDOCRM — знак документа"></p>
 <h1 align="center">SDOCRM</h1>
-<p align="center"><strong>Документы · Исполнители · Сроки · Архив</strong></p>
-<p align="center"><strong>Версия 0.2.0</strong> · Веб-приложение для документооборота организации</p>
-<p align="center"><a href="https://sdocrm.wdsr.ru/">🚀 <strong>Открыть демонстрацию</strong></a> · <a href="https://sdocrm.wdsr.ru/download-release.php">📦 <strong>Скачать установщик</strong></a> · <a href="docs/INDEX.md">📖 <strong>Документация</strong></a></p>
+
+<p align="center">Сотрудники организации регистрируют документы в журналах, назначают исполнителей и следят за сроками.</p>
+
+<p align="center">Веб-приложение для документооборота · Версия 0.2.0</p>
+
+<p align="center"><a href="https://sdocrm.wdsr.ru/"><strong>🚀 Открыть</strong></a> · <a href="https://sdocrm.wdsr.ru/download-release.php"><strong>📦 Скачать</strong></a> · <a href="docs/DEMO.md"><strong>🔑 Демонстрация</strong></a> · <a href="docs/INSTALL.md"><strong>🛠️ Установка</strong></a> · <a href="docs/INDEX.md"><strong>📚 Документация</strong></a></p>
 
 <a id="sections"></a>
 
 ### Разделы
 
 <table align="center" width="100%">
-<tr><td align="center" width="250"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Обзор"></picture></a></td><td align="center" width="250"><a href="#demo"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="🔑 Демо и доступы"></picture></a></td><td align="center" width="250"><a href="#installation"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🛠️ Установка"></picture></a></td><td align="center" width="250"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="💻 Основные экраны"></picture></a></td></tr>
-<tr><td align="center" width="250"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🧭 Архитектура"></picture></a></td><td align="center" width="250"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="📂 Структура"></picture></a></td><td align="center" width="250"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🌐 Публичная часть"></picture></a></td><td align="center" width="250"><a href="#workspaces"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="👥 Кабинеты"></picture></a></td></tr>
-<tr><td align="center" width="250"><a href="#administration"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🔐 Администрирование"></picture></a></td><td align="center" width="250"><a href="#backend"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="🔧 Серверная часть"></picture></a></td><td align="center" width="250"><a href="#technologies"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🧰 Технологии"></picture></a></td><td align="center" width="250"><a href="#database"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="💾 База данных"></picture></a></td></tr>
-<tr><td align="center" width="250"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/13-mobile.svg"><img src="docs/assets/menu/13.svg" width="160" alt="🕘 История"></picture></a></td><td align="center" width="250"><a href="docs/INDEX.md"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/14-mobile.svg"><img src="docs/assets/menu/14.svg" width="160" alt="📚 Документация"></picture></a></td><td align="center" width="250"><a href="https://sdocrm.wdsr.ru/download-release.php"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/15-mobile.svg"><img src="docs/assets/menu/15.svg" width="160" alt="📦 Скачать версию"></picture></a></td><td align="center" width="250"><a href="https://sdocrm.wdsr.ru/"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/16-mobile.svg"><img src="docs/assets/menu/16.svg" width="160" alt="🚀 Открыть демо"></picture></a></td></tr>
+<tr>
+<td align="center" width="25%"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Обзор"></picture></a></td>
+<td align="center" width="25%"><a href="#demo"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="🔑 Демо"></picture></a></td>
+<td align="center" width="25%"><a href="#install"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🛠️ Установка"></picture></a></td>
+<td align="center" width="25%"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="💻 Экраны"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🧭 Архитектура"></picture></a></td>
+<td align="center" width="25%"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="📂 Структура"></picture></a></td>
+<td align="center" width="25%"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🌐 Публичная часть"></picture></a></td>
+<td align="center" width="25%"><a href="#accounts"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="👥 Кабинеты"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#admin"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🔐 Управление"></picture></a></td>
+<td align="center" width="25%"><a href="#components"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="🔧 Компоненты"></picture></a></td>
+<td align="center" width="25%"><a href="#stack"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🧰 Технологии"></picture></a></td>
+<td align="center" width="25%"><a href="#data"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="💾 Данные"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="25%"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/13-mobile.svg"><img src="docs/assets/menu/13.svg" width="160" alt="🕘 История"></picture></a></td>
+<td align="center" width="25%"><a href="#docs"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/14-mobile.svg"><img src="docs/assets/menu/14.svg" width="160" alt="📚 Документация"></picture></a></td>
+</tr>
 </table>
-
 
 ---
 
 <a id="overview"></a>
+<a id="-описание-приложения"></a>
 
-## 📌 Описание приложения
+## 📌 Обзор
 
 **SDOCRM** — система для регистрации обращений и документов, назначения исполнителей и контроля сроков. Делопроизводители, секретари и руководители хранят сведения и вложения в семи журналах, находят нужные записи, печатают списки и передают документы в архив.
 
@@ -41,8 +62,9 @@
 ---
 
 <a id="demo"></a>
+<a id="-демонстрация-и-доступы"></a>
 
-## 🔑 Демонстрация и доступы
+## 🔑 Демонстрация
 
 [Откройте демонстрацию](https://sdocrm.wdsr.ru/login.php) и выберите роль. Это отдельная учебная база с вымышленными документами. Все три кабинета работают только для чтения; сохранение, загрузка, удаление и архивирование запрещены сервером. SQL-копии публичному администратору недоступны.
 
@@ -65,9 +87,11 @@
 
 ---
 
+<a id="install"></a>
 <a id="installation"></a>
+<a id="-установка-и-обновление"></a>
 
-## 🛠️ Установка и обновление
+## 🛠️ Установка
 
 1. Распакуйте содержимое `SDOCRM-0.2.0-hosting.zip` в корень отдельного HTTPS-сайта, включая скрытые файлы.
 2. Создайте новую пустую MySQL-базу и её пользователя в панели хостинга.
@@ -85,6 +109,7 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 ---
 
 <a id="screens"></a>
+<a id="-основные-экраны"></a>
 
 ## 💻 Основные экраны
 
@@ -126,12 +151,12 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 <p align="center"><a href="screenshots/0.2.0/sdocrm-installer-mobile.jpg"><img src="screenshots/0.2.0/sdocrm-installer-mobile.jpg" width="375" alt="Мастер на телефоне"></a></p>
 </details>
 
-
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
 
 <a id="architecture"></a>
+<a id="-архитектура"></a>
 
 ## 🧭 Архитектура
 
@@ -144,8 +169,9 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 ---
 
 <a id="structure"></a>
+<a id="-структура-репозитория"></a>
 
-## 📂 Структура репозитория
+## 📂 Структура проекта
 
 <p align="center"><a href="docs/assets/structure.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/structure.svg"><img src="docs/assets/structure.svg" width="1000" alt="Группы каталогов репозитория SDOCRM"></picture></a></p>
 <table width="100%"><thead><tr><th align="left" width="250">Группа</th><th align="left" width="750">Назначение</th></tr></thead><tbody>
@@ -165,12 +191,12 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 Подсчёт включает отслеживаемые файлы, корень учитывается отдельно. Приватные подключения, рабочие базы, вложения, кеши и копии в дерево исходников не входят.
 </details>
 
-
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
 
 <a id="public"></a>
+<a id="-публичная-часть"></a>
 
 ## 🌐 Публичная часть
 
@@ -187,9 +213,11 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 ---
 
+<a id="accounts"></a>
 <a id="workspaces"></a>
+<a id="-кабинеты-и-журналы"></a>
 
-## 👥 Кабинеты и журналы
+## 👥 Кабинеты пользователей
 
 <table width="100%"><thead><tr><th align="left" width="250">Роль</th><th align="left" width="750">В собственной рабочей установке</th></tr></thead><tbody>
 <tr><td>Администратор</td><td>Документы, годовой перенос в архив, пользователи и исполнители, справочники, настройки, аудит и копии.</td></tr>
@@ -297,7 +325,9 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 ---
 
+<a id="admin"></a>
 <a id="administration"></a>
+<a id="-администрирование"></a>
 
 ## 🔐 Администрирование
 
@@ -317,9 +347,11 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 ---
 
+<a id="components"></a>
 <a id="backend"></a>
+<a id="-серверная-часть"></a>
 
-## 🔧 Серверная часть
+## 🔧 Компоненты
 
 <table width="100%"><thead><tr><th align="left" width="250">Компонент</th><th align="left" width="750">Назначение</th></tr></thead><tbody>
 <tr><td>JSON-обработчики</td><td>Личные задачи, быстрое добавление контрагентов и исполнителей, проверка номера.</td></tr>
@@ -335,12 +367,13 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 Штатных cron/systemd-заданий, очередей SMTP, внешних интеграций и серверных push нет. Внешнее расписание копий настраивает администратор; наличие CLI-команды не означает её автоматический запуск. Часовой пояс задаётся конфигурацией установки.
 </details>
 
-
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
 
+<a id="stack"></a>
 <a id="technologies"></a>
+<a id="-технологии"></a>
 
 ## 🧰 Технологии
 
@@ -360,9 +393,11 @@ PHP framework и Composer-зависимости отсутствуют. У те
 
 ---
 
+<a id="data"></a>
 <a id="database"></a>
+<a id="-модель-данных"></a>
 
-## 💾 Модель данных
+## 💾 Данные и хранение
 
 <p align="center"><a href="docs/assets/data-overview.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/data-overview.svg"><img src="docs/assets/data-overview.svg" width="1000" alt="Обзор активных, служебных и архивных таблиц"></picture></a></p>
 Чистая схема содержит <strong>25 таблиц: 11 служебных, 7 активных и 7 архивных</strong>. Вложения связаны с документом парой <code>journal + record_id</code>; эта полиморфная связь не является внешним ключом MySQL. Архивные таблицы сохраняют контекст и ID документа; их связи нельзя выдавать за физические FK.
@@ -374,6 +409,7 @@ PHP framework и Composer-зависимости отсутствуют. У те
 ---
 
 <a id="history"></a>
+<a id="-история-изменений"></a>
 
 ## 🕘 История изменений
 
@@ -394,7 +430,7 @@ PHP framework и Composer-зависимости отсутствуют. У те
 
 [Журнал продукта](CHANGELOG.md) · [Техническая история коммитов](https://github.com/pynikov/sdocrm-prod/commits/main). Редакция документации не меняет версию программы и опубликованные архивы.
 
-<p align="right"><a href="#sections">↑ К разделам</a></p>
+
 
 [Публичный вход и индексация](docs/PUBLIC_ENTRY.md)
 
@@ -426,3 +462,15 @@ PHP framework и Composer-зависимости отсутствуют. У те
 <p align="center"><a href="NOTICE">Сведения о правообладателе</a></p>
 
 <!-- wdsr-attribution:end -->
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
+<a id="docs"></a>
+
+## 📚 Документация
+
+[Руководство пользователя](docs/USER_GUIDE.md) · [Оглавление руководств](docs/INDEX.md)
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
