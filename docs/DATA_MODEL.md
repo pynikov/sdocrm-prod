@@ -18,53 +18,53 @@
 </thead>
 <tbody>
 <tr>
-<td>appeals</td>
-<td>appeals</td>
-<td>appeals_archive</td>
-<td>reg_date</td>
-<td>applicant_info, resolution, execution_note, status_id</td>
+<td align="left" valign="top">appeals</td>
+<td align="left" valign="top">appeals</td>
+<td align="left" valign="top">appeals_archive</td>
+<td align="left" valign="top">reg_date</td>
+<td align="left" valign="top">applicant_info, resolution, execution_note, status_id</td>
 </tr>
 <tr>
-<td>incoming</td>
-<td>incoming</td>
-<td>incoming_archive</td>
-<td>reg_date</td>
-<td>counterparty_id, ext_number, ext_date, responsible_id, due_date, execution_note, status_id</td>
+<td align="left" valign="top">incoming</td>
+<td align="left" valign="top">incoming</td>
+<td align="left" valign="top">incoming_archive</td>
+<td align="left" valign="top">reg_date</td>
+<td align="left" valign="top">counterparty_id, ext_number, ext_date, responsible_id, due_date, execution_note, status_id</td>
 </tr>
 <tr>
-<td>incoming_dtszn</td>
-<td>incoming_dtszn</td>
-<td>incoming_dtszn_archive</td>
-<td>reg_date</td>
-<td>Те же поля, что incoming; самостоятельная нумерация</td>
+<td align="left" valign="top">incoming_dtszn</td>
+<td align="left" valign="top">incoming_dtszn</td>
+<td align="left" valign="top">incoming_dtszn_archive</td>
+<td align="left" valign="top">reg_date</td>
+<td align="left" valign="top">Те же поля, что incoming; самостоятельная нумерация</td>
 </tr>
 <tr>
-<td>internal</td>
-<td>internal_docs</td>
-<td>internal_docs_archive</td>
-<td>reg_date</td>
-<td>responsible_id, status_id</td>
+<td align="left" valign="top">internal</td>
+<td align="left" valign="top">internal_docs</td>
+<td align="left" valign="top">internal_docs_archive</td>
+<td align="left" valign="top">reg_date</td>
+<td align="left" valign="top">responsible_id, status_id</td>
 </tr>
 <tr>
-<td>outgoing</td>
-<td>outgoing</td>
-<td>outgoing_archive</td>
-<td>reg_date</td>
-<td>counterparty_id</td>
+<td align="left" valign="top">outgoing</td>
+<td align="left" valign="top">outgoing</td>
+<td align="left" valign="top">outgoing_archive</td>
+<td align="left" valign="top">reg_date</td>
+<td align="left" valign="top">counterparty_id</td>
 </tr>
 <tr>
-<td>correspondence</td>
-<td>correspondence</td>
-<td>correspondence_archive</td>
-<td>reg_date</td>
-<td>counterparty_id</td>
+<td align="left" valign="top">correspondence</td>
+<td align="left" valign="top">correspondence</td>
+<td align="left" valign="top">correspondence_archive</td>
+<td align="left" valign="top">reg_date</td>
+<td align="left" valign="top">counterparty_id</td>
 </tr>
 <tr>
-<td>orders</td>
-<td>orders</td>
-<td>orders_archive</td>
-<td>order_date</td>
-<td>subject вместо content</td>
+<td align="left" valign="top">orders</td>
+<td align="left" valign="top">orders</td>
+<td align="left" valign="top">orders_archive</td>
+<td align="left" valign="top">order_date</td>
+<td align="left" valign="top">subject вместо content</td>
 </tr>
 </tbody>
 </table>
@@ -90,54 +90,54 @@
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Таблица</th>
-<th align="left" width="670">Назначение</th>
+<th width="330" align="left">Таблица</th>
+<th width="670" align="left">Назначение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>users</td>
-<td>Логины, bcrypt-хеши, роль, блокировка входа и текущий токен сессии</td>
+<td align="left" valign="top">users</td>
+<td align="left" valign="top">Логины, bcrypt-хеши, роль, блокировка входа и текущий токен сессии</td>
 </tr>
 <tr>
-<td>settings</td>
-<td>Уникальные ключи настройки организации, меню, журналов и служебных маркеров установки/миграции/демонстрации</td>
+<td align="left" valign="top">settings</td>
+<td align="left" valign="top">Уникальные ключи настройки организации, меню, журналов и служебных маркеров установки/миграции/демонстрации</td>
 </tr>
 <tr>
-<td>statuses</td>
-<td>Имя, цвет и отдельная семантика завершения документа</td>
+<td align="left" valign="top">statuses</td>
+<td align="left" valign="top">Имя, цвет и отдельная семантика завершения документа</td>
 </tr>
 <tr>
-<td>responsibles</td>
-<td>Исполнители с должностью, контактами и active/inactive; не тождественны пользователям</td>
+<td align="left" valign="top">responsibles</td>
+<td align="left" valign="top">Исполнители с должностью, контактами и active/inactive; не тождественны пользователям</td>
 </tr>
 <tr>
-<td>counterparties</td>
-<td>Имена, контакты и необязательный ИНН участников документооборота</td>
+<td align="left" valign="top">counterparties</td>
+<td align="left" valign="top">Имена, контакты и необязательный ИНН участников документооборота</td>
 </tr>
 <tr>
-<td>login_log</td>
-<td>Успехи/ошибки входа, время, логин и IP</td>
+<td align="left" valign="top">login_log</td>
+<td align="left" valign="top">Успехи/ошибки входа, время, логин и IP</td>
 </tr>
 <tr>
-<td>audit_log</td>
-<td>Действие, объект, пользователь, старые/новые значения и контекст запроса</td>
+<td align="left" valign="top">audit_log</td>
+<td align="left" valign="top">Действие, объект, пользователь, старые/новые значения и контекст запроса</td>
 </tr>
 <tr>
-<td>calendar_tasks</td>
-<td>Личные календарные задачи владельца</td>
+<td align="left" valign="top">calendar_tasks</td>
+<td align="left" valign="top">Личные календарные задачи владельца</td>
 </tr>
 <tr>
-<td>record_locks</td>
-<td>Совместимая таблица блокировок записей; текущая защита конкурирующего сохранения использует snapshots и named lock, а не обещание live-блокировки редактора</td>
+<td align="left" valign="top">record_locks</td>
+<td align="left" valign="top">Совместимая таблица блокировок записей; текущая защита конкурирующего сохранения использует snapshots и named lock, а не обещание live-блокировки редактора</td>
 </tr>
 <tr>
-<td>saved_filters</td>
-<td>Личные сохранённые критерии фильтра обращений в JSON-тексте</td>
+<td align="left" valign="top">saved_filters</td>
+<td align="left" valign="top">Личные сохранённые критерии фильтра обращений в JSON-тексте</td>
 </tr>
 <tr>
-<td>attachments</td>
-<td>Метаданные, версии и связь приватного файла с документом</td>
+<td align="left" valign="top">attachments</td>
+<td align="left" valign="top">Метаданные, версии и связь приватного файла с документом</td>
 </tr>
 </tbody>
 </table>
@@ -157,42 +157,42 @@
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>username</code></td>
-<td><code>varchar(50) NOT NULL</code></td>
+<td align="left" valign="top"><code>username</code></td>
+<td align="left" valign="top"><code>varchar(50) NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>password</code></td>
-<td><code>varchar(255) NOT NULL</code></td>
+<td align="left" valign="top"><code>password</code></td>
+<td align="left" valign="top"><code>varchar(255) NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>name</code></td>
-<td><code>varchar(100) NOT NULL</code></td>
+<td align="left" valign="top"><code>name</code></td>
+<td align="left" valign="top"><code>varchar(100) NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>role</code></td>
-<td><code>enum('admin','editor','observer') NOT NULL</code></td>
+<td align="left" valign="top"><code>role</code></td>
+<td align="left" valign="top"><code>enum('admin','editor','observer') NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>failed_attempts</code></td>
-<td><code>int DEFAULT '0'</code></td>
+<td align="left" valign="top"><code>failed_attempts</code></td>
+<td align="left" valign="top"><code>int DEFAULT '0'</code></td>
 </tr>
 <tr>
-<td><code>locked_until</code></td>
-<td><code>datetime DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>locked_until</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>session_token</code></td>
-<td><code>varchar(64) DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>session_token</code></td>
+<td align="left" valign="top"><code>varchar(64) DEFAULT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -215,30 +215,30 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>setting_key</code></td>
-<td><code>varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td>
+<td align="left" valign="top"><code>setting_key</code></td>
+<td align="left" valign="top"><code>varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>setting_value</code></td>
-<td><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td>
+<td align="left" valign="top"><code>setting_value</code></td>
+<td align="left" valign="top"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>updated_at</code></td>
-<td><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>updated_at</code></td>
+<td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 </tbody>
 </table>
@@ -261,26 +261,26 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>name</code></td>
-<td><code>varchar(50) NOT NULL</code></td>
+<td align="left" valign="top"><code>name</code></td>
+<td align="left" valign="top"><code>varchar(50) NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>color</code></td>
-<td><code>varchar(20) NOT NULL</code></td>
+<td align="left" valign="top"><code>color</code></td>
+<td align="left" valign="top"><code>varchar(20) NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>is_completed</code></td>
-<td><code>tinyint(1) NOT NULL DEFAULT '0'</code></td>
+<td align="left" valign="top"><code>is_completed</code></td>
+<td align="left" valign="top"><code>tinyint(1) NOT NULL DEFAULT '0'</code></td>
 </tr>
 </tbody>
 </table>
@@ -303,30 +303,30 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>name</code></td>
-<td><code>varchar(100) NOT NULL</code></td>
+<td align="left" valign="top"><code>name</code></td>
+<td align="left" valign="top"><code>varchar(100) NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>position</code></td>
-<td><code>varchar(255) DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>position</code></td>
+<td align="left" valign="top"><code>varchar(255) DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>contact_info</code></td>
-<td><code>text</code></td>
+<td align="left" valign="top"><code>contact_info</code></td>
+<td align="left" valign="top"><code>text</code></td>
 </tr>
 <tr>
-<td><code>status</code></td>
-<td><code>enum('active','inactive') DEFAULT 'active'</code></td>
+<td align="left" valign="top"><code>status</code></td>
+<td align="left" valign="top"><code>enum('active','inactive') DEFAULT 'active'</code></td>
 </tr>
 </tbody>
 </table>
@@ -349,30 +349,30 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>name</code></td>
-<td><code>varchar(255) NOT NULL</code></td>
+<td align="left" valign="top"><code>name</code></td>
+<td align="left" valign="top"><code>varchar(255) NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>contact_info</code></td>
-<td><code>text</code></td>
+<td align="left" valign="top"><code>contact_info</code></td>
+<td align="left" valign="top"><code>text</code></td>
 </tr>
 <tr>
-<td><code>inn</code></td>
-<td><code>varchar(16) DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>inn</code></td>
+<td align="left" valign="top"><code>varchar(16) DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 </tbody>
 </table>
@@ -395,34 +395,34 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>user_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>user_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>username</code></td>
-<td><code>varchar(50) DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>username</code></td>
+<td align="left" valign="top"><code>varchar(50) DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>login_time</code></td>
-<td><code>datetime NOT NULL</code></td>
+<td align="left" valign="top"><code>login_time</code></td>
+<td align="left" valign="top"><code>datetime NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>success</code></td>
-<td><code>tinyint(1) NOT NULL</code></td>
+<td align="left" valign="top"><code>success</code></td>
+<td align="left" valign="top"><code>tinyint(1) NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>ip_address</code></td>
-<td><code>varchar(45) NOT NULL</code></td>
+<td align="left" valign="top"><code>ip_address</code></td>
+<td align="left" valign="top"><code>varchar(45) NOT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -446,54 +446,54 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>user_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>user_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>username</code></td>
-<td><code>varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>username</code></td>
+<td align="left" valign="top"><code>varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>action</code></td>
-<td><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td>
+<td align="left" valign="top"><code>action</code></td>
+<td align="left" valign="top"><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>table_name</code></td>
-<td><code>varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>table_name</code></td>
+<td align="left" valign="top"><code>varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>record_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>record_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>old_values</code></td>
-<td><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td>
+<td align="left" valign="top"><code>old_values</code></td>
+<td align="left" valign="top"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td>
 </tr>
 <tr>
-<td><code>new_values</code></td>
-<td><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td>
+<td align="left" valign="top"><code>new_values</code></td>
+<td align="left" valign="top"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td>
 </tr>
 <tr>
-<td><code>ip_address</code></td>
-<td><code>varchar(45) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>ip_address</code></td>
+<td align="left" valign="top"><code>varchar(45) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>user_agent</code></td>
-<td><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td>
+<td align="left" valign="top"><code>user_agent</code></td>
+<td align="left" valign="top"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 </tbody>
 </table>
@@ -519,38 +519,38 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>user_id</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>user_id</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>task_date</code></td>
-<td><code>date NOT NULL</code></td>
+<td align="left" valign="top"><code>task_date</code></td>
+<td align="left" valign="top"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>title</code></td>
-<td><code>varchar(255) NOT NULL</code></td>
+<td align="left" valign="top"><code>title</code></td>
+<td align="left" valign="top"><code>varchar(255) NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>description</code></td>
-<td><code>text</code></td>
+<td align="left" valign="top"><code>description</code></td>
+<td align="left" valign="top"><code>text</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>updated_at</code></td>
-<td><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>updated_at</code></td>
+<td align="left" valign="top"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 </tbody>
 </table>
@@ -574,34 +574,34 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>journal</code></td>
-<td><code>varchar(20) NOT NULL</code></td>
+<td align="left" valign="top"><code>journal</code></td>
+<td align="left" valign="top"><code>varchar(20) NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>record_id</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>record_id</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>user_id</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>user_id</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>lock_time</code></td>
-<td><code>datetime NOT NULL</code></td>
+<td align="left" valign="top"><code>lock_time</code></td>
+<td align="left" valign="top"><code>datetime NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>lock_expires</code></td>
-<td><code>datetime NOT NULL</code></td>
+<td align="left" valign="top"><code>lock_expires</code></td>
+<td align="left" valign="top"><code>datetime NOT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -626,30 +626,30 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>user_id</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>user_id</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>journal</code></td>
-<td><code>varchar(50) NOT NULL</code></td>
+<td align="left" valign="top"><code>journal</code></td>
+<td align="left" valign="top"><code>varchar(50) NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>name</code></td>
-<td><code>varchar(255) NOT NULL</code></td>
+<td align="left" valign="top"><code>name</code></td>
+<td align="left" valign="top"><code>varchar(255) NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>criteria</code></td>
-<td><code>text</code></td>
+<td align="left" valign="top"><code>criteria</code></td>
+<td align="left" valign="top"><code>text</code></td>
 </tr>
 </tbody>
 </table>
@@ -673,46 +673,46 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>journal</code></td>
-<td><code>varchar(20) NOT NULL</code></td>
+<td align="left" valign="top"><code>journal</code></td>
+<td align="left" valign="top"><code>varchar(20) NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>record_id</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>record_id</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>group_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>group_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>orig_name</code></td>
-<td><code>varchar(255) NOT NULL</code></td>
+<td align="left" valign="top"><code>orig_name</code></td>
+<td align="left" valign="top"><code>varchar(255) NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>stored_name</code></td>
-<td><code>varchar(255) NOT NULL</code></td>
+<td align="left" valign="top"><code>stored_name</code></td>
+<td align="left" valign="top"><code>varchar(255) NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>version</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>version</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>uploaded_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>uploaded_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>uploaded_at</code></td>
-<td><code>datetime NOT NULL</code></td>
+<td align="left" valign="top"><code>uploaded_at</code></td>
+<td align="left" valign="top"><code>datetime NOT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -738,62 +738,62 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>reg_no</code></td>
-<td><code>varchar(50) NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_no</code></td>
+<td align="left" valign="top"><code>varchar(50) NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>year</code></td>
-<td><code>year NOT NULL</code></td>
+<td align="left" valign="top"><code>year</code></td>
+<td align="left" valign="top"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>reg_date</code></td>
-<td><code>date NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_date</code></td>
+<td align="left" valign="top"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>applicant_info</code></td>
-<td><code>text NOT NULL</code></td>
+<td align="left" valign="top"><code>applicant_info</code></td>
+<td align="left" valign="top"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>content</code></td>
-<td><code>text NOT NULL</code></td>
+<td align="left" valign="top"><code>content</code></td>
+<td align="left" valign="top"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>resolution</code></td>
-<td><code>text</code></td>
+<td align="left" valign="top"><code>resolution</code></td>
+<td align="left" valign="top"><code>text</code></td>
 </tr>
 <tr>
-<td><code>execution_note</code></td>
-<td><code>text</code></td>
+<td align="left" valign="top"><code>execution_note</code></td>
+<td align="left" valign="top"><code>text</code></td>
 </tr>
 <tr>
-<td><code>status_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>status_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>updated_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>updated_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>created_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>created_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>updated_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>updated_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -824,74 +824,74 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>reg_no</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_no</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>year</code></td>
-<td><code>year NOT NULL</code></td>
+<td align="left" valign="top"><code>year</code></td>
+<td align="left" valign="top"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>reg_date</code></td>
-<td><code>date NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_date</code></td>
+<td align="left" valign="top"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>counterparty_id</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>counterparty_id</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>ext_number</code></td>
-<td><code>varchar(100) DEFAULT ''</code></td>
+<td align="left" valign="top"><code>ext_number</code></td>
+<td align="left" valign="top"><code>varchar(100) DEFAULT ''</code></td>
 </tr>
 <tr>
-<td><code>ext_date</code></td>
-<td><code>date DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>ext_date</code></td>
+<td align="left" valign="top"><code>date DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>content</code></td>
-<td><code>text NOT NULL</code></td>
+<td align="left" valign="top"><code>content</code></td>
+<td align="left" valign="top"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>responsible_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>responsible_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>due_date</code></td>
-<td><code>date DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>due_date</code></td>
+<td align="left" valign="top"><code>date DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>execution_note</code></td>
-<td><code>text</code></td>
+<td align="left" valign="top"><code>execution_note</code></td>
+<td align="left" valign="top"><code>text</code></td>
 </tr>
 <tr>
-<td><code>status_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>status_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>updated_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>updated_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>created_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>created_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>updated_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>updated_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -925,74 +925,74 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>reg_no</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_no</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>year</code></td>
-<td><code>year NOT NULL</code></td>
+<td align="left" valign="top"><code>year</code></td>
+<td align="left" valign="top"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>reg_date</code></td>
-<td><code>date NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_date</code></td>
+<td align="left" valign="top"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>counterparty_id</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>counterparty_id</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>ext_number</code></td>
-<td><code>varchar(100) DEFAULT ''</code></td>
+<td align="left" valign="top"><code>ext_number</code></td>
+<td align="left" valign="top"><code>varchar(100) DEFAULT ''</code></td>
 </tr>
 <tr>
-<td><code>ext_date</code></td>
-<td><code>date DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>ext_date</code></td>
+<td align="left" valign="top"><code>date DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>content</code></td>
-<td><code>text NOT NULL</code></td>
+<td align="left" valign="top"><code>content</code></td>
+<td align="left" valign="top"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>responsible_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>responsible_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>due_date</code></td>
-<td><code>date DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>due_date</code></td>
+<td align="left" valign="top"><code>date DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>execution_note</code></td>
-<td><code>text</code></td>
+<td align="left" valign="top"><code>execution_note</code></td>
+<td align="left" valign="top"><code>text</code></td>
 </tr>
 <tr>
-<td><code>status_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>status_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>updated_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>updated_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>created_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>created_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>updated_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>updated_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -1026,54 +1026,54 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>reg_no</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_no</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>year</code></td>
-<td><code>year NOT NULL</code></td>
+<td align="left" valign="top"><code>year</code></td>
+<td align="left" valign="top"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>reg_date</code></td>
-<td><code>date NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_date</code></td>
+<td align="left" valign="top"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>content</code></td>
-<td><code>text NOT NULL</code></td>
+<td align="left" valign="top"><code>content</code></td>
+<td align="left" valign="top"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>responsible_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>responsible_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>status_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>status_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>updated_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>updated_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>created_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>created_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>updated_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>updated_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -1105,50 +1105,50 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>reg_no</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_no</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>year</code></td>
-<td><code>year NOT NULL</code></td>
+<td align="left" valign="top"><code>year</code></td>
+<td align="left" valign="top"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>reg_date</code></td>
-<td><code>date NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_date</code></td>
+<td align="left" valign="top"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>counterparty_id</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>counterparty_id</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>content</code></td>
-<td><code>text NOT NULL</code></td>
+<td align="left" valign="top"><code>content</code></td>
+<td align="left" valign="top"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>updated_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>updated_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>created_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>created_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>updated_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>updated_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -1178,50 +1178,50 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>reg_no</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_no</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>year</code></td>
-<td><code>year NOT NULL</code></td>
+<td align="left" valign="top"><code>year</code></td>
+<td align="left" valign="top"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>reg_date</code></td>
-<td><code>date NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_date</code></td>
+<td align="left" valign="top"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>counterparty_id</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>counterparty_id</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>content</code></td>
-<td><code>text NOT NULL</code></td>
+<td align="left" valign="top"><code>content</code></td>
+<td align="left" valign="top"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>updated_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>updated_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>created_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>created_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>updated_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>updated_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -1251,46 +1251,46 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>reg_no</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_no</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>year</code></td>
-<td><code>year NOT NULL</code></td>
+<td align="left" valign="top"><code>year</code></td>
+<td align="left" valign="top"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>order_date</code></td>
-<td><code>date NOT NULL</code></td>
+<td align="left" valign="top"><code>order_date</code></td>
+<td align="left" valign="top"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>subject</code></td>
-<td><code>text NOT NULL</code></td>
+<td align="left" valign="top"><code>subject</code></td>
+<td align="left" valign="top"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>updated_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>updated_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>created_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>created_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>updated_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>updated_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -1318,62 +1318,62 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>reg_no</code></td>
-<td><code>varchar(50) NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_no</code></td>
+<td align="left" valign="top"><code>varchar(50) NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>year</code></td>
-<td><code>year NOT NULL</code></td>
+<td align="left" valign="top"><code>year</code></td>
+<td align="left" valign="top"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>reg_date</code></td>
-<td><code>date NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_date</code></td>
+<td align="left" valign="top"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>applicant_info</code></td>
-<td><code>text NOT NULL</code></td>
+<td align="left" valign="top"><code>applicant_info</code></td>
+<td align="left" valign="top"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>content</code></td>
-<td><code>text NOT NULL</code></td>
+<td align="left" valign="top"><code>content</code></td>
+<td align="left" valign="top"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>resolution</code></td>
-<td><code>text</code></td>
+<td align="left" valign="top"><code>resolution</code></td>
+<td align="left" valign="top"><code>text</code></td>
 </tr>
 <tr>
-<td><code>execution_note</code></td>
-<td><code>text</code></td>
+<td align="left" valign="top"><code>execution_note</code></td>
+<td align="left" valign="top"><code>text</code></td>
 </tr>
 <tr>
-<td><code>status_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>status_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>updated_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>updated_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>created_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>created_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>updated_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>updated_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -1401,74 +1401,74 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>reg_no</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_no</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>year</code></td>
-<td><code>year NOT NULL</code></td>
+<td align="left" valign="top"><code>year</code></td>
+<td align="left" valign="top"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>reg_date</code></td>
-<td><code>date NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_date</code></td>
+<td align="left" valign="top"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>counterparty_id</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>counterparty_id</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>ext_number</code></td>
-<td><code>varchar(100) DEFAULT ''</code></td>
+<td align="left" valign="top"><code>ext_number</code></td>
+<td align="left" valign="top"><code>varchar(100) DEFAULT ''</code></td>
 </tr>
 <tr>
-<td><code>ext_date</code></td>
-<td><code>date DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>ext_date</code></td>
+<td align="left" valign="top"><code>date DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>content</code></td>
-<td><code>text NOT NULL</code></td>
+<td align="left" valign="top"><code>content</code></td>
+<td align="left" valign="top"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>responsible_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>responsible_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>due_date</code></td>
-<td><code>date DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>due_date</code></td>
+<td align="left" valign="top"><code>date DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>execution_note</code></td>
-<td><code>text</code></td>
+<td align="left" valign="top"><code>execution_note</code></td>
+<td align="left" valign="top"><code>text</code></td>
 </tr>
 <tr>
-<td><code>status_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>status_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>updated_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>updated_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>created_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>created_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>updated_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>updated_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -1497,74 +1497,74 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>reg_no</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_no</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>year</code></td>
-<td><code>year NOT NULL</code></td>
+<td align="left" valign="top"><code>year</code></td>
+<td align="left" valign="top"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>reg_date</code></td>
-<td><code>date NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_date</code></td>
+<td align="left" valign="top"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>counterparty_id</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>counterparty_id</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>ext_number</code></td>
-<td><code>varchar(100) DEFAULT ''</code></td>
+<td align="left" valign="top"><code>ext_number</code></td>
+<td align="left" valign="top"><code>varchar(100) DEFAULT ''</code></td>
 </tr>
 <tr>
-<td><code>ext_date</code></td>
-<td><code>date DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>ext_date</code></td>
+<td align="left" valign="top"><code>date DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>content</code></td>
-<td><code>text NOT NULL</code></td>
+<td align="left" valign="top"><code>content</code></td>
+<td align="left" valign="top"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>responsible_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>responsible_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>due_date</code></td>
-<td><code>date DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>due_date</code></td>
+<td align="left" valign="top"><code>date DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>execution_note</code></td>
-<td><code>text</code></td>
+<td align="left" valign="top"><code>execution_note</code></td>
+<td align="left" valign="top"><code>text</code></td>
 </tr>
 <tr>
-<td><code>status_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>status_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>updated_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>updated_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>created_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>created_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>updated_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>updated_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -1593,54 +1593,54 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>reg_no</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_no</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>year</code></td>
-<td><code>year NOT NULL</code></td>
+<td align="left" valign="top"><code>year</code></td>
+<td align="left" valign="top"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>reg_date</code></td>
-<td><code>date NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_date</code></td>
+<td align="left" valign="top"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>content</code></td>
-<td><code>text NOT NULL</code></td>
+<td align="left" valign="top"><code>content</code></td>
+<td align="left" valign="top"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>responsible_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>responsible_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>status_id</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>status_id</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>updated_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>updated_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>created_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>created_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>updated_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>updated_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -1668,50 +1668,50 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>reg_no</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_no</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>year</code></td>
-<td><code>year NOT NULL</code></td>
+<td align="left" valign="top"><code>year</code></td>
+<td align="left" valign="top"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>reg_date</code></td>
-<td><code>date NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_date</code></td>
+<td align="left" valign="top"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>counterparty_id</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>counterparty_id</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>content</code></td>
-<td><code>text NOT NULL</code></td>
+<td align="left" valign="top"><code>content</code></td>
+<td align="left" valign="top"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>updated_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>updated_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>created_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>created_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>updated_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>updated_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -1738,50 +1738,50 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>reg_no</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_no</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>year</code></td>
-<td><code>year NOT NULL</code></td>
+<td align="left" valign="top"><code>year</code></td>
+<td align="left" valign="top"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>reg_date</code></td>
-<td><code>date NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_date</code></td>
+<td align="left" valign="top"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>counterparty_id</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>counterparty_id</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>content</code></td>
-<td><code>text NOT NULL</code></td>
+<td align="left" valign="top"><code>content</code></td>
+<td align="left" valign="top"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>updated_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>updated_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>created_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>created_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>updated_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>updated_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -1808,46 +1808,46 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">SQL-определение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">SQL-определение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>id</code></td>
-<td><code>int NOT NULL AUTO_INCREMENT</code></td>
+<td align="left" valign="top"><code>id</code></td>
+<td align="left" valign="top"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td><code>reg_no</code></td>
-<td><code>int NOT NULL</code></td>
+<td align="left" valign="top"><code>reg_no</code></td>
+<td align="left" valign="top"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>year</code></td>
-<td><code>year NOT NULL</code></td>
+<td align="left" valign="top"><code>year</code></td>
+<td align="left" valign="top"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>order_date</code></td>
-<td><code>date NOT NULL</code></td>
+<td align="left" valign="top"><code>order_date</code></td>
+<td align="left" valign="top"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>subject</code></td>
-<td><code>text NOT NULL</code></td>
+<td align="left" valign="top"><code>subject</code></td>
+<td align="left" valign="top"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td><code>created_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>created_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>updated_at</code></td>
-<td><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
+<td align="left" valign="top"><code>updated_at</code></td>
+<td align="left" valign="top"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td><code>created_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>created_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td><code>updated_by</code></td>
-<td><code>int DEFAULT NULL</code></td>
+<td align="left" valign="top"><code>updated_by</code></td>
+<td align="left" valign="top"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
 </table>

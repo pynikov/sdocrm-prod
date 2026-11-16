@@ -47,12 +47,12 @@
 
 **Рабочий путь:** справочники → регистрация → вложения и версии → исполнение → архив. Каждая компания устанавливает свою копию с отдельной базой и хранилищем. Названия программы, организации, журналов и меню меняются в настройках.
 
-<p align="center"><a href="docs/assets/workflow.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/workflow.svg"><img src="docs/assets/workflow.svg" width="1000" alt="Последовательность работы с документом"></picture></a></p><table width="100%"><thead><tr><th align="left" width="250">Направление</th><th align="left" width="750">Что делает пользователь</th></tr></thead><tbody>
-<tr><td>Регистрация</td><td>Выбирает журнал, номер и год, заполняет даты, содержание и сведения отправителя. Номер проверяется также по архиву.</td></tr>
-<tr><td>Работа с документом</td><td>Указывает исполнителя, срок, статус и отметку исполнения в журналах, где предусмотрены эти поля.</td></tr>
-<tr><td>Вложения</td><td>Прикладывает разрешённые файлы и скачивает доступные версии; одинаковое имя не заменяет прежнюю версию.</td></tr>
-<tr><td>Контроль</td><td>Видит распределение документов, просроченные входящие, ближайшие сроки и личные задачи.</td></tr>
-<tr><td>Порядок</td><td>Ищет и фильтрует записи, печатает списки, просматривает архив и историю действий.</td></tr>
+<p align="center"><a href="docs/assets/workflow.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/workflow.svg"><img src="docs/assets/workflow.svg" width="1000" alt="Последовательность работы с документом"></picture></a></p><table width="100%"><thead><tr><th width="330" align="left">Направление</th><th width="670" align="left">Что делает пользователь</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Регистрация</td><td align="left" valign="top">Выбирает журнал, номер и год, заполняет даты, содержание и сведения отправителя. Номер проверяется также по архиву.</td></tr>
+<tr><td align="left" valign="top">Работа с документом</td><td align="left" valign="top">Указывает исполнителя, срок, статус и отметку исполнения в журналах, где предусмотрены эти поля.</td></tr>
+<tr><td align="left" valign="top">Вложения</td><td align="left" valign="top">Прикладывает разрешённые файлы и скачивает доступные версии; одинаковое имя не заменяет прежнюю версию.</td></tr>
+<tr><td align="left" valign="top">Контроль</td><td align="left" valign="top">Видит распределение документов, просроченные входящие, ближайшие сроки и личные задачи.</td></tr>
+<tr><td align="left" valign="top">Порядок</td><td align="left" valign="top">Ищет и фильтрует записи, печатает списки, просматривает архив и историю действий.</td></tr>
 </tbody></table>
 
 Схемы семи журналов фиксированы. Переименование меню не создаёт новые поля и не ограничивает доступ по URL. Удаление документов окончательное. Согласование по маршрутам, корзина и детальные права подразделений перечислены отдельно в [плане развития](docs/ROADMAP.md).
@@ -66,6 +66,8 @@
 
 ## 🔑 Демонстрация
 
+Выберите роль на странице входа, чтобы посмотреть доступные ей экраны и действия.
+
 [Откройте демонстрацию](https://sdocrm.wdsr.ru/login.php) и выберите роль. Это отдельная учебная база с вымышленными документами. Все три кабинета работают только для чтения; сохранение, загрузка, удаление и архивирование запрещены сервером. SQL-копии публичному администратору недоступны.
 
 **Общий публичный учебный пароль:** `Demo-ReadOnly-2026!`. Он не создаётся в собственных установках.
@@ -73,10 +75,10 @@
 <details>
 <summary><strong>🔑 Все публичные доступы · 3 аккаунта</strong></summary>
 
-<table width="100%"><thead><tr><th align="left" width="230">Кабинет</th><th align="left" width="520">Просмотр</th><th align="left" width="250">Логин</th></tr></thead><tbody>
-<tr><td>Администратор</td><td>Журналы, формы, справочники и настройки.</td><td><code>demo.admin</code></td></tr>
-<tr><td>Редактор</td><td>Рабочие журналы и формы, без управления системой.</td><td><code>demo.editor</code></td></tr>
-<tr><td>Наблюдатель</td><td>Журналы, фильтры, архив, печать и свои задачи.</td><td><code>demo.observer</code></td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Кабинет</th><th width="250" align="left">Просмотр</th><th width="500" align="left">Логин</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Администратор</td><td align="left" valign="top">Журналы, формы, справочники и настройки.</td><td align="left" valign="top"><code>demo.admin</code></td></tr>
+<tr><td align="left" valign="top">Редактор</td><td align="left" valign="top">Рабочие журналы и формы, без управления системой.</td><td align="left" valign="top"><code>demo.editor</code></td></tr>
+<tr><td align="left" valign="top">Наблюдатель</td><td align="left" valign="top">Журналы, фильтры, архив, печать и свои задачи.</td><td align="left" valign="top"><code>demo.observer</code></td></tr>
 </tbody></table>
 
 </details>
@@ -92,6 +94,8 @@
 <a id="-установка-и-обновление"></a>
 
 ## 🛠️ Установка
+
+Для собственной установки подготовьте отдельный сайт с HTTPS и базу данных организации.
 
 1. Распакуйте содержимое `SDOCRM-0.2.0-hosting.zip` в корень отдельного HTTPS-сайта, включая скрытые файлы.
 2. Создайте новую пустую MySQL-базу и её пользователя в панели хостинга.
@@ -160,6 +164,8 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 ## 🧭 Архитектура
 
+SDOCRM обслуживает документы одной организации. Журналы и задачи используют общую базу, а вложения хранятся в приватном каталоге.
+
 <p align="center"><a href="docs/assets/product.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/product.svg"><img src="docs/assets/product.svg" width="1000" alt="Пользователи и модули SDOCRM"></picture></a></p>
 <p align="center"><a href="docs/assets/server.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/server.svg"><img src="docs/assets/server.svg" width="1000" alt="Браузер, веб-сервер, PHP-FPM, MySQL и приватное хранилище"></picture></a></p>
 Приложение отдаёт HTML с сервера; JavaScript улучшает навигацию, календарь, загрузки и графики. В схеме Nginx PHP выполняется через FastCGI/PHP-FPM. Apache — отдельный вариант с собственными правилами. Рабочие данные находятся в MySQL и приватных файлах; внешние API и штатный фоновой демон для работы приложения не требуются.
@@ -173,14 +179,16 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 ## 📂 Структура проекта
 
+Главные точки входа и каталоги показывают, где искать код приложения, конфигурацию и документацию.
+
 <p align="center"><a href="docs/assets/structure.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/structure.svg"><img src="docs/assets/structure.svg" width="1000" alt="Группы каталогов репозитория SDOCRM"></picture></a></p>
-<table width="100%"><thead><tr><th align="left" width="250">Группа</th><th align="left" width="750">Назначение</th></tr></thead><tbody>
-<tr><td><code>admin / journals / api</code></td><td>Административные страницы, семь журналов и браузерные обработчики.</td></tr>
-<tr><td><code>includes / config</code></td><td>Общая логика и примеры подключения. Реальный конфиг исключён из Git.</td></tr>
-<tr><td><code>css / js</code></td><td>Локальные стили и скрипты интерфейса.</td></tr>
-<tr><td><code>bin / migrations / resources</code></td><td>CLI, чистая схема, миграция и публичные данные подписи.</td></tr>
-<tr><td><code>docs / screenshots</code></td><td>Документация, схемы, источники графики и оригиналы экранов.</td></tr>
-<tr><td><code>tests / .github</code></td><td>Проверки и автоматизация разработки.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Группа</th><th width="670" align="left">Назначение</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>admin / journals / api</code></td><td align="left" valign="top">Административные страницы, семь журналов и браузерные обработчики.</td></tr>
+<tr><td align="left" valign="top"><code>includes / config</code></td><td align="left" valign="top">Общая логика и примеры подключения. Реальный конфиг исключён из Git.</td></tr>
+<tr><td align="left" valign="top"><code>css / js</code></td><td align="left" valign="top">Локальные стили и скрипты интерфейса.</td></tr>
+<tr><td align="left" valign="top"><code>bin / migrations / resources</code></td><td align="left" valign="top">CLI, чистая схема, миграция и публичные данные подписи.</td></tr>
+<tr><td align="left" valign="top"><code>docs / screenshots</code></td><td align="left" valign="top">Документация, схемы, источники графики и оригиналы экранов.</td></tr>
+<tr><td align="left" valign="top"><code>tests / .github</code></td><td align="left" valign="top">Проверки и автоматизация разработки.</td></tr>
 </tbody></table>
 
 <details>
@@ -200,11 +208,13 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 ## 🌐 Публичная часть
 
-<table width="100%"><thead><tr><th align="left" width="250">Страница</th><th align="left" width="750">Назначение</th></tr></thead><tbody>
-<tr><td><code>/login.php</code></td><td>Вход; в публичной демонстрации — выбор учебной роли.</td></tr>
-<tr><td><code>/install.php</code></td><td>Мастер новой установки; повторный запуск завершённой установки заблокирован.</td></tr>
-<tr><td><code>/INSTALL.html</code></td><td>Автономная инструкция, доступная до настройки подключения.</td></tr>
-<tr><td><code>/download-release.php</code></td><td>Выдача проверенного ZIP только на публичном демонстрационном развёртывании.</td></tr>
+До входа пользователю доступны страница авторизации и руководство по работе с документами.
+
+<table width="100%"><thead><tr><th width="330" align="left">Страница</th><th width="670" align="left">Назначение</th></tr></thead><tbody>
+<tr><td align="left" valign="top"><code>/login.php</code></td><td align="left" valign="top">Вход; в публичной демонстрации — выбор учебной роли.</td></tr>
+<tr><td align="left" valign="top"><code>/install.php</code></td><td align="left" valign="top">Мастер новой установки; повторный запуск завершённой установки заблокирован.</td></tr>
+<tr><td align="left" valign="top"><code>/INSTALL.html</code></td><td align="left" valign="top">Автономная инструкция, доступная до настройки подключения.</td></tr>
+<tr><td align="left" valign="top"><code>/download-release.php</code></td><td align="left" valign="top">Выдача проверенного ZIP только на публичном демонстрационном развёртывании.</td></tr>
 </tbody></table>
 
 Корневой адрес ведёт в приложение с проверкой входа, а на новой установке — к мастеру. Публичная корневая страница доступна поисковым системам; рабочие кабинеты и обработчики закрыты от индексации. Это демонстрация кабинетов, без маркетингового сайта, пользовательской регистрации и почтовой формы.
@@ -219,10 +229,12 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 ## 👥 Кабинеты пользователей
 
-<table width="100%"><thead><tr><th align="left" width="250">Роль</th><th align="left" width="750">В собственной рабочей установке</th></tr></thead><tbody>
-<tr><td>Администратор</td><td>Документы, годовой перенос в архив, пользователи и исполнители, справочники, настройки, аудит и копии.</td></tr>
-<tr><td>Редактор</td><td>Создание, изменение и удаление документов; чтение журналов и архива, быстрые справочники.</td></tr>
-<tr><td>Наблюдатель</td><td>Чтение журналов и архива, печать и скачивание. Редакторские формы недоступны.</td></tr>
+Роль сотрудника определяет, сможет ли он просматривать документы, редактировать записи или управлять установкой.
+
+<table width="100%"><thead><tr><th width="330" align="left">Роль</th><th width="670" align="left">В собственной рабочей установке</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Администратор</td><td align="left" valign="top">Документы, годовой перенос в архив, пользователи и исполнители, справочники, настройки, аудит и копии.</td></tr>
+<tr><td align="left" valign="top">Редактор</td><td align="left" valign="top">Создание, изменение и удаление документов; чтение журналов и архива, быстрые справочники.</td></tr>
+<tr><td align="left" valign="top">Наблюдатель</td><td align="left" valign="top">Чтение журналов и архива, печать и скачивание. Редакторские формы недоступны.</td></tr>
 </tbody></table>
 
 Все роли ведут собственные личные задачи; календарь наблюдателя не делает его редактором документов. Видимость пункта меню не заменяет права. Одна установка — одна организация с общими журналами, без изоляции подразделений по строкам.
@@ -232,11 +244,11 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 Заявитель, содержание, резолюция, исполнение и статус.
 
-<table width="100%"><thead><tr><th align="left" width="250">Действие</th><th align="left" width="750">Результат</th></tr></thead><tbody>
-<tr><td>Список и фильтры</td><td><code>/journals/appeals_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
-<tr><td>Создание и правка</td><td><code>/journals/appeals_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
-<tr><td>Файлы</td><td>Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
-<tr><td>Печать</td><td>Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Действие</th><th width="670" align="left">Результат</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Список и фильтры</td><td align="left" valign="top"><code>/journals/appeals_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
+<tr><td align="left" valign="top">Создание и правка</td><td align="left" valign="top"><code>/journals/appeals_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
+<tr><td align="left" valign="top">Файлы</td><td align="left" valign="top">Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
+<tr><td align="left" valign="top">Печать</td><td align="left" valign="top">Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
 </tbody></table>
 
 </details>
@@ -245,11 +257,11 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 Отправитель, внешний номер и дата, исполнитель, срок и статус.
 
-<table width="100%"><thead><tr><th align="left" width="250">Действие</th><th align="left" width="750">Результат</th></tr></thead><tbody>
-<tr><td>Список и фильтры</td><td><code>/journals/incoming_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
-<tr><td>Создание и правка</td><td><code>/journals/incoming_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
-<tr><td>Файлы</td><td>Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
-<tr><td>Печать</td><td>Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Действие</th><th width="670" align="left">Результат</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Список и фильтры</td><td align="left" valign="top"><code>/journals/incoming_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
+<tr><td align="left" valign="top">Создание и правка</td><td align="left" valign="top"><code>/journals/incoming_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
+<tr><td align="left" valign="top">Файлы</td><td align="left" valign="top">Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
+<tr><td align="left" valign="top">Печать</td><td align="left" valign="top">Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
 </tbody></table>
 
 </details>
@@ -258,11 +270,11 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 Отдельная нумерация и регистрация дополнительных входящих; те же группы контроля исполнения.
 
-<table width="100%"><thead><tr><th align="left" width="250">Действие</th><th align="left" width="750">Результат</th></tr></thead><tbody>
-<tr><td>Список и фильтры</td><td><code>/journals/incoming_dtszn_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
-<tr><td>Создание и правка</td><td><code>/journals/incoming_dtszn_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
-<tr><td>Файлы</td><td>Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
-<tr><td>Печать</td><td>Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Действие</th><th width="670" align="left">Результат</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Список и фильтры</td><td align="left" valign="top"><code>/journals/incoming_dtszn_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
+<tr><td align="left" valign="top">Создание и правка</td><td align="left" valign="top"><code>/journals/incoming_dtszn_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
+<tr><td align="left" valign="top">Файлы</td><td align="left" valign="top">Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
+<tr><td align="left" valign="top">Печать</td><td align="left" valign="top">Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
 </tbody></table>
 
 </details>
@@ -271,11 +283,11 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 Содержание, исполнитель и статус внутренних документов.
 
-<table width="100%"><thead><tr><th align="left" width="250">Действие</th><th align="left" width="750">Результат</th></tr></thead><tbody>
-<tr><td>Список и фильтры</td><td><code>/journals/internal_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
-<tr><td>Создание и правка</td><td><code>/journals/internal_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
-<tr><td>Файлы</td><td>Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
-<tr><td>Печать</td><td>Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Действие</th><th width="670" align="left">Результат</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Список и фильтры</td><td align="left" valign="top"><code>/journals/internal_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
+<tr><td align="left" valign="top">Создание и правка</td><td align="left" valign="top"><code>/journals/internal_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
+<tr><td align="left" valign="top">Файлы</td><td align="left" valign="top">Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
+<tr><td align="left" valign="top">Печать</td><td align="left" valign="top">Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
 </tbody></table>
 
 </details>
@@ -284,11 +296,11 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 Адресат, дата регистрации, содержание и вложения исходящего документа.
 
-<table width="100%"><thead><tr><th align="left" width="250">Действие</th><th align="left" width="750">Результат</th></tr></thead><tbody>
-<tr><td>Список и фильтры</td><td><code>/journals/outgoing_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
-<tr><td>Создание и правка</td><td><code>/journals/outgoing_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
-<tr><td>Файлы</td><td>Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
-<tr><td>Печать</td><td>Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Действие</th><th width="670" align="left">Результат</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Список и фильтры</td><td align="left" valign="top"><code>/journals/outgoing_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
+<tr><td align="left" valign="top">Создание и правка</td><td align="left" valign="top"><code>/journals/outgoing_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
+<tr><td align="left" valign="top">Файлы</td><td align="left" valign="top">Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
+<tr><td align="left" valign="top">Печать</td><td align="left" valign="top">Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
 </tbody></table>
 
 </details>
@@ -297,11 +309,11 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 Контрагент и содержание зарегистрированной переписки.
 
-<table width="100%"><thead><tr><th align="left" width="250">Действие</th><th align="left" width="750">Результат</th></tr></thead><tbody>
-<tr><td>Список и фильтры</td><td><code>/journals/correspondence_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
-<tr><td>Создание и правка</td><td><code>/journals/correspondence_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
-<tr><td>Файлы</td><td>Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
-<tr><td>Печать</td><td>Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Действие</th><th width="670" align="left">Результат</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Список и фильтры</td><td align="left" valign="top"><code>/journals/correspondence_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
+<tr><td align="left" valign="top">Создание и правка</td><td align="left" valign="top"><code>/journals/correspondence_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
+<tr><td align="left" valign="top">Файлы</td><td align="left" valign="top">Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
+<tr><td align="left" valign="top">Печать</td><td align="left" valign="top">Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
 </tbody></table>
 
 </details>
@@ -310,11 +322,11 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 Номер, год, дата приказа и тема.
 
-<table width="100%"><thead><tr><th align="left" width="250">Действие</th><th align="left" width="750">Результат</th></tr></thead><tbody>
-<tr><td>Список и фильтры</td><td><code>/journals/orders_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
-<tr><td>Создание и правка</td><td><code>/journals/orders_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
-<tr><td>Файлы</td><td>Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
-<tr><td>Печать</td><td>Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Действие</th><th width="670" align="left">Результат</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Список и фильтры</td><td align="left" valign="top"><code>/journals/orders_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
+<tr><td align="left" valign="top">Создание и правка</td><td align="left" valign="top"><code>/journals/orders_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
+<tr><td align="left" valign="top">Файлы</td><td align="left" valign="top">Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
+<tr><td align="left" valign="top">Печать</td><td align="left" valign="top">Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
 </tbody></table>
 
 </details>
@@ -331,14 +343,16 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 ## 🔐 Администрирование
 
-<table width="100%"><thead><tr><th align="left" width="250">Раздел</th><th align="left" width="750">Действия</th></tr></thead><tbody>
-<tr><td>Пользователи</td><td>Создание аккаунтов, назначение ролей, смена пароля администратором, отзыв сессий; защита последнего администратора.</td></tr>
-<tr><td>Контрагенты</td><td>Наименование, ИНН и контакты; поиск, правка и проверка связанных документов перед удалением.</td></tr>
-<tr><td>Исполнители</td><td>ФИО, должность, контакты и активность.</td></tr>
-<tr><td>Статусы</td><td>Название, цвет и признак завершённости, влияющий на расчёт просрочек.</td></tr>
-<tr><td>Организация</td><td>Название программы и компании, журналы, подписи, порядок и видимость меню, размер страницы.</td></tr>
-<tr><td>Аудит</td><td>Просмотр действий и фильтры; история аудита не заменяет восстановление прошлой версии текста документа.</td></tr>
-<tr><td>Резервные копии</td><td>Полный ZIP или отдельные CLI-копии; приватные секреты вне проекта нужно сохранять отдельно.</td></tr>
+Администратор управляет сотрудниками и настройками документооборота организации.
+
+<table width="100%"><thead><tr><th width="330" align="left">Раздел</th><th width="670" align="left">Действия</th></tr></thead><tbody>
+<tr><td align="left" valign="top">Пользователи</td><td align="left" valign="top">Создание аккаунтов, назначение ролей, смена пароля администратором, отзыв сессий; защита последнего администратора.</td></tr>
+<tr><td align="left" valign="top">Контрагенты</td><td align="left" valign="top">Наименование, ИНН и контакты; поиск, правка и проверка связанных документов перед удалением.</td></tr>
+<tr><td align="left" valign="top">Исполнители</td><td align="left" valign="top">ФИО, должность, контакты и активность.</td></tr>
+<tr><td align="left" valign="top">Статусы</td><td align="left" valign="top">Название, цвет и признак завершённости, влияющий на расчёт просрочек.</td></tr>
+<tr><td align="left" valign="top">Организация</td><td align="left" valign="top">Название программы и компании, журналы, подписи, порядок и видимость меню, размер страницы.</td></tr>
+<tr><td align="left" valign="top">Аудит</td><td align="left" valign="top">Просмотр действий и фильтры; история аудита не заменяет восстановление прошлой версии текста документа.</td></tr>
+<tr><td align="left" valign="top">Резервные копии</td><td align="left" valign="top">Полный ZIP или отдельные CLI-копии; приватные секреты вне проекта нужно сохранять отдельно.</td></tr>
 </tbody></table>
 
 В публичной демонстрации настройки, пользователи, справочники и аудит доступны администратору для просмотра. Раздел резервных копий и любые изменения закрыты. [Безопасность](docs/SECURITY.md) · [Эксплуатация](docs/OPERATIONS.md).
@@ -353,11 +367,13 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 ## 🔧 Компоненты
 
-<table width="100%"><thead><tr><th align="left" width="250">Компонент</th><th align="left" width="750">Назначение</th></tr></thead><tbody>
-<tr><td>JSON-обработчики</td><td>Личные задачи, быстрое добавление контрагентов и исполнителей, проверка номера.</td></tr>
-<tr><td>Сохранение документов</td><td>Общая валидация, транзакции, защита конкурирующих изменений, работа с вложениями и архивом.</td></tr>
-<tr><td>Установка и миграция</td><td>Веб-мастер или CLI для пустой базы; миграция существующей схемы по отдельной процедуре.</td></tr>
-<tr><td>Подпись и деморежим</td><td>Проверка целостности перед запуском, видимой атрибуции и синтетической базы публичного стенда.</td></tr>
+Серверные компоненты отвечают за документы, доступ к журналам и операции с вложениями.
+
+<table width="100%"><thead><tr><th width="330" align="left">Компонент</th><th width="670" align="left">Назначение</th></tr></thead><tbody>
+<tr><td align="left" valign="top">JSON-обработчики</td><td align="left" valign="top">Личные задачи, быстрое добавление контрагентов и исполнителей, проверка номера.</td></tr>
+<tr><td align="left" valign="top">Сохранение документов</td><td align="left" valign="top">Общая валидация, транзакции, защита конкурирующих изменений, работа с вложениями и архивом.</td></tr>
+<tr><td align="left" valign="top">Установка и миграция</td><td align="left" valign="top">Веб-мастер или CLI для пустой базы; миграция существующей схемы по отдельной процедуре.</td></tr>
+<tr><td align="left" valign="top">Подпись и деморежим</td><td align="left" valign="top">Проверка целостности перед запуском, видимой атрибуции и синтетической базы публичного стенда.</td></tr>
 </tbody></table>
 <details>
 <summary><strong>🔧 Контракты API и служебные команды</strong></summary>
@@ -377,17 +393,31 @@ Composer, npm, Git и SSH пользователю архива не нужны.
 
 ## 🧰 Технологии
 
-<p align="center"><a href="docs/assets/technologies.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/technologies.svg"><img src="docs/assets/technologies.svg" width="1000" alt="12 локальных логотипов технологий приложения и разработки"></picture></a></p><table width="100%"><thead><tr><th align="left" width="250">Компонент</th><th align="left" width="750">Требование и применение</th></tr></thead><tbody>
-<tr><td>PHP / PDO MySQL</td><td>PHP 8.3+; серверные страницы, транзакции, подготовленные запросы.</td></tr>
-<tr><td>MySQL</td><td>8.0, InnoDB, utf8mb4; чистая схема в <code>migrations/schema.sql</code>.</td></tr>
-<tr><td>PHP-расширения</td><td>pdo_mysql, mbstring, zip, fileinfo, openssl, DOM/XML, session, json, filter, hash, ctype; проверяются мастером.</td></tr>
-<tr><td>HTML / CSS / JavaScript</td><td>Локальные формы, стили, SVG и прогрессивное улучшение; без CDN и npm-зависимостей на хостинге.</td></tr>
-<tr><td>Nginx / Apache / Linux</td><td>HTTPS, закрытые служебные пути и приватные файлы; поддерживаемый вариант развёртывания — Linux.</td></tr>
-<tr><td>Python / Node.js</td><td>Инструменты сборки и проверки разработчика; пользователю hosting ZIP не нужны.</td></tr>
-<tr><td>Git / GitHub Actions</td><td>Версии исходников и автоматические проверки документации и целостности.</td></tr>
+PHP и MySQL поддерживают регистрацию документов и контроль сроков. Локальные браузерные ресурсы отображают журналы, задачи и карточки документов.
+
+<p align="center"><picture>
+  <source media="(max-width:600px)" srcset="docs/assets/technologies-mobile.svg">
+  <img src="docs/assets/technologies.svg" width="1028" alt="Технологии проекта">
+</picture></p>
+
+<details>
+<summary>Технологии и их применение</summary>
+
+<table width="100%">
+<thead><tr><th width="330" align="left">Технология</th><th width="670" align="left">Применение</th></tr></thead>
+<tbody>
+<tr><td align="left" valign="top">PHP / PDO MySQL</td><td align="left" valign="top">PHP 8.3+; серверные страницы, транзакции, подготовленные запросы.</td></tr>
+<tr><td align="left" valign="top">MySQL</td><td align="left" valign="top">8.0, InnoDB, utf8mb4; чистая схема в <code>migrations/schema.sql</code>.</td></tr>
+<tr><td align="left" valign="top">PHP-расширения</td><td align="left" valign="top">pdo_mysql, mbstring, zip, fileinfo, openssl, DOM/XML, session, json, filter, hash, ctype; проверяются мастером.</td></tr>
+<tr><td align="left" valign="top">HTML / CSS / JavaScript</td><td align="left" valign="top">Локальные формы, стили, SVG и прогрессивное улучшение; без CDN и npm-зависимостей на хостинге.</td></tr>
+<tr><td align="left" valign="top">Nginx / Apache / Linux</td><td align="left" valign="top">HTTPS, закрытые служебные пути и приватные файлы; поддерживаемый вариант развёртывания — Linux.</td></tr>
+<tr><td align="left" valign="top">Python / Node.js</td><td align="left" valign="top">Инструменты сборки и проверки разработчика; пользователю hosting ZIP не нужны.</td></tr>
+<tr><td align="left" valign="top">Git / GitHub Actions</td><td align="left" valign="top">Версии исходников и автоматические проверки документации и целостности.</td></tr>
 </tbody></table>
 
-PHP framework и Composer-зависимости отсутствуют. У текущих инструментов проверки нет npm/Python-зависимостей из registry; используется стандартная библиотека. Панель логотипов не заменяет таблицу требований. [Источники и лицензия графики](docs/THIRD_PARTY_GRAPHICS.md).
+Инструменты сборки используют стандартные библиотеки Python и Node.js. [Источники и лицензии графики](docs/THIRD_PARTY_GRAPHICS.md).
+
+</details>
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
@@ -398,6 +428,8 @@ PHP framework и Composer-зависимости отсутствуют. У те
 <a id="-модель-данных"></a>
 
 ## 💾 Данные и хранение
+
+SDOCRM хранит реквизиты документов и связи в MySQL, а загруженные файлы — в приватном хранилище организации.
 
 <p align="center"><a href="docs/assets/data-overview.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/data-overview.svg"><img src="docs/assets/data-overview.svg" width="1000" alt="Обзор активных, служебных и архивных таблиц"></picture></a></p>
 Чистая схема содержит <strong>25 таблиц: 11 служебных, 7 активных и 7 архивных</strong>. Вложения связаны с документом парой <code>journal + record_id</code>; эта полиморфная связь не является внешним ключом MySQL. Архивные таблицы сохраняют контекст и ID документа; их связи нельзя выдавать за физические FK.
@@ -412,6 +444,8 @@ PHP framework и Composer-зависимости отсутствуют. У те
 <a id="-история-изменений"></a>
 
 ## 🕘 История изменений
+
+Изменения сгруппированы по выпускам. Для каждого указаны затронутые функции.
 
 <details>
 <summary><strong>📦 0.2.0 · 08.11.2026</strong></summary>
@@ -470,6 +504,8 @@ PHP framework и Composer-зависимости отсутствуют. У те
 <a id="docs"></a>
 
 ## 📚 Документация
+
+Начните с руководства пользователя для повседневных задач. Остальные инструкции собраны в оглавлении.
 
 [Руководство пользователя](docs/USER_GUIDE.md) · [Оглавление руководств](docs/INDEX.md)
 

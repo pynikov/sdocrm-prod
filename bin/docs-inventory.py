@@ -208,8 +208,30 @@ def plural_files(count):
     if count%100 in {11,12,13,14}:return 'файлов'
     return 'файл' if count%10==1 else ('файла' if count%10 in {2,3,4} else 'файлов')
 
-def table(headers,rows):
-    return '<table width="100%"><thead><tr>'+''.join('<th align="left">'+html.escape(x)+'</th>' for x in headers)+'</tr></thead><tbody>\n'+''.join('<tr>'+''.join('<td>'+x+'</td>' for x in row)+'</tr>\n' for row in rows)+'</tbody></table>\n'
+def table(headers,rows,widths=None):
+    import html
+    if len(headers)==2:
+        widths=[330,670]
+    elif len(headers)==3:
+        widths=[250,250,500]
+    else:
+        widths=widths or [None]*len(headers)
+    if headers in (['Файл','Назначение'],['Каталог','Назначение']):
+        headers=['Путь','Назначение']
+    cells=[]
+    for label,width in zip(headers,widths):
+        size=f' width="{width}"' if width else ''
+        cells.append(f'<th{size} align="left">{html.escape(label)}</th>')
+    lines=['<table width="100%"><thead><tr>'+''.join(cells)+'</tr></thead><tbody>']
+    for row in rows:
+        cells=[]
+        for value in row:
+            alignment='right' if value.strip().isdecimal() else 'left'
+            cells.append(f'<td align="{alignment}" valign="top">{value}</td>')
+        lines.append('<tr>'+''.join(cells)+'</tr>')
+    lines.append('</tbody></table>')
+    return '\n'.join(lines)+'\n'
+
 def outputs():
     records,folders=collect();version=(ROOT/'VERSION').read_text().strip();types=dict(sorted(collections.Counter(r['type'] for r in records).items()))
     policy='Учитываются Git-tracked файлы и неигнорируемые новые файлы рабочей копии. .git, секретные подключения, установочное состояние, рабочие данные, архивы выпуска и зависимости исключены правилами Git и явным списком приватных/runtime-путей генератора. Сам генерируемый реестр и его два Markdown-представления учитываются в количествах, но имеют size_bytes/sha256=null, чтобы избежать самоссылочных сумм. SHA-256 остальных файлов считается по точным байтам, без нормализации.'

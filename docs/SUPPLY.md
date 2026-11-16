@@ -5,30 +5,30 @@
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Артефакт</th>
-<th align="left" width="670">Назначение</th>
+<th width="330" align="left">Артефакт</th>
+<th width="670" align="left">Назначение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>SDOCRM-&lt;версия&gt;-hosting.zip</code></td>
-<td>Установка готовых файлов в корень отдельного HTTPS-сайта; пользователь не устанавливает Composer/npm.</td>
+<td align="left" valign="top"><code>SDOCRM-&lt;версия&gt;-hosting.zip</code></td>
+<td align="left" valign="top">Установка готовых файлов в корень отдельного HTTPS-сайта; пользователь не устанавливает Composer/npm.</td>
 </tr>
 <tr>
-<td><code>SDOCRM-&lt;версия&gt;-source.zip</code></td>
-<td>Исходники, документация и инструменты разработки и проверки.</td>
+<td align="left" valign="top"><code>SDOCRM-&lt;версия&gt;-source.zip</code></td>
+<td align="left" valign="top">Исходники, документация и инструменты разработки и проверки.</td>
 </tr>
 <tr>
-<td><code>SDOCRM-&lt;версия&gt;-SHA256SUMS.txt</code></td>
-<td>SHA-256 конкретных опубликованных ZIP.</td>
+<td align="left" valign="top"><code>SDOCRM-&lt;версия&gt;-SHA256SUMS.txt</code></td>
+<td align="left" valign="top">SHA-256 конкретных опубликованных ZIP.</td>
 </tr>
 <tr>
-<td><code>SDOCRM-&lt;версия&gt;-release.json</code></td>
-<td>Машинное описание файлов выпуска.</td>
+<td align="left" valign="top"><code>SDOCRM-&lt;версия&gt;-release.json</code></td>
+<td align="left" valign="top">Машинное описание файлов выпуска.</td>
 </tr>
 <tr>
-<td><code>RELEASE-MANIFEST.json</code> внутри ZIP</td>
-<td>Пути, размеры и SHA-256 содержимого соответствующего архива.</td>
+<td align="left" valign="top"><code>RELEASE-MANIFEST.json</code> внутри ZIP</td>
+<td align="left" valign="top">Пути, размеры и SHA-256 содержимого соответствующего архива.</td>
 </tr>
 </tbody>
 </table>

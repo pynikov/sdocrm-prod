@@ -17,34 +17,34 @@
 </thead>
 <tbody>
 <tr>
-<td>Вход</td>
-<td><code>login.php</code></td>
-<td>Без входа</td>
-<td>Обычный вход; ошибка; ограничение попыток; в публичной демонстрации — выбор роли</td>
+<td align="left" valign="top">Вход</td>
+<td align="left" valign="top"><code>login.php</code></td>
+<td align="left" valign="top">Без входа</td>
+<td align="left" valign="top">Обычный вход; ошибка; ограничение попыток; в публичной демонстрации — выбор роли</td>
 </tr>
 <tr>
-<td>Главная</td>
-<td><code>index.php</code></td>
-<td>Все три роли</td>
-<td>Выбранный год; заполненная или пустая статистика; контроль сроков входящих за все годы; последние документы; личный календарь</td>
+<td align="left" valign="top">Главная</td>
+<td align="left" valign="top"><code>index.php</code></td>
+<td align="left" valign="top">Все три роли</td>
+<td align="left" valign="top">Выбранный год; заполненная или пустая статистика; контроль сроков входящих за все годы; последние документы; личный календарь</td>
 </tr>
 <tr>
-<td>Архив</td>
-<td><code>archive.php</code></td>
-<td>Все три роли читают; операции — по правам</td>
-<td>Журнал, год, поиск; пустая выборка; документы и версии вложений</td>
+<td align="left" valign="top">Архив</td>
+<td align="left" valign="top"><code>archive.php</code></td>
+<td align="left" valign="top">Все три роли читают; операции — по правам</td>
+<td align="left" valign="top">Журнал, год, поиск; пустая выборка; документы и версии вложений</td>
 </tr>
 <tr>
-<td>Файл документа</td>
-<td><code>journals/download.php</code></td>
-<td>Авторизованные пользователи по правам</td>
-<td>Скачивание доступной версии; отказ; отсутствующий или повреждённый файл</td>
+<td align="left" valign="top">Файл документа</td>
+<td align="left" valign="top"><code>journals/download.php</code></td>
+<td align="left" valign="top">Авторизованные пользователи по правам</td>
+<td align="left" valign="top">Скачивание доступной версии; отказ; отсутствующий или повреждённый файл</td>
 </tr>
 <tr>
-<td>Выход / смена роли</td>
-<td><code>logout.php</code> (POST)</td>
-<td>Авторизованные</td>
-<td>Завершение текущей сессии</td>
+<td align="left" valign="top">Выход / смена роли</td>
+<td align="left" valign="top"><code>logout.php</code> (POST)</td>
+<td align="left" valign="top">Авторизованные</td>
+<td align="left" valign="top">Завершение текущей сессии</td>
 </tr>
 </tbody>
 </table>
@@ -67,46 +67,46 @@
 </thead>
 <tbody>
 <tr>
-<td>Обращения</td>
-<td><code>appeals</code></td>
-<td><code>journals/appeals_list.php</code></td>
-<td><code>journals/appeals_form.php</code></td>
+<td align="left" valign="top">Обращения</td>
+<td align="left" valign="top"><code>appeals</code></td>
+<td align="left" valign="top"><code>journals/appeals_list.php</code></td>
+<td align="left" valign="top"><code>journals/appeals_form.php</code></td>
 </tr>
 <tr>
-<td>Входящие документы</td>
-<td><code>incoming</code></td>
-<td><code>journals/incoming_list.php</code></td>
-<td><code>journals/incoming_form.php</code></td>
+<td align="left" valign="top">Входящие документы</td>
+<td align="left" valign="top"><code>incoming</code></td>
+<td align="left" valign="top"><code>journals/incoming_list.php</code></td>
+<td align="left" valign="top"><code>journals/incoming_form.php</code></td>
 </tr>
 <tr>
-<td>Дополнительные входящие</td>
-<td><code>incoming_dtszn</code></td>
-<td><code>journals/incoming_dtszn_list.php</code></td>
-<td><code>journals/incoming_dtszn_form.php</code></td>
+<td align="left" valign="top">Дополнительные входящие</td>
+<td align="left" valign="top"><code>incoming_dtszn</code></td>
+<td align="left" valign="top"><code>journals/incoming_dtszn_list.php</code></td>
+<td align="left" valign="top"><code>journals/incoming_dtszn_form.php</code></td>
 </tr>
 <tr>
-<td>Исходящие документы</td>
-<td><code>outgoing</code></td>
-<td><code>journals/outgoing_list.php</code></td>
-<td><code>journals/outgoing_form.php</code></td>
+<td align="left" valign="top">Исходящие документы</td>
+<td align="left" valign="top"><code>outgoing</code></td>
+<td align="left" valign="top"><code>journals/outgoing_list.php</code></td>
+<td align="left" valign="top"><code>journals/outgoing_form.php</code></td>
 </tr>
 <tr>
-<td>Внутренние документы</td>
-<td><code>internal</code></td>
-<td><code>journals/internal_list.php</code></td>
-<td><code>journals/internal_form.php</code></td>
+<td align="left" valign="top">Внутренние документы</td>
+<td align="left" valign="top"><code>internal</code></td>
+<td align="left" valign="top"><code>journals/internal_list.php</code></td>
+<td align="left" valign="top"><code>journals/internal_form.php</code></td>
 </tr>
 <tr>
-<td>Переписка</td>
-<td><code>correspondence</code></td>
-<td><code>journals/correspondence_list.php</code></td>
-<td><code>journals/correspondence_form.php</code></td>
+<td align="left" valign="top">Переписка</td>
+<td align="left" valign="top"><code>correspondence</code></td>
+<td align="left" valign="top"><code>journals/correspondence_list.php</code></td>
+<td align="left" valign="top"><code>journals/correspondence_form.php</code></td>
 </tr>
 <tr>
-<td>Приказы</td>
-<td><code>orders</code></td>
-<td><code>journals/orders_list.php</code></td>
-<td><code>journals/orders_form.php</code></td>
+<td align="left" valign="top">Приказы</td>
+<td align="left" valign="top"><code>orders</code></td>
+<td align="left" valign="top"><code>journals/orders_list.php</code></td>
+<td align="left" valign="top"><code>journals/orders_form.php</code></td>
 </tr>
 </tbody>
 </table>
@@ -125,51 +125,51 @@
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="250">Раздел</th>
-<th align="left" width="450">Маршруты</th>
-<th align="left" width="300">Содержание</th>
+<th width="250" align="left">Раздел</th>
+<th width="250" align="left">Маршруты</th>
+<th width="500" align="left">Содержание</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Обзор</td>
-<td><code>admin/index.php</code></td>
-<td>Переходы к управлению системой</td>
+<td align="left" valign="top">Обзор</td>
+<td align="left" valign="top"><code>admin/index.php</code></td>
+<td align="left" valign="top">Переходы к управлению системой</td>
 </tr>
 <tr>
-<td>Пользователи</td>
-<td><code>admin/users.php</code>, <code>admin/user_form.php</code></td>
-<td>Учётные записи, роли и состояние доступа</td>
+<td align="left" valign="top">Пользователи</td>
+<td align="left" valign="top"><code>admin/users.php</code>, <code>admin/user_form.php</code></td>
+<td align="left" valign="top">Учётные записи, роли и состояние доступа</td>
 </tr>
 <tr>
-<td>Контрагенты</td>
-<td><code>admin/counterparties.php</code>, <code>admin/counterparty_form.php</code></td>
-<td>Список и карточка контрагента</td>
+<td align="left" valign="top">Контрагенты</td>
+<td align="left" valign="top"><code>admin/counterparties.php</code>, <code>admin/counterparty_form.php</code></td>
+<td align="left" valign="top">Список и карточка контрагента</td>
 </tr>
 <tr>
-<td>Исполнители</td>
-<td><code>admin/responsibles.php</code>, <code>admin/responsible_form.php</code></td>
-<td>Список и карточка исполнителя</td>
+<td align="left" valign="top">Исполнители</td>
+<td align="left" valign="top"><code>admin/responsibles.php</code>, <code>admin/responsible_form.php</code></td>
+<td align="left" valign="top">Список и карточка исполнителя</td>
 </tr>
 <tr>
-<td>Статусы</td>
-<td><code>admin/statuses.php</code></td>
-<td>Названия, цвета и признак завершения; защита от устаревшего изменения</td>
+<td align="left" valign="top">Статусы</td>
+<td align="left" valign="top"><code>admin/statuses.php</code></td>
+<td align="left" valign="top">Названия, цвета и признак завершения; защита от устаревшего изменения</td>
 </tr>
 <tr>
-<td>Настройки</td>
-<td><code>admin/settings.php</code></td>
-<td>Организация, подписи журналов, меню, контакты и размер страницы</td>
+<td align="left" valign="top">Настройки</td>
+<td align="left" valign="top"><code>admin/settings.php</code></td>
+<td align="left" valign="top">Организация, подписи журналов, меню, контакты и размер страницы</td>
 </tr>
 <tr>
-<td>Журнал действий</td>
-<td><code>admin/audit_log.php</code></td>
-<td>Фильтры событий и раскрываемые подробности</td>
+<td align="left" valign="top">Журнал действий</td>
+<td align="left" valign="top"><code>admin/audit_log.php</code></td>
+<td align="left" valign="top">Фильтры событий и раскрываемые подробности</td>
 </tr>
 <tr>
-<td>Резервные копии</td>
-<td><code>admin/backup.php</code>, <code>admin/download.php</code></td>
-<td>Создание и получение копий по административным правам</td>
+<td align="left" valign="top">Резервные копии</td>
+<td align="left" valign="top"><code>admin/backup.php</code>, <code>admin/download.php</code></td>
+<td align="left" valign="top">Создание и получение копий по административным правам</td>
 </tr>
 </tbody>
 </table>
@@ -184,34 +184,34 @@
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Шаг</th>
-<th align="left" width="670">Состояние интерфейса</th>
+<th width="330" align="left">Шаг</th>
+<th width="670" align="left">Состояние интерфейса</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>welcome</code></td>
-<td>Приветствие и подготовка доступа к хостингу</td>
+<td align="left" valign="top"><code>welcome</code></td>
+<td align="left" valign="top">Приветствие и подготовка доступа к хостингу</td>
 </tr>
 <tr>
-<td><code>requirements</code></td>
-<td>Основные проверки; ошибки и предупреждения; успешные технические проверки в раскрываемом блоке</td>
+<td align="left" valign="top"><code>requirements</code></td>
+<td align="left" valign="top">Основные проверки; ошибки и предупреждения; успешные технические проверки в раскрываемом блоке</td>
 </tr>
 <tr>
-<td><code>database</code></td>
-<td>Доступ к пустой базе; дополнительные параметры хранилища и часового пояса</td>
+<td align="left" valign="top"><code>database</code></td>
+<td align="left" valign="top">Доступ к пустой базе; дополнительные параметры хранилища и часового пояса</td>
 </tr>
 <tr>
-<td><code>administrator</code></td>
-<td>Организация, администратор и необязательный учебный пример</td>
+<td align="left" valign="top"><code>administrator</code></td>
+<td align="left" valign="top">Организация, администратор и необязательный учебный пример</td>
 </tr>
 <tr>
-<td><code>review</code></td>
-<td>Сводка без паролей и явное подтверждение установки</td>
+<td align="left" valign="top"><code>review</code></td>
+<td align="left" valign="top">Сводка без паролей и явное подтверждение установки</td>
 </tr>
 <tr>
-<td><code>complete</code></td>
-<td>Результат и переход ко входу</td>
+<td align="left" valign="top"><code>complete</code></td>
+<td align="left" valign="top">Результат и переход ко входу</td>
 </tr>
 </tbody>
 </table>

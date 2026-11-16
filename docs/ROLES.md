@@ -17,100 +17,100 @@
 </thead>
 <tbody>
 <tr>
-<td>Рабочий стол и статистика</td>
-<td>Да</td>
-<td>Да</td>
-<td>Да</td>
+<td align="left" valign="top">Рабочий стол и статистика</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Списки, поиск и фильтры семи журналов</td>
-<td>Да</td>
-<td>Да</td>
-<td>Да</td>
+<td align="left" valign="top">Списки, поиск и фильтры семи журналов</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Печать отфильтрованного списка</td>
-<td>Да</td>
-<td>Да</td>
-<td>Да</td>
+<td align="left" valign="top">Печать отфильтрованного списка</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Чтение архива и скачивание вложений/версий</td>
-<td>Да</td>
-<td>Да</td>
-<td>Да</td>
+<td align="left" valign="top">Чтение архива и скачивание вложений/версий</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Создание и изменение активного документа</td>
-<td>Нет</td>
-<td>Да</td>
-<td>Да</td>
+<td align="left" valign="top">Создание и изменение активного документа</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Удаление документа и отдельной версии вложения</td>
-<td>Нет</td>
-<td>Да</td>
-<td>Да</td>
+<td align="left" valign="top">Удаление документа и отдельной версии вложения</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Быстрое добавление контрагента/исполнителя из формы</td>
-<td>Нет</td>
-<td>Да</td>
-<td>Да</td>
+<td align="left" valign="top">Быстрое добавление контрагента/исполнителя из формы</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Проверка занятого номера</td>
-<td>Да</td>
-<td>Да</td>
-<td>Да</td>
+<td align="left" valign="top">Проверка занятого номера</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Личные календарные задачи</td>
-<td>Только свои</td>
-<td>Только свои</td>
-<td>Только свои</td>
+<td align="left" valign="top">Личные календарные задачи</td>
+<td align="left" valign="top">Только свои</td>
+<td align="left" valign="top">Только свои</td>
+<td align="left" valign="top">Только свои</td>
 </tr>
 <tr>
-<td>Сохранение своего фильтра обращений</td>
-<td>Да</td>
-<td>Да</td>
-<td>Да</td>
+<td align="left" valign="top">Сохранение своего фильтра обращений</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Архивирование или восстановление всего года</td>
-<td>Нет</td>
-<td>Нет</td>
-<td>Да</td>
+<td align="left" valign="top">Архивирование или восстановление всего года</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Управление пользователями, паролями и ролями</td>
-<td>Нет</td>
-<td>Нет</td>
-<td>Да</td>
+<td align="left" valign="top">Управление пользователями, паролями и ролями</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Полное управление справочниками</td>
-<td>Нет</td>
-<td>Нет</td>
-<td>Да</td>
+<td align="left" valign="top">Полное управление справочниками</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Организация, названия журналов и меню</td>
-<td>Нет</td>
-<td>Нет</td>
-<td>Да</td>
+<td align="left" valign="top">Организация, названия журналов и меню</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Просмотр и фильтрация журнала действий</td>
-<td>Нет</td>
-<td>Нет</td>
-<td>Да</td>
+<td align="left" valign="top">Просмотр и фильтрация журнала действий</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Создание и скачивание резервной копии</td>
-<td>Нет</td>
-<td>Нет</td>
-<td>Да</td>
+<td align="left" valign="top">Создание и скачивание резервной копии</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Да</td>
 </tr>
 </tbody>
 </table>

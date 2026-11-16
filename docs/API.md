@@ -15,62 +15,62 @@ SDOCRM обслуживает собственный браузерный инт
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Код</th>
-<th align="left" width="670">Значение</th>
+<th width="330" align="left">Код</th>
+<th width="670" align="left">Значение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>200</td>
-<td>Чтение или успешное изменение</td>
+<td align="right" valign="top">200</td>
+<td align="left" valign="top">Чтение или успешное изменение</td>
 </tr>
 <tr>
-<td>201</td>
-<td>Создана задача или запись справочника</td>
+<td align="right" valign="top">201</td>
+<td align="left" valign="top">Создана задача или запись справочника</td>
 </tr>
 <tr>
-<td>400</td>
-<td>Повреждённый JSON, структура или неизвестный идентификатор журнала</td>
+<td align="right" valign="top">400</td>
+<td align="left" valign="top">Повреждённый JSON, структура или неизвестный идентификатор журнала</td>
 </tr>
 <tr>
-<td>401</td>
-<td>Нет действующей сессии для JSON API</td>
+<td align="right" valign="top">401</td>
+<td align="left" valign="top">Нет действующей сессии для JSON API</td>
 </tr>
 <tr>
-<td>403</td>
-<td>Недостаточная роль, неверный CSRF или запрет демонстрации</td>
+<td align="right" valign="top">403</td>
+<td align="left" valign="top">Недостаточная роль, неверный CSRF или запрет демонстрации</td>
 </tr>
 <tr>
-<td>404</td>
-<td>Нет доступной задачи, вложения или резервной копии</td>
+<td align="right" valign="top">404</td>
+<td align="left" valign="top">Нет доступной задачи, вложения или резервной копии</td>
 </tr>
 <tr>
-<td>405</td>
-<td>Неподдерживаемый метод</td>
+<td align="right" valign="top">405</td>
+<td align="left" valign="top">Неподдерживаемый метод</td>
 </tr>
 <tr>
-<td>409</td>
-<td>Устаревшая revision, дубликат либо недоступное пустое вложение</td>
+<td align="right" valign="top">409</td>
+<td align="left" valign="top">Устаревшая revision, дубликат либо недоступное пустое вложение</td>
 </tr>
 <tr>
-<td>413</td>
-<td>JSON календаря больше65536 байт</td>
+<td align="right" valign="top">413</td>
+<td align="left" valign="top">JSON календаря больше65536 байт</td>
 </tr>
 <tr>
-<td>422</td>
-<td>Ошибка проверки входных значений</td>
+<td align="right" valign="top">422</td>
+<td align="left" valign="top">Ошибка проверки входных значений</td>
 </tr>
 <tr>
-<td>429</td>
-<td>Ограничение попыток входа в демонстрацию</td>
+<td align="right" valign="top">429</td>
+<td align="left" valign="top">Ограничение попыток входа в демонстрацию</td>
 </tr>
 <tr>
-<td>500</td>
-<td>Ошибка выполнения операции</td>
+<td align="right" valign="top">500</td>
+<td align="left" valign="top">Ошибка выполнения операции</td>
 </tr>
 <tr>
-<td>503</td>
-<td>Недоступная БД, незавершённая установка, неподтверждённая демонстрация или выпуск</td>
+<td align="right" valign="top">503</td>
+<td align="left" valign="top">Недоступная БД, незавершённая установка, неподтверждённая демонстрация или выпуск</td>
 </tr>
 </tbody>
 </table>
@@ -121,16 +121,16 @@ SDOCRM обслуживает собственный браузерный инт
 </thead>
 <tbody>
 <tr>
-<td><code>POST /api/add_counterparty.php</code></td>
-<td>editor</td>
-<td><code>name</code>1–255 символов; <code>contact_info</code> необязателен, до60000 байт</td>
-<td><code>success,id,name,message</code></td>
+<td align="left" valign="top"><code>POST /api/add_counterparty.php</code></td>
+<td align="left" valign="top">editor</td>
+<td align="left" valign="top"><code>name</code>1–255 символов; <code>contact_info</code> необязателен, до60000 байт</td>
+<td align="left" valign="top"><code>success,id,name,message</code></td>
 </tr>
 <tr>
-<td><code>POST /api/add_responsible.php</code></td>
-<td>editor</td>
-<td><code>name</code>1–100 символов; <code>position</code> до255 символов; <code>contact_info</code> до60000 байт; <code>status</code>: <code>active</code> или <code>inactive</code>, по умолчанию <code>active</code></td>
-<td><code>success,id,name,message</code></td>
+<td align="left" valign="top"><code>POST /api/add_responsible.php</code></td>
+<td align="left" valign="top">editor</td>
+<td align="left" valign="top"><code>name</code>1–100 символов; <code>position</code> до255 символов; <code>contact_info</code> до60000 байт; <code>status</code>: <code>active</code> или <code>inactive</code>, по умолчанию <code>active</code></td>
+<td align="left" valign="top"><code>success,id,name,message</code></td>
 </tr>
 </tbody>
 </table>
@@ -145,22 +145,22 @@ SDOCRM обслуживает собственный браузерный инт
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="330">Поле</th>
-<th align="left" width="670">Значение</th>
+<th width="330" align="left">Поле</th>
+<th width="670" align="left">Значение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>journal</code></td>
-<td><code>appeals</code>, <code>incoming</code>, <code>incoming_dtszn</code>, <code>internal</code>, <code>outgoing</code>, <code>correspondence</code>, <code>orders</code></td>
+<td align="left" valign="top"><code>journal</code></td>
+<td align="left" valign="top"><code>appeals</code>, <code>incoming</code>, <code>incoming_dtszn</code>, <code>internal</code>, <code>outgoing</code>, <code>correspondence</code>, <code>orders</code></td>
 </tr>
 <tr>
-<td><code>year</code></td>
-<td>1901–2155</td>
+<td align="left" valign="top"><code>year</code></td>
+<td align="left" valign="top">1901–2155</td>
 </tr>
 <tr>
-<td><code>reg_no</code></td>
-<td>Необязательная строка до50 символов</td>
+<td align="left" valign="top"><code>reg_no</code></td>
+<td align="left" valign="top">Необязательная строка до50 символов</td>
 </tr>
 </tbody>
 </table>

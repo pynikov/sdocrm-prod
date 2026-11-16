@@ -43,36 +43,36 @@
 <table width="100%">
 <thead>
 <tr>
-<th align="left" width="250">Файл</th>
-<th align="left" width="450">Размер JPEG</th>
-<th align="left" width="300">Роль и состояние</th>
+<th width="250" align="left">Файл</th>
+<th width="250" align="left">Размер JPEG</th>
+<th width="500" align="left">Роль и состояние</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><a href="../screenshots/0.2.0/sdocrm-public-demo-dashboard.jpg">Главная</a></td>
-<td style="text-align:right">1897 × 1900</td>
-<td>Администратор; заполненная публичная демонстрация</td>
+<td align="left" valign="top"><a href="../screenshots/0.2.0/sdocrm-public-demo-dashboard.jpg">Главная</a></td>
+<td align="left" valign="top" style="text-align:right">1897 × 1900</td>
+<td align="left" valign="top">Администратор; заполненная публичная демонстрация</td>
 </tr>
 <tr>
-<td><a href="../screenshots/0.2.0/sdocrm-public-demo-login.jpg">Вход</a></td>
-<td style="text-align:right">1897 × 1276</td>
-<td>Без входа; выбор роли</td>
+<td align="left" valign="top"><a href="../screenshots/0.2.0/sdocrm-public-demo-login.jpg">Вход</a></td>
+<td align="left" valign="top" style="text-align:right">1897 × 1276</td>
+<td align="left" valign="top">Без входа; выбор роли</td>
 </tr>
 <tr>
-<td><a href="../screenshots/0.2.0/sdocrm-public-demo-mobile.jpg">Вход на телефоне</a></td>
-<td style="text-align:right">375 × 1656</td>
-<td>Без входа; карточки ролей в одну колонку</td>
+<td align="left" valign="top"><a href="../screenshots/0.2.0/sdocrm-public-demo-mobile.jpg">Вход на телефоне</a></td>
+<td align="left" valign="top" style="text-align:right">375 × 1656</td>
+<td align="left" valign="top">Без входа; карточки ролей в одну колонку</td>
 </tr>
 <tr>
-<td><a href="../screenshots/0.2.0/sdocrm-installer-desktop.jpg">Установщик</a></td>
-<td style="text-align:right">1912 × 901</td>
-<td>Приветствие, до установки</td>
+<td align="left" valign="top"><a href="../screenshots/0.2.0/sdocrm-installer-desktop.jpg">Установщик</a></td>
+<td align="left" valign="top" style="text-align:right">1912 × 901</td>
+<td align="left" valign="top">Приветствие, до установки</td>
 </tr>
 <tr>
-<td><a href="../screenshots/0.2.0/sdocrm-installer-mobile.jpg">Установщик на телефоне</a></td>
-<td style="text-align:right">375 × 1183</td>
-<td>Приветствие, до установки</td>
+<td align="left" valign="top"><a href="../screenshots/0.2.0/sdocrm-installer-mobile.jpg">Установщик на телефоне</a></td>
+<td align="left" valign="top" style="text-align:right">375 × 1183</td>
+<td align="left" valign="top">Приветствие, до установки</td>
 </tr>
 </tbody>
 </table>

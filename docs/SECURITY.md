@@ -15,52 +15,52 @@ SDOCRM устанавливается отдельно для каждой ко�
 </thead>
 <tbody>
 <tr>
-<td>Журналы, фильтры, печать и скачивание разрешённых вложений</td>
-<td>Да</td>
-<td>Да</td>
-<td>Да</td>
+<td align="left" valign="top">Журналы, фильтры, печать и скачивание разрешённых вложений</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Создание, изменение и удаление документов, работа с версиями вложений</td>
-<td>Нет</td>
-<td>Да</td>
-<td>Да</td>
+<td align="left" valign="top">Создание, изменение и удаление документов, работа с версиями вложений</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Быстрое добавление контрагента или исполнителя из формы</td>
-<td>Нет</td>
-<td>Да</td>
-<td>Да</td>
+<td align="left" valign="top">Быстрое добавление контрагента или исполнителя из формы</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Личные задачи календаря</td>
-<td>Только свои</td>
-<td>Только свои</td>
-<td>Только свои</td>
+<td align="left" valign="top">Личные задачи календаря</td>
+<td align="left" valign="top">Только свои</td>
+<td align="left" valign="top">Только свои</td>
+<td align="left" valign="top">Только свои</td>
 </tr>
 <tr>
-<td>Просмотр архива</td>
-<td>Да</td>
-<td>Да</td>
-<td>Да</td>
+<td align="left" valign="top">Просмотр архива</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Архивирование и восстановление года</td>
-<td>Нет</td>
-<td>Нет</td>
-<td>Да</td>
+<td align="left" valign="top">Архивирование и восстановление года</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Пользователи, общие справочники, статусы и настройки</td>
-<td>Нет</td>
-<td>Нет</td>
-<td>Да</td>
+<td align="left" valign="top">Пользователи, общие справочники, статусы и настройки</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Да</td>
 </tr>
 <tr>
-<td>Создание и получение резервных копий</td>
-<td>Нет</td>
-<td>Нет</td>
-<td>Да</td>
+<td align="left" valign="top">Создание и получение резервных копий</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Нет</td>
+<td align="left" valign="top">Да</td>
 </tr>
 </tbody>
 </table>

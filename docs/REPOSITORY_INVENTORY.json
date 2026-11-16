@@ -9,7 +9,7 @@
     "docs/STRUCTURE.md"
   ],
   "counts": {
-    "files": 383,
+    "files": 384,
     "directories_excluding_root": 25,
     "types": {
       "CJS": 1,
@@ -27,7 +27,7 @@
       "PY": 5,
       "SIG": 1,
       "SQL": 1,
-      "SVG": 65,
+      "SVG": 66,
       "TEXT": 10,
       "TXT": 2,
       "XML": 1,
@@ -40,7 +40,7 @@
       "purpose": "Корневые страницы, запуск приложения, стили и документы продукта.",
       "direct_files": 30,
       "direct_directories": 17,
-      "recursive_files": 383,
+      "recursive_files": 384,
       "recursive_directories": 25
     },
     {
@@ -120,15 +120,15 @@
       "purpose": "Пользовательские и технические руководства, схемы и каталоги продукта.",
       "direct_files": 25,
       "direct_directories": 1,
-      "recursive_files": 93,
+      "recursive_files": 94,
       "recursive_directories": 5
     },
     {
       "path": "docs/assets",
       "purpose": "Иллюстрации и векторные схемы технической документации.",
-      "direct_files": 7,
+      "direct_files": 8,
       "direct_directories": 4,
-      "recursive_files": 68,
+      "recursive_files": 69,
       "recursive_directories": 4
     },
     {
@@ -337,8 +337,8 @@
       "path": "README.md",
       "type": "MD",
       "purpose": "Обзор документооборота, основных сценариев, семи журналов, демонстрации и установки.",
-      "size_bytes": 41102,
-      "sha256": "4288d129acffd8b44d28573c4614d174ef6cc7f5b90be0210d2b17d02657ab34",
+      "size_bytes": 46614,
+      "sha256": "706b836f367f70d0bb1f11520ac00bf35714bde0313d3632692fe8c49e260520",
       "symbols": []
     },
     {
@@ -551,8 +551,8 @@
       "path": "bin/docs-inventory.py",
       "type": "PY",
       "purpose": "Пересчитывает полный каталог файлов, каталоги папок и SHA-256 реестр; --check проверяет воспроизводимость документов.",
-      "size_bytes": 41291,
-      "sha256": "3b94ca522663802479d44757bceede6dd63cd4e26df47305971a712cc5b90887",
+      "size_bytes": 41990,
+      "sha256": "28f61528a080db362f3ccbe7a68f9cb4df83df65f85817d7ad259c4670bd1034",
       "symbols": []
     },
     {
@@ -655,8 +655,8 @@
       "path": "docs/API.md",
       "type": "MD",
       "purpose": "Контракты внутренних JSON и файловых HTTP-маршрутов, аутентификация, CSRF и коды ошибок.",
-      "size_bytes": 14039,
-      "sha256": "26fb99af5de6022a86de7e36231a09531f4cddee00b4cf15308270f4c3ad9509",
+      "size_bytes": 15092,
+      "sha256": "3293ff63ece4e7d2106fcfaee527914dad53adffed9925117c1c2fc908ce507e",
       "symbols": []
     },
     {
@@ -671,8 +671,8 @@
       "path": "docs/DATA_MODEL.md",
       "type": "MD",
       "purpose": "Полная схема25 таблиц, поля, SQL-ограничения, связи и правила жизненного цикла документов.",
-      "size_bytes": 49297,
-      "sha256": "97868a9f4a7e760ffe125d15d85f908c51c634c3d1bdfb24f62e8d169046b067",
+      "size_bytes": 63311,
+      "sha256": "9cea174b0101a8d3881b85c1a462b01d932a207ff74a1093432bfe2022a87601",
       "symbols": []
     },
     {
@@ -703,8 +703,8 @@
       "path": "docs/INDEX.md",
       "type": "MD",
       "purpose": "Основная навигация по пользовательской, эксплуатационной и технической документации продукта.",
-      "size_bytes": 7445,
-      "sha256": "3c38f06ae20be768b8aad98d4a4852ed5192643510de2664881a464e0957402b",
+      "size_bytes": 8485,
+      "sha256": "80e5f8f481b4cfff9462446a932ad34a5fe94018b02f8ca8e714d6155eebf826",
       "symbols": []
     },
     {
@@ -735,8 +735,8 @@
       "path": "docs/README.md",
       "type": "MD",
       "purpose": "Короткий переход к основному указателю документации INDEX.md.",
-      "size_bytes": 381,
-      "sha256": "6bba659bf7d1637266ae2f31405391a7dbe777eaa5e0af86595ddd459192df40",
+      "size_bytes": 376,
+      "sha256": "30615e39ac727e8cbea64b9edee420a31aefdce61c68d898a7f1be5bc23d0fea",
       "symbols": []
     },
     {
@@ -775,24 +775,24 @@
       "path": "docs/ROLES.md",
       "type": "MD",
       "purpose": "Матрица observer/editor/admin, личные данные и ограничения публичной демонстрации.",
-      "size_bytes": 8995,
-      "sha256": "93e858afe04ad8b1072c6dab50e34f6d512510aa2cf5ac245b22596e8d49e89d",
+      "size_bytes": 10659,
+      "sha256": "33fb82a057e56c16fdd1ef7de9cbd8e77ea24ea4825dfe2a5cbff5d7b6145f58",
       "symbols": []
     },
     {
       "path": "docs/SCREENSHOTS.md",
       "type": "MD",
       "purpose": "Галерея реальных экранов и ссылки на сохранённые снимки интерфейса.",
-      "size_bytes": 5320,
-      "sha256": "6b2ea6f2c88bdb2cad71ceac59c52e4301a9cc6443a3ebc10d560233a8e7daa0",
+      "size_bytes": 5710,
+      "sha256": "bd0ec0395e8cb03db0cc614bf981b19eca3254609bdc1e96a9173d9ce53d8a5a",
       "symbols": []
     },
     {
       "path": "docs/SECURITY.md",
       "type": "MD",
       "purpose": "Границы безопасности: роли, сессии, приватные файлы, подпись и эксплуатационные обязанности.",
-      "size_bytes": 9914,
-      "sha256": "32932d420c722f24c51bb576da2eb7bc8af40b66206fecc9ae3c46ac0f28a04b",
+      "size_bytes": 10746,
+      "sha256": "0833633509739eec30722b97313c66cc7ed0430f8e848779568ce4ddf5c1194a",
       "symbols": []
     },
     {
@@ -807,8 +807,8 @@
       "path": "docs/SUPPLY.md",
       "type": "MD",
       "purpose": "Состав репозитория и архивов, исключение секретов и рабочих данных, воспроизводимость поставки.",
-      "size_bytes": 6986,
-      "sha256": "fe21614e86b3c7da9f8bf2e6666344fdfc4cb43a5a544f58305f02de5267b10c",
+      "size_bytes": 7246,
+      "sha256": "1526030c6ca042ccbe9a4d74b3a55ef1d7291e29a376b4be1dbf1c6c5c31655b",
       "symbols": []
     },
     {
@@ -823,8 +823,8 @@
       "path": "docs/UI_MAP.md",
       "type": "MD",
       "purpose": "Карта экранов, действий и переходов рабочего интерфейса и установки.",
-      "size_bytes": 13105,
-      "sha256": "7f813b3137c92ebe9d1496a130ce9ec5ccada8c43dc95011ffa6965201d86b86",
+      "size_bytes": 15289,
+      "sha256": "5f27fc62a540122f25636630f8285dad8e17421d7440be6841aa83f05130856e",
       "symbols": []
     },
     {
@@ -1188,11 +1188,19 @@
       "symbols": []
     },
     {
+      "path": "docs/assets/technologies-mobile.svg",
+      "type": "SVG",
+      "purpose": "Векторная схема «Технологии проекта» для документации.",
+      "size_bytes": 299738,
+      "sha256": "a1239e7e2335be6e57ca269dd0809ad14bdaff89cd2c5d63790170389cfaf2a9",
+      "symbols": []
+    },
+    {
       "path": "docs/assets/technologies.svg",
       "type": "SVG",
-      "purpose": "Векторная схема «Технологии приложения и разработки» для документации.",
-      "size_bytes": 258518,
-      "sha256": "f548803fce22763d0ffdc55dd4f1a09764be7f9c6545523057ff9d883ac52954",
+      "purpose": "Векторная схема «Технологии проекта» для документации.",
+      "size_bytes": 299742,
+      "sha256": "4b23bde9b728d65f32891899afad1fcc6812e56a830a07cde0d0ea7f852fccfc",
       "symbols": []
     },
     {
@@ -3496,8 +3504,8 @@
       "path": "tests/documentation.py",
       "type": "PY",
       "purpose": "Проверяет локальные ссылки/якоря, HTML-таблицы, SVG, снимки и SHA-256 неизменённых подписанных исходников.",
-      "size_bytes": 4207,
-      "sha256": "b527d65f8ba9a0da70f251c8157c88b68a7436785d50c2e710c77978c96bb111",
+      "size_bytes": 4616,
+      "sha256": "8594e86a0477de7ba3ee71d8f7769a8506f564fe06ad8c9937f19fb3a9ad384f",
       "symbols": []
     },
     {

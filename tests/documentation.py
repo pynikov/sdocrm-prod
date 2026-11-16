@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Documentation contracts; does not claim end-to-end application coverage."""
-import hashlib,json,re,subprocess,sys,xml.etree.ElementTree as ET
+import base64,hashlib,json,re,subprocess,sys,xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import unquote,urlsplit
 ROOT=Path(__file__).resolve().parents[1];errors=[];checks=0
@@ -39,7 +39,12 @@ for path in sorted((ROOT/'docs/assets').rglob('*.svg')):
   check(node.tag.split('}')[-1] not in {'script','foreignObject'},'Executable SVG '+str(path))
   if 'id' in node.attrib:ids.append(node.attrib['id'])
   for key,val in node.attrib.items():
-   if key.split('}')[-1]=='href':check(val.startswith('#'),'External SVG reference '+str(path))
+   if key.split('}')[-1]=='href':
+    allowed = val.startswith('#')
+    if path.name in {'technologies.svg','technologies-mobile.svg'} and path.parent == ROOT/'docs/assets' and node.tag.split('}')[-1]=='image' and val.startswith('data:image/svg+xml;base64,'):
+     embedded = base64.b64decode(val.split(',',1)[1], validate=True)
+     allowed = any(embedded == logo.read_bytes() for logo in (ROOT/'docs/assets/technology-logos').glob('*.svg'))
+    check(allowed,'External SVG reference '+str(path))
  check(len(ids)==len(set(ids)),'SVG duplicate IDs '+str(path))
  if path.parent.name=='mobile':
   check(float(doc.attrib['viewBox'].split()[2])<=390,'Mobile SVG too wide '+str(path))
