@@ -16,61 +16,61 @@ SDOCRM обслуживает собственный браузерный инт
 <thead>
 <tr>
 <th width="330" align="left">Код</th>
-<th width="670" align="left">Зна<wbr>чение</th>
+<th width="670" align="left">Зна&shy;чение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="right" valign="top" width="33%">200</td>
-<td align="left" valign="top" width="67%">Чтение или успе<wbr>шное изме<wbr>нение</td>
+<td align="left" valign="top" width="67%">Чтение или успе&shy;шное изме&shy;нение</td>
 </tr>
 <tr>
 <td align="right" valign="top" width="33%">201</td>
-<td align="left" valign="top" width="67%">Создана задача или запись спра<wbr>вочника</td>
+<td align="left" valign="top" width="67%">Создана задача или запись спра&shy;вочника</td>
 </tr>
 <tr>
 <td align="right" valign="top" width="33%">400</td>
-<td align="left" valign="top" width="67%">Повре<wbr>ждённый JSON,<wbr> стру<wbr>ктура или неи<wbr>зве<wbr>стный иде<wbr>нти<wbr>фикатор журнала</td>
+<td align="left" valign="top" width="67%">Повре&shy;ждённый JSON, стру&shy;ктура или неи&shy;зве&shy;стный иде&shy;нти&shy;фикатор журнала</td>
 </tr>
 <tr>
 <td align="right" valign="top" width="33%">401</td>
-<td align="left" valign="top" width="67%">Нет дей<wbr>ству<wbr>ющей сессии для JSON API</td>
+<td align="left" valign="top" width="67%">Нет дей&shy;ству&shy;ющей сессии для JSON API</td>
 </tr>
 <tr>
 <td align="right" valign="top" width="33%">403</td>
-<td align="left" valign="top" width="67%">Недо<wbr>ста<wbr>точная роль,<wbr> неве<wbr>рный CSRF или запрет демо<wbr>нстра<wbr>ции</td>
+<td align="left" valign="top" width="67%">Недо&shy;ста&shy;точная роль, неве&shy;рный CSRF или запрет демо&shy;нстра&shy;ции</td>
 </tr>
 <tr>
 <td align="right" valign="top" width="33%">404</td>
-<td align="left" valign="top" width="67%">Нет досту<wbr>пной задачи,<wbr> вло<wbr>жения или резе<wbr>рвной копии</td>
+<td align="left" valign="top" width="67%">Нет досту&shy;пной задачи, вло&shy;жения или резе&shy;рвной копии</td>
 </tr>
 <tr>
 <td align="right" valign="top" width="33%">405</td>
-<td align="left" valign="top" width="67%">Непо<wbr>дде<wbr>ржи<wbr>ваемый метод</td>
+<td align="left" valign="top" width="67%">Непо&shy;дде&shy;ржи&shy;ваемый метод</td>
 </tr>
 <tr>
 <td align="right" valign="top" width="33%">409</td>
-<td align="left" valign="top" width="67%">Уста<wbr>ревшая revis<wbr>ion,<wbr> дубли<wbr>кат либо недо<wbr>ступное пустое вло<wbr>жение</td>
+<td align="left" valign="top" width="67%">Уста&shy;ревшая revision, дубли&shy;кат либо недо&shy;ступное пустое вло&shy;жение</td>
 </tr>
 <tr>
 <td align="right" valign="top" width="33%">413</td>
-<td align="left" valign="top" width="67%">JSON кале<wbr>ндаря больше65536 байт</td>
+<td align="left" valign="top" width="67%">JSON кале&shy;ндаря больше65536 байт</td>
 </tr>
 <tr>
 <td align="right" valign="top" width="33%">422</td>
-<td align="left" valign="top" width="67%">Ошибка про<wbr>верки входных зна<wbr>чений</td>
+<td align="left" valign="top" width="67%">Ошибка про&shy;верки входных зна&shy;чений</td>
 </tr>
 <tr>
 <td align="right" valign="top" width="33%">429</td>
-<td align="left" valign="top" width="67%">Огра<wbr>ничение попыток входа в демо<wbr>нстра<wbr>цию</td>
+<td align="left" valign="top" width="67%">Огра&shy;ничение попыток входа в демо&shy;нстра&shy;цию</td>
 </tr>
 <tr>
 <td align="right" valign="top" width="33%">500</td>
-<td align="left" valign="top" width="67%">Ошибка выпо<wbr>лнения опе<wbr>рации</td>
+<td align="left" valign="top" width="67%">Ошибка выпо&shy;лнения опе&shy;рации</td>
 </tr>
 <tr>
 <td align="right" valign="top" width="33%">503</td>
-<td align="left" valign="top" width="67%">Недо<wbr>ступная БД,<wbr> неза<wbr>вершё<wbr>нная уста<wbr>новка,<wbr> непо<wbr>дтве<wbr>рждё<wbr>нная демо<wbr>нстра<wbr>ция или выпуск</td>
+<td align="left" valign="top" width="67%">Недо&shy;ступная БД, неза&shy;вершё&shy;нная уста&shy;новка, непо&shy;дтве&shy;рждё&shy;нная демо&shy;нстра&shy;ция или выпуск</td>
 </tr>
 </tbody>
 </table>
@@ -146,13 +146,13 @@ SDOCRM обслуживает собственный браузерный инт
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">Зна<wbr>чение</th>
+<th width="670" align="left">Зна&shy;чение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>journal</code></td>
-<td align="left" valign="top" width="67%"><code>appeals</code>,<wbr> <code>incom<wbr>ing</code>,<wbr> <code>incom<wbr>ing_<wbr>dtszn</code>,<wbr> <code>inter<wbr>nal</code>,<wbr> <code>outgo<wbr>ing</code>,<wbr> <code>corre<wbr>spond<wbr>ence</code>,<wbr> <code>orders</code></td>
+<td align="left" valign="top" width="67%"><code>appeals</code>, <code>incoming</code>, <code>incoming_dtszn</code>, <code>internal</code>, <code>outgoing</code>, <code>correspondence</code>, <code>orders</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>year</code></td>
@@ -160,7 +160,7 @@ SDOCRM обслуживает собственный браузерный инт
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>reg_no</code></td>
-<td align="left" valign="top" width="67%">Нео<wbr>бяза<wbr>тельная строка до50 симво<wbr>лов</td>
+<td align="left" valign="top" width="67%">Нео&shy;бяза&shy;тельная строка до50 симво&shy;лов</td>
 </tr>
 </tbody>
 </table>

@@ -45,14 +45,14 @@
 <tr>
 <th width="250" align="left">Файл</th>
 <th width="250" align="left">Размер JPEG</th>
-<th width="500" align="left">Роль и состо<wbr>яние</th>
+<th width="500" align="left">Роль и состо&shy;яние</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="25%"><a href="../screenshots/0.2.0/sdocrm-public-demo-dashboard.jpg">Главная</a></td>
 <td align="left" valign="top" style="text-align:right" width="25%">1897 × 1900</td>
-<td align="left" valign="top" width="50%">Адми<wbr>нистра<wbr>тор; запо<wbr>лненная публи<wbr>чная демо<wbr>нстра<wbr>ция</td>
+<td align="left" valign="top" width="50%">Адми&shy;нистра&shy;тор; запо&shy;лненная публи&shy;чная демо&shy;нстра&shy;ция</td>
 </tr>
 <tr>
 <td align="left" valign="top" width="25%"><a href="../screenshots/0.2.0/sdocrm-public-demo-login.jpg">Вход</a></td>
@@ -60,19 +60,19 @@
 <td align="left" valign="top" width="50%">Без входа; выбор роли</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="25%"><a href="../screenshots/0.2.0/sdocrm-public-demo-mobile.jpg">Вход на теле<wbr>фоне</a></td>
+<td align="left" valign="top" width="25%"><a href="../screenshots/0.2.0/sdocrm-public-demo-mobile.jpg">Вход на теле&shy;фоне</a></td>
 <td align="left" valign="top" style="text-align:right" width="25%">375 × 1656</td>
-<td align="left" valign="top" width="50%">Без входа; карто<wbr>чки ролей в одну колонку</td>
+<td align="left" valign="top" width="50%">Без входа; карто&shy;чки ролей в одну колонку</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="25%"><a href="../screenshots/0.2.0/sdocrm-installer-desktop.jpg">Уста<wbr>новщик</a></td>
+<td align="left" valign="top" width="25%"><a href="../screenshots/0.2.0/sdocrm-installer-desktop.jpg">Уста&shy;новщик</a></td>
 <td align="left" valign="top" style="text-align:right" width="25%">1912 × 901</td>
-<td align="left" valign="top" width="50%">При<wbr>ветс<wbr>твие,<wbr> до уста<wbr>новки</td>
+<td align="left" valign="top" width="50%">При&shy;ветс&shy;твие, до уста&shy;новки</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="25%"><a href="../screenshots/0.2.0/sdocrm-installer-mobile.jpg">Уста<wbr>новщик на теле<wbr>фоне</a></td>
+<td align="left" valign="top" width="25%"><a href="../screenshots/0.2.0/sdocrm-installer-mobile.jpg">Уста&shy;новщик на теле&shy;фоне</a></td>
 <td align="left" valign="top" style="text-align:right" width="25%">375 × 1183</td>
-<td align="left" valign="top" width="50%">При<wbr>ветс<wbr>твие,<wbr> до уста<wbr>новки</td>
+<td align="left" valign="top" width="50%">При&shy;ветс&shy;твие, до уста&shy;новки</td>
 </tr>
 </tbody>
 </table>

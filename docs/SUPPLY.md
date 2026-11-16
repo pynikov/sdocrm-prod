@@ -5,30 +5,30 @@
 <table width="100%">
 <thead>
 <tr>
-<th width="330" align="left">Арте<wbr>факт</th>
+<th width="330" align="left">Арте&shy;факт</th>
 <th width="670" align="left">Назначение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td align="left" valign="top" width="33%"><code>SDOCRM-&lt;версия&gt;-hosti<wbr>ng.<wbr>zip</code></td>
-<td align="left" valign="top" width="67%">Уста<wbr>новка готовых файлов в корень отде<wbr>льного HTTPS-сайта; поль<wbr>зова<wbr>тель не уста<wbr>навли<wbr>вает Compo<wbr>ser/<wbr>npm.</td>
+<td align="left" valign="top" width="33%"><code>SDOCRM-&lt;версия&gt;-hosting.zip</code></td>
+<td align="left" valign="top" width="67%">Уста&shy;новка готовых файлов в корень отде&shy;льного HTTPS-сайта; поль&shy;зова&shy;тель не уста&shy;навли&shy;вает Composer/npm.</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>SDOCRM-&lt;версия&gt;-source.<wbr>zip</code></td>
-<td align="left" valign="top" width="67%">Исхо<wbr>дники,<wbr> доку<wbr>мента<wbr>ция и инстру<wbr>менты разра<wbr>ботки и про<wbr>верки.</td>
+<td align="left" valign="top" width="33%"><code>SDOCRM-&lt;версия&gt;-source.zip</code></td>
+<td align="left" valign="top" width="67%">Исхо&shy;дники, доку&shy;мента&shy;ция и инстру&shy;менты разра&shy;ботки и про&shy;верки.</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>SDOCRM-&lt;версия&gt;-SHA25<wbr>6SUMS<wbr>.<wbr>txt</code></td>
-<td align="left" valign="top" width="67%">SHA-<wbr>256 конкре<wbr>тных опу<wbr>бли<wbr>кова<wbr>нных ZIP.</td>
+<td align="left" valign="top" width="33%"><code>SDOCRM-&lt;версия&gt;-SHA256SUMS.txt</code></td>
+<td align="left" valign="top" width="67%">SHA-256 конкре&shy;тных опу&shy;бли&shy;кова&shy;нных ZIP.</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>SDOCRM-&lt;версия&gt;-relea<wbr>se.<wbr>json</code></td>
-<td align="left" valign="top" width="67%">Маши<wbr>нное опи<wbr>сание файлов выпуска.</td>
+<td align="left" valign="top" width="33%"><code>SDOCRM-&lt;версия&gt;-release.json</code></td>
+<td align="left" valign="top" width="67%">Маши&shy;нное опи&shy;сание файлов выпуска.</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>RELEA<wbr>SE-<wbr>MANIF<wbr>EST.<wbr>json</code> внутри ZIP</td>
-<td align="left" valign="top" width="67%">Пути,<wbr> размеры и SHA-<wbr>256 соде<wbr>ржимого соо<wbr>тве<wbr>тству<wbr>ющего архива.</td>
+<td align="left" valign="top" width="33%"><code>RELEASE-MANIFEST.json</code> внутри ZIP</td>
+<td align="left" valign="top" width="67%">Пути, размеры и SHA-256 соде&shy;ржимого соо&shy;тве&shy;тству&shy;ющего архива.</td>
 </tr>
 </tbody>
 </table>

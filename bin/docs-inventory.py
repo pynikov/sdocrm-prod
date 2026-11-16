@@ -103,7 +103,7 @@ PURPOSE={
 'admin/statuses.php':'Управляет названием, цветом и отдельным признаком завершения статуса с защитой устаревшей формы.',
 'admin/settings.php':'Настройка организации, подписей и порядка меню, названий журналов и постраничного лимита.',
 'admin/audit_log.php':'Административный просмотр и фильтрация журнала действий по пользователю, действию и датам.',
-'admin/backup.php':'Создаёт полную SQL+project+uploads ZIP-копию и показывает ссылку скачивания.',
+'admin/backup.php':'Собирает базу, исходники и вложения в ZIP и показывает ссылку для скачивания.',
 'admin/download.php':'Защищённое административное скачивание сохранённой резервной копии без удаления после выдачи.',
 'docs/INDEX.md':'Основная навигация по пользовательской, эксплуатационной и технической документации продукта.',
 'docs/README.md':'Короткий переход к основному указателю документации INDEX.md.',
@@ -249,7 +249,7 @@ def outputs():
 def main():
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--check',action='store_true');args=parser.parse_args();result=outputs();bad=[]
     for path,value in result.items():
-        if path.endswith('.md'):value=responsive_tables(value)
+        if path.endswith('.md'):value=responsive_tables(value, ROOT/path)
         wanted=value.encode('utf8');full=ROOT/path
         if args.check:
             if not full.exists() or full.read_bytes()!=wanted:bad.append(path)

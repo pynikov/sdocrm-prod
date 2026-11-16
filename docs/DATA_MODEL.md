@@ -97,47 +97,47 @@
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%">users</td>
-<td align="left" valign="top" width="67%">Логины,<wbr> bcrypt-хеши,<wbr> роль,<wbr> бло<wbr>кировка входа и текущий токен сессии</td>
+<td align="left" valign="top" width="67%">Логины, bcrypt-хеши, роль, бло&shy;кировка входа и текущий токен сессии</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%">setti<wbr>ngs</td>
-<td align="left" valign="top" width="67%">Уни<wbr>кальные ключи наст<wbr>ройки орга<wbr>низации,<wbr> меню,<wbr> журна<wbr>лов и слу<wbr>жебных марке<wbr>ров уста<wbr>новки/мигра<wbr>ции/демо<wbr>нстра<wbr>ции</td>
+<td align="left" valign="top" width="33%">settings</td>
+<td align="left" valign="top" width="67%">Уни&shy;кальные ключи наст&shy;ройки орга&shy;низации, меню, журна&shy;лов и слу&shy;жебных марке&shy;ров уста&shy;новки/мигра&shy;ции/демо&shy;нстра&shy;ции</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%">statu<wbr>ses</td>
-<td align="left" valign="top" width="67%">Имя,<wbr> цвет и отде<wbr>льная сема<wbr>нтика заве<wbr>ршения доку<wbr>мента</td>
+<td align="left" valign="top" width="33%">statuses</td>
+<td align="left" valign="top" width="67%">Имя, цвет и отде&shy;льная сема&shy;нтика заве&shy;ршения доку&shy;мента</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%">respo<wbr>nsibl<wbr>es</td>
-<td align="left" valign="top" width="67%">Испо<wbr>лнители с должно<wbr>стью,<wbr> конта<wbr>ктами и active/<wbr>inact<wbr>ive; не тожде<wbr>ственны поль<wbr>зова<wbr>телям</td>
+<td align="left" valign="top" width="33%">responsibles</td>
+<td align="left" valign="top" width="67%">Испо&shy;лнители с должно&shy;стью, конта&shy;ктами и active/inactive; не тожде&shy;ственны поль&shy;зова&shy;телям</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%">count<wbr>erpar<wbr>ties</td>
-<td align="left" valign="top" width="67%">Имена,<wbr> конта<wbr>кты и нео<wbr>бяза<wbr>тельный ИНН уча<wbr>стников доку<wbr>менто<wbr>оборота</td>
+<td align="left" valign="top" width="33%">counterparties</td>
+<td align="left" valign="top" width="67%">Имена, конта&shy;кты и нео&shy;бяза&shy;тельный ИНН уча&shy;стников доку&shy;менто&shy;оборота</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%">login_<wbr>log</td>
-<td align="left" valign="top" width="67%">Успехи/ошибки входа,<wbr> время,<wbr> логин и IP</td>
+<td align="left" valign="top" width="33%">login_log</td>
+<td align="left" valign="top" width="67%">Успехи/ошибки входа, время, логин и IP</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%">audit_<wbr>log</td>
-<td align="left" valign="top" width="67%">Дей<wbr>ствие,<wbr> объект,<wbr> поль<wbr>зова<wbr>тель,<wbr> старые/новые зна<wbr>чения и конт<wbr>екст запроса</td>
+<td align="left" valign="top" width="33%">audit_log</td>
+<td align="left" valign="top" width="67%">Дей&shy;ствие, объект, поль&shy;зова&shy;тель, старые/новые зна&shy;чения и конт&shy;екст запроса</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%">calen<wbr>dar_<wbr>tasks</td>
-<td align="left" valign="top" width="67%">Личные кале<wbr>ндарные задачи вла<wbr>дельца</td>
+<td align="left" valign="top" width="33%">calendar_tasks</td>
+<td align="left" valign="top" width="67%">Личные кале&shy;ндарные задачи вла&shy;дельца</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%">record_<wbr>locks</td>
-<td align="left" valign="top" width="67%">Совме<wbr>стимая таблица бло<wbr>кировок записей; текущая защита конку<wbr>риру<wbr>ющего сохра<wbr>нения испо<wbr>льзует snaps<wbr>hots и named lock,<wbr> а не обе<wbr>щание live-бло<wbr>кировки реда<wbr>ктора</td>
+<td align="left" valign="top" width="33%">record_locks</td>
+<td align="left" valign="top" width="67%">Совме&shy;стимая таблица бло&shy;кировок записей; текущая защита конку&shy;риру&shy;ющего сохра&shy;нения испо&shy;льзует snapshots и named lock, а не обе&shy;щание live-бло&shy;кировки реда&shy;ктора</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%">saved_<wbr>filters</td>
-<td align="left" valign="top" width="67%">Личные сохра<wbr>нённые кри<wbr>терии фильтра обра<wbr>щений в JSON-тексте</td>
+<td align="left" valign="top" width="33%">saved_filters</td>
+<td align="left" valign="top" width="67%">Личные сохра&shy;нённые кри&shy;терии фильтра обра&shy;щений в JSON-тексте</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%">attac<wbr>hment<wbr>s</td>
-<td align="left" valign="top" width="67%">Мета<wbr>данные,<wbr> версии и связь при<wbr>ватного файла с доку<wbr>ментом</td>
+<td align="left" valign="top" width="33%">attachments</td>
+<td align="left" valign="top" width="67%">Мета&shy;данные, версии и связь при&shy;ватного файла с доку&shy;ментом</td>
 </tr>
 </tbody>
 </table>
@@ -158,41 +158,41 @@
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>usern<wbr>ame</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>50) NOT NULL</code></td>
+<td align="left" valign="top" width="33%"><code>username</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(50) NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>passw<wbr>ord</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL</code></td>
+<td align="left" valign="top" width="33%"><code>password</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(255) NOT NULL</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>name</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>100) NOT NULL</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(100) NOT NULL</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>role</code></td>
-<td align="left" valign="top" width="67%"><code>enum<wbr>(<wbr>'admin',<wbr>'editor',<wbr>'obser<wbr>ver') NOT NULL</code></td>
+<td align="left" valign="top" width="67%"><code>enum('admin', 'editor', 'observer') NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>failed_<wbr>attem<wbr>pts</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="failed_attempts">faile…ts</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT '0'</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>locked_<wbr>until</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT NULL</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="locked_until">locke…il</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>sessi<wbr>on_<wbr>token</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>64) DEFAULT NULL</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="session_token">sessi…en</a></td>
+<td align="left" valign="top" width="67%"><code>varchar(64) DEFAULT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -216,29 +216,29 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>setti<wbr>ng_<wbr>key</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>100) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci NOT NULL</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="setting_key">setting key</a></td>
+<td align="left" valign="top" width="67%"><code>varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>setti<wbr>ng_<wbr>value</code></td>
-<td align="left" valign="top" width="67%"><code>text CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="setting_value">setti…ue</a></td>
+<td align="left" valign="top" width="67%"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_at">updated at</a></td>
+<td align="left" valign="top" width="67%"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 </tbody>
 </table>
@@ -262,25 +262,25 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>name</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>50) NOT NULL</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(50) NOT NULL</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>color</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>20) NOT NULL</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(20) NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>is_<wbr>compl<wbr>eted</code></td>
-<td align="left" valign="top" width="67%"><code>tinyint<wbr>(<wbr>1) NOT NULL DEFAULT '0'</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="is_completed">is_co…ed</a></td>
+<td align="left" valign="top" width="67%"><code>tinyint(1) NOT NULL DEFAULT '0'</code></td>
 </tr>
 </tbody>
 </table>
@@ -304,29 +304,29 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>name</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>100) NOT NULL</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(100) NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>posit<wbr>ion</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) DEFAULT NULL</code></td>
+<td align="left" valign="top" width="33%"><code>position</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(255) DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>conta<wbr>ct_<wbr>info</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="contact_info">conta…fo</a></td>
 <td align="left" valign="top" width="67%"><code>text</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>status</code></td>
-<td align="left" valign="top" width="67%"><code>enum<wbr>(<wbr>'active',<wbr>'inact<wbr>ive') DEFAULT 'active'</code></td>
+<td align="left" valign="top" width="67%"><code>enum('active', 'inactive') DEFAULT 'active'</code></td>
 </tr>
 </tbody>
 </table>
@@ -350,29 +350,29 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>name</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(255) NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>conta<wbr>ct_<wbr>info</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="contact_info">conta…fo</a></td>
 <td align="left" valign="top" width="67%"><code>text</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>inn</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>16) DEFAULT NULL</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(16) DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 </tbody>
 </table>
@@ -396,33 +396,33 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>user_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><code>user_id</code></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>usern<wbr>ame</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>50) DEFAULT NULL</code></td>
+<td align="left" valign="top" width="33%"><code>username</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(50) DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>login_<wbr>time</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime NOT NULL</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="login_time">login time</a></td>
+<td align="left" valign="top" width="67%"><code>datetime NOT NULL</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>success</code></td>
-<td align="left" valign="top" width="67%"><code>tinyint<wbr>(<wbr>1) NOT NULL</code></td>
+<td align="left" valign="top" width="67%"><code>tinyint(1) NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>ip_<wbr>address</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>45) NOT NULL</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="ip_address">ip address</a></td>
+<td align="left" valign="top" width="67%"><code>varchar(45) NOT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -447,53 +447,53 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>user_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><code>user_id</code></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>usern<wbr>ame</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>100) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci DEFAULT NULL</code></td>
+<td align="left" valign="top" width="33%"><code>username</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>action</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci NOT NULL</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>table_<wbr>name</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>100) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci DEFAULT NULL</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="table_name">table name</a></td>
+<td align="left" valign="top" width="67%"><code>varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>record_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><code>record_id</code></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>old_<wbr>values</code></td>
-<td align="left" valign="top" width="67%"><code>text CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="old_values">old values</a></td>
+<td align="left" valign="top" width="67%"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>new_<wbr>values</code></td>
-<td align="left" valign="top" width="67%"><code>text CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="new_values">new values</a></td>
+<td align="left" valign="top" width="67%"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>ip_<wbr>address</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>45) CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci DEFAULT NULL</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="ip_address">ip address</a></td>
+<td align="left" valign="top" width="67%"><code>varchar(45) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>user_<wbr>agent</code></td>
-<td align="left" valign="top" width="67%"><code>text CHARA<wbr>CTER SET utf8mb4 COLLATE utf8m<wbr>b4_<wbr>unico<wbr>de_<wbr>ci</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="user_agent">user agent</a></td>
+<td align="left" valign="top" width="67%"><code>text CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 </tbody>
 </table>
@@ -520,37 +520,37 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>user_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><code>user_id</code></td>
 <td align="left" valign="top" width="67%"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>task_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>task_date</code></td>
 <td align="left" valign="top" width="67%"><code>date NOT NULL</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>title</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(255) NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>descr<wbr>iptio<wbr>n</code></td>
+<td align="left" valign="top" width="33%"><code>description</code></td>
 <td align="left" valign="top" width="67%"><code>text</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>times<wbr>tamp NULL DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_at">updated at</a></td>
+<td align="left" valign="top" width="67%"><code>timestamp NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 </tbody>
 </table>
@@ -575,33 +575,33 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>journal</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>20) NOT NULL</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(20) NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>record_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><code>record_id</code></td>
 <td align="left" valign="top" width="67%"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>user_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><code>user_id</code></td>
 <td align="left" valign="top" width="67%"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>lock_<wbr>time</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime NOT NULL</code></td>
+<td align="left" valign="top" width="33%"><code>lock_time</code></td>
+<td align="left" valign="top" width="67%"><code>datetime NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>lock_<wbr>expires</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime NOT NULL</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="lock_expires">lock_…es</a></td>
+<td align="left" valign="top" width="67%"><code>datetime NOT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -627,28 +627,28 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>user_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><code>user_id</code></td>
 <td align="left" valign="top" width="67%"><code>int NOT NULL</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>journal</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>50) NOT NULL</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(50) NOT NULL</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>name</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(255) NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>crite<wbr>ria</code></td>
+<td align="left" valign="top" width="33%"><code>criteria</code></td>
 <td align="left" valign="top" width="67%"><code>text</code></td>
 </tr>
 </tbody>
@@ -674,45 +674,45 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>journal</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>20) NOT NULL</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(20) NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>record_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><code>record_id</code></td>
 <td align="left" valign="top" width="67%"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>group_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><code>group_id</code></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>orig_<wbr>name</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL</code></td>
+<td align="left" valign="top" width="33%"><code>orig_name</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(255) NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>stored_<wbr>name</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>255) NOT NULL</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="stored_name">stored name</a></td>
+<td align="left" valign="top" width="67%"><code>varchar(255) NOT NULL</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>version</code></td>
 <td align="left" valign="top" width="67%"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>uploa<wbr>ded_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="uploaded_by">uploaded by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>uploa<wbr>ded_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime NOT NULL</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="uploaded_at">uploaded at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime NOT NULL</code></td>
 </tr>
 </tbody>
 </table>
@@ -739,28 +739,28 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>reg_no</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>50) NOT NULL</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(50) NOT NULL</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>year</code></td>
 <td align="left" valign="top" width="67%"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>reg_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>reg_date</code></td>
 <td align="left" valign="top" width="67%"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>appli<wbr>cant_<wbr>info</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="applicant_info">appli…fo</a></td>
 <td align="left" valign="top" width="67%"><code>text NOT NULL</code></td>
 </tr>
 <tr>
@@ -768,31 +768,31 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>resol<wbr>ution</code></td>
+<td align="left" valign="top" width="33%"><code>resolution</code></td>
 <td align="left" valign="top" width="67%"><code>text</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>execu<wbr>tion_<wbr>note</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="execution_note">execu…te</a></td>
 <td align="left" valign="top" width="67%"><code>text</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>status_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><code>status_id</code></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_at">updated at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_by">created by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_by">updated by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
@@ -825,13 +825,13 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>reg_no</code></td>
@@ -842,19 +842,19 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>reg_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>reg_date</code></td>
 <td align="left" valign="top" width="67%"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>count<wbr>erpar<wbr>ty_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="counterparty_id">count…id</a></td>
 <td align="left" valign="top" width="67%"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>ext_<wbr>number</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>100) DEFAULT ''</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="ext_number">ext number</a></td>
+<td align="left" valign="top" width="67%"><code>varchar(100) DEFAULT ''</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>ext_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>ext_date</code></td>
 <td align="left" valign="top" width="67%"><code>date DEFAULT NULL</code></td>
 </tr>
 <tr>
@@ -862,35 +862,35 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>respo<wbr>nsibl<wbr>e_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="responsible_id">respo…id</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>due_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>due_date</code></td>
 <td align="left" valign="top" width="67%"><code>date DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>execu<wbr>tion_<wbr>note</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="execution_note">execu…te</a></td>
 <td align="left" valign="top" width="67%"><code>text</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>status_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><code>status_id</code></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_at">updated at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_by">created by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_by">updated by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
@@ -926,13 +926,13 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>reg_no</code></td>
@@ -943,19 +943,19 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>reg_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>reg_date</code></td>
 <td align="left" valign="top" width="67%"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>count<wbr>erpar<wbr>ty_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="counterparty_id">count…id</a></td>
 <td align="left" valign="top" width="67%"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>ext_<wbr>number</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>100) DEFAULT ''</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="ext_number">ext number</a></td>
+<td align="left" valign="top" width="67%"><code>varchar(100) DEFAULT ''</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>ext_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>ext_date</code></td>
 <td align="left" valign="top" width="67%"><code>date DEFAULT NULL</code></td>
 </tr>
 <tr>
@@ -963,35 +963,35 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>respo<wbr>nsibl<wbr>e_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="responsible_id">respo…id</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>due_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>due_date</code></td>
 <td align="left" valign="top" width="67%"><code>date DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>execu<wbr>tion_<wbr>note</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="execution_note">execu…te</a></td>
 <td align="left" valign="top" width="67%"><code>text</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>status_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><code>status_id</code></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_at">updated at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_by">created by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_by">updated by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
@@ -1027,13 +1027,13 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>reg_no</code></td>
@@ -1044,7 +1044,7 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>reg_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>reg_date</code></td>
 <td align="left" valign="top" width="67%"><code>date NOT NULL</code></td>
 </tr>
 <tr>
@@ -1052,27 +1052,27 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>respo<wbr>nsibl<wbr>e_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="responsible_id">respo…id</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>status_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><code>status_id</code></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_at">updated at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_by">created by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_by">updated by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
@@ -1106,13 +1106,13 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>reg_no</code></td>
@@ -1123,11 +1123,11 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>reg_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>reg_date</code></td>
 <td align="left" valign="top" width="67%"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>count<wbr>erpar<wbr>ty_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="counterparty_id">count…id</a></td>
 <td align="left" valign="top" width="67%"><code>int NOT NULL</code></td>
 </tr>
 <tr>
@@ -1135,19 +1135,19 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_at">updated at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_by">created by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_by">updated by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
@@ -1179,13 +1179,13 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>reg_no</code></td>
@@ -1196,11 +1196,11 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>reg_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>reg_date</code></td>
 <td align="left" valign="top" width="67%"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>count<wbr>erpar<wbr>ty_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="counterparty_id">count…id</a></td>
 <td align="left" valign="top" width="67%"><code>int NOT NULL</code></td>
 </tr>
 <tr>
@@ -1208,19 +1208,19 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_at">updated at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_by">created by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_by">updated by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
@@ -1252,13 +1252,13 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>reg_no</code></td>
@@ -1269,7 +1269,7 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>order_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="order_date">order date</a></td>
 <td align="left" valign="top" width="67%"><code>date NOT NULL</code></td>
 </tr>
 <tr>
@@ -1277,19 +1277,19 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_at">updated at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_by">created by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_by">updated by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
@@ -1319,28 +1319,28 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>reg_no</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>50) NOT NULL</code></td>
+<td align="left" valign="top" width="67%"><code>varchar(50) NOT NULL</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>year</code></td>
 <td align="left" valign="top" width="67%"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>reg_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>reg_date</code></td>
 <td align="left" valign="top" width="67%"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>appli<wbr>cant_<wbr>info</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="applicant_info">appli…fo</a></td>
 <td align="left" valign="top" width="67%"><code>text NOT NULL</code></td>
 </tr>
 <tr>
@@ -1348,31 +1348,31 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>resol<wbr>ution</code></td>
+<td align="left" valign="top" width="33%"><code>resolution</code></td>
 <td align="left" valign="top" width="67%"><code>text</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>execu<wbr>tion_<wbr>note</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="execution_note">execu…te</a></td>
 <td align="left" valign="top" width="67%"><code>text</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>status_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><code>status_id</code></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_at">updated at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_by">created by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_by">updated by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
@@ -1402,13 +1402,13 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>reg_no</code></td>
@@ -1419,19 +1419,19 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>reg_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>reg_date</code></td>
 <td align="left" valign="top" width="67%"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>count<wbr>erpar<wbr>ty_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="counterparty_id">count…id</a></td>
 <td align="left" valign="top" width="67%"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>ext_<wbr>number</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>100) DEFAULT ''</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="ext_number">ext number</a></td>
+<td align="left" valign="top" width="67%"><code>varchar(100) DEFAULT ''</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>ext_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>ext_date</code></td>
 <td align="left" valign="top" width="67%"><code>date DEFAULT NULL</code></td>
 </tr>
 <tr>
@@ -1439,35 +1439,35 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>respo<wbr>nsibl<wbr>e_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="responsible_id">respo…id</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>due_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>due_date</code></td>
 <td align="left" valign="top" width="67%"><code>date DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>execu<wbr>tion_<wbr>note</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="execution_note">execu…te</a></td>
 <td align="left" valign="top" width="67%"><code>text</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>status_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><code>status_id</code></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_at">updated at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_by">created by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_by">updated by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
@@ -1498,13 +1498,13 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>reg_no</code></td>
@@ -1515,19 +1515,19 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>reg_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>reg_date</code></td>
 <td align="left" valign="top" width="67%"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>count<wbr>erpar<wbr>ty_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="counterparty_id">count…id</a></td>
 <td align="left" valign="top" width="67%"><code>int NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>ext_<wbr>number</code></td>
-<td align="left" valign="top" width="67%"><code>varchar<wbr>(<wbr>100) DEFAULT ''</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="ext_number">ext number</a></td>
+<td align="left" valign="top" width="67%"><code>varchar(100) DEFAULT ''</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>ext_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>ext_date</code></td>
 <td align="left" valign="top" width="67%"><code>date DEFAULT NULL</code></td>
 </tr>
 <tr>
@@ -1535,35 +1535,35 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>respo<wbr>nsibl<wbr>e_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="responsible_id">respo…id</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>due_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>due_date</code></td>
 <td align="left" valign="top" width="67%"><code>date DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>execu<wbr>tion_<wbr>note</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="execution_note">execu…te</a></td>
 <td align="left" valign="top" width="67%"><code>text</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>status_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><code>status_id</code></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_at">updated at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_by">created by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_by">updated by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
@@ -1594,13 +1594,13 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>reg_no</code></td>
@@ -1611,7 +1611,7 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>reg_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>reg_date</code></td>
 <td align="left" valign="top" width="67%"><code>date NOT NULL</code></td>
 </tr>
 <tr>
@@ -1619,27 +1619,27 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>respo<wbr>nsibl<wbr>e_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="responsible_id">respo…id</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>status_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><code>status_id</code></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_at">updated at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_by">created by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_by">updated by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
@@ -1669,13 +1669,13 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>reg_no</code></td>
@@ -1686,11 +1686,11 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>reg_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>reg_date</code></td>
 <td align="left" valign="top" width="67%"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>count<wbr>erpar<wbr>ty_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="counterparty_id">count…id</a></td>
 <td align="left" valign="top" width="67%"><code>int NOT NULL</code></td>
 </tr>
 <tr>
@@ -1698,19 +1698,19 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_at">updated at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_by">created by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_by">updated by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
@@ -1739,13 +1739,13 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>reg_no</code></td>
@@ -1756,11 +1756,11 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>reg_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><code>reg_date</code></td>
 <td align="left" valign="top" width="67%"><code>date NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>count<wbr>erpar<wbr>ty_<wbr>id</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="counterparty_id">count…id</a></td>
 <td align="left" valign="top" width="67%"><code>int NOT NULL</code></td>
 </tr>
 <tr>
@@ -1768,19 +1768,19 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_at">updated at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_by">created by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_by">updated by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>
@@ -1809,13 +1809,13 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">SQL-опре<wbr>деление</th>
+<th width="670" align="left">SQL-опре&shy;деление</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>id</code></td>
-<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_<wbr>INCRE<wbr>MENT</code></td>
+<td align="left" valign="top" width="67%"><code>int NOT NULL AUTO_INCREMENT</code></td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>reg_no</code></td>
@@ -1826,7 +1826,7 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>year NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>order_<wbr>date</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="order_date">order date</a></td>
 <td align="left" valign="top" width="67%"><code>date NOT NULL</code></td>
 </tr>
 <tr>
@@ -1834,19 +1834,19 @@ InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci.
 <td align="left" valign="top" width="67%"><code>text NOT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_at">created at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>at</code></td>
-<td align="left" valign="top" width="67%"><code>datet<wbr>ime DEFAULT CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP ON UPDATE CURRE<wbr>NT_<wbr>TIMES<wbr>TAMP</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_at">updated at</a></td>
+<td align="left" valign="top" width="67%"><code>datetime DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>creat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="created_by">created by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>updat<wbr>ed_<wbr>by</code></td>
+<td align="left" valign="top" width="33%"><a href="../migrations/schema.sql" title="updated_by">updated by</a></td>
 <td align="left" valign="top" width="67%"><code>int DEFAULT NULL</code></td>
 </tr>
 </tbody>

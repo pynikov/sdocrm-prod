@@ -126,50 +126,50 @@
 <thead>
 <tr>
 <th width="250" align="left">Раздел</th>
-<th width="250" align="left">Марш<wbr>руты</th>
-<th width="500" align="left">Соде<wbr>ржание</th>
+<th width="250" align="left">Марш&shy;руты</th>
+<th width="500" align="left">Соде&shy;ржание</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="25%">Обзор</td>
-<td align="left" valign="top" width="25%"><code>admin/<wbr>index.<wbr>php</code></td>
-<td align="left" valign="top" width="50%">Пере<wbr>ходы к упра<wbr>влению систе<wbr>мой</td>
+<td align="left" valign="top" width="25%"><a href="../admin/index.php" title="admin/index.php">index</a></td>
+<td align="left" valign="top" width="50%">Пере&shy;ходы к упра&shy;влению систе&shy;мой</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="25%">Поль<wbr>зова<wbr>тели</td>
-<td align="left" valign="top" width="25%"><code>admin/<wbr>users.<wbr>php</code>,<wbr> <code>admin/<wbr>user_<wbr>form.<wbr>php</code></td>
-<td align="left" valign="top" width="50%">Учётные записи,<wbr> роли и состо<wbr>яние доступа</td>
+<td align="left" valign="top" width="25%">Поль&shy;зова&shy;тели</td>
+<td align="left" valign="top" width="25%"><a href="../admin/users.php" title="admin/users.php">users</a>, <a href="../admin/user_form.php" title="admin/user_form.php">user_form</a></td>
+<td align="left" valign="top" width="50%">Учётные записи, роли и состо&shy;яние доступа</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="25%">Контра<wbr>генты</td>
-<td align="left" valign="top" width="25%"><code>admin/<wbr>count<wbr>erpar<wbr>ties.<wbr>php</code>,<wbr> <code>admin/<wbr>count<wbr>erpar<wbr>ty_<wbr>form.<wbr>php</code></td>
-<td align="left" valign="top" width="50%">Список и карто<wbr>чка контра<wbr>гента</td>
+<td align="left" valign="top" width="25%">Контра&shy;генты</td>
+<td align="left" valign="top" width="25%"><a href="../admin/counterparties.php" title="admin/counterparties.php">count…es</a>, <a href="../admin/counterparty_form.php" title="admin/counterparty_form.php">count…rm</a></td>
+<td align="left" valign="top" width="50%">Список и карто&shy;чка контра&shy;гента</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="25%">Испо<wbr>лнители</td>
-<td align="left" valign="top" width="25%"><code>admin/<wbr>respo<wbr>nsibl<wbr>es.<wbr>php</code>,<wbr> <code>admin/<wbr>respo<wbr>nsibl<wbr>e_<wbr>form.<wbr>php</code></td>
-<td align="left" valign="top" width="50%">Список и карто<wbr>чка испо<wbr>лнителя</td>
+<td align="left" valign="top" width="25%">Испо&shy;лнители</td>
+<td align="left" valign="top" width="25%"><a href="../admin/responsibles.php" title="admin/responsibles.php">respo…es</a>, <a href="../admin/responsible_form.php" title="admin/responsible_form.php">respo…rm</a></td>
+<td align="left" valign="top" width="50%">Список и карто&shy;чка испо&shy;лнителя</td>
 </tr>
 <tr>
 <td align="left" valign="top" width="25%">Статусы</td>
-<td align="left" valign="top" width="25%"><code>admin/<wbr>statu<wbr>ses.<wbr>php</code></td>
-<td align="left" valign="top" width="50%">Назва<wbr>ния,<wbr> цвета и признак заве<wbr>ршения; защита от уста<wbr>ревшего изме<wbr>нения</td>
+<td align="left" valign="top" width="25%"><a href="../admin/statuses.php" title="admin/statuses.php">statuses</a></td>
+<td align="left" valign="top" width="50%">Назва&shy;ния, цвета и признак заве&shy;ршения; защита от уста&shy;ревшего изме&shy;нения</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="25%">Наст<wbr>ройки</td>
-<td align="left" valign="top" width="25%"><code>admin/<wbr>setti<wbr>ngs.<wbr>php</code></td>
-<td align="left" valign="top" width="50%">Орга<wbr>низация,<wbr> подписи журна<wbr>лов,<wbr> меню,<wbr> конта<wbr>кты и размер стра<wbr>ницы</td>
+<td align="left" valign="top" width="25%">Наст&shy;ройки</td>
+<td align="left" valign="top" width="25%"><a href="../admin/settings.php" title="admin/settings.php">settings</a></td>
+<td align="left" valign="top" width="50%">Орга&shy;низация, подписи журна&shy;лов, меню, конта&shy;кты и размер стра&shy;ницы</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="25%">Журнал дей<wbr>ствий</td>
-<td align="left" valign="top" width="25%"><code>admin/<wbr>audit_<wbr>log.<wbr>php</code></td>
-<td align="left" valign="top" width="50%">Фильтры событий и раскры<wbr>ваемые подро<wbr>бности</td>
+<td align="left" valign="top" width="25%">Журнал дей&shy;ствий</td>
+<td align="left" valign="top" width="25%"><a href="../admin/audit_log.php" title="admin/audit_log.php">audit_log</a></td>
+<td align="left" valign="top" width="50%">Фильтры событий и раскры&shy;ваемые подро&shy;бности</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="25%">Резе<wbr>рвные копии</td>
-<td align="left" valign="top" width="25%"><code>admin/<wbr>backup.<wbr>php</code>,<wbr> <code>admin/<wbr>downl<wbr>oad.<wbr>php</code></td>
-<td align="left" valign="top" width="50%">Созда<wbr>ние и полу<wbr>чение копий по адми<wbr>нистра<wbr>тивным правам</td>
+<td align="left" valign="top" width="25%">Резе&shy;рвные копии</td>
+<td align="left" valign="top" width="25%"><a href="../admin/backup.php" title="admin/backup.php">backup</a>, <a href="../admin/download.php" title="admin/download.php">download</a></td>
+<td align="left" valign="top" width="50%">Созда&shy;ние и полу&shy;чение копий по адми&shy;нистра&shy;тивным правам</td>
 </tr>
 </tbody>
 </table>
@@ -185,33 +185,33 @@
 <thead>
 <tr>
 <th width="330" align="left">Шаг</th>
-<th width="670" align="left">Состо<wbr>яние инте<wbr>рфейса</th>
+<th width="670" align="left">Состо&shy;яние инте&shy;рфейса</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td align="left" valign="top" width="33%"><code>welcome</code></td>
-<td align="left" valign="top" width="67%">При<wbr>ветс<wbr>твие и подго<wbr>товка доступа к хости<wbr>нгу</td>
+<td align="left" valign="top" width="67%">При&shy;ветс&shy;твие и подго&shy;товка доступа к хости&shy;нгу</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>requi<wbr>remen<wbr>ts</code></td>
-<td align="left" valign="top" width="67%">Осно<wbr>вные про<wbr>верки; ошибки и пре<wbr>дупре<wbr>ждения; успе<wbr>шные техни<wbr>ческие про<wbr>верки в раскры<wbr>ваемом блоке</td>
+<td align="left" valign="top" width="33%"><code>requirements</code></td>
+<td align="left" valign="top" width="67%">Осно&shy;вные про&shy;верки; ошибки и пре&shy;дупре&shy;ждения; успе&shy;шные техни&shy;ческие про&shy;верки в раскры&shy;ваемом блоке</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>datab<wbr>ase</code></td>
-<td align="left" valign="top" width="67%">Доступ к пустой базе; допо<wbr>лни<wbr>тельные пара<wbr>метры хра<wbr>нилища и часо<wbr>вого пояса</td>
+<td align="left" valign="top" width="33%"><code>database</code></td>
+<td align="left" valign="top" width="67%">Доступ к пустой базе; допо&shy;лни&shy;тельные пара&shy;метры хра&shy;нилища и часо&shy;вого пояса</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>admin<wbr>istra<wbr>tor</code></td>
-<td align="left" valign="top" width="67%">Орга<wbr>низация,<wbr> адми<wbr>нистра<wbr>тор и нео<wbr>бяза<wbr>тельный учебный пример</td>
+<td align="left" valign="top" width="33%"><code>administrator</code></td>
+<td align="left" valign="top" width="67%">Орга&shy;низация, адми&shy;нистра&shy;тор и нео&shy;бяза&shy;тельный учебный пример</td>
 </tr>
 <tr>
 <td align="left" valign="top" width="33%"><code>review</code></td>
-<td align="left" valign="top" width="67%">Сводка без паролей и явное подтве<wbr>рждение уста<wbr>новки</td>
+<td align="left" valign="top" width="67%">Сводка без паролей и явное подтве&shy;рждение уста&shy;новки</td>
 </tr>
 <tr>
-<td align="left" valign="top" width="33%"><code>compl<wbr>ete</code></td>
-<td align="left" valign="top" width="67%">Резу<wbr>льтат и переход ко входу</td>
+<td align="left" valign="top" width="33%"><code>complete</code></td>
+<td align="left" valign="top" width="67%">Резу&shy;льтат и переход ко входу</td>
 </tr>
 </tbody>
 </table>
