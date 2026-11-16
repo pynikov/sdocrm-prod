@@ -16,61 +16,61 @@ SDOCRM обслуживает собственный браузерный инт
 <thead>
 <tr>
 <th width="330" align="left">Код</th>
-<th width="670" align="left">Значение</th>
+<th width="670" align="left">Зна<wbr>чение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td align="right" valign="top">200</td>
-<td align="left" valign="top">Чтение или успешное изменение</td>
+<td align="right" valign="top" width="33%">200</td>
+<td align="left" valign="top" width="67%">Чтение или успе<wbr>шное изме<wbr>нение</td>
 </tr>
 <tr>
-<td align="right" valign="top">201</td>
-<td align="left" valign="top">Создана задача или запись справочника</td>
+<td align="right" valign="top" width="33%">201</td>
+<td align="left" valign="top" width="67%">Создана задача или запись спра<wbr>вочника</td>
 </tr>
 <tr>
-<td align="right" valign="top">400</td>
-<td align="left" valign="top">Повреждённый JSON, структура или неизвестный идентификатор журнала</td>
+<td align="right" valign="top" width="33%">400</td>
+<td align="left" valign="top" width="67%">Повре<wbr>ждённый JSON,<wbr> стру<wbr>ктура или неи<wbr>зве<wbr>стный иде<wbr>нти<wbr>фикатор журнала</td>
 </tr>
 <tr>
-<td align="right" valign="top">401</td>
-<td align="left" valign="top">Нет действующей сессии для JSON API</td>
+<td align="right" valign="top" width="33%">401</td>
+<td align="left" valign="top" width="67%">Нет дей<wbr>ству<wbr>ющей сессии для JSON API</td>
 </tr>
 <tr>
-<td align="right" valign="top">403</td>
-<td align="left" valign="top">Недостаточная роль, неверный CSRF или запрет демонстрации</td>
+<td align="right" valign="top" width="33%">403</td>
+<td align="left" valign="top" width="67%">Недо<wbr>ста<wbr>точная роль,<wbr> неве<wbr>рный CSRF или запрет демо<wbr>нстра<wbr>ции</td>
 </tr>
 <tr>
-<td align="right" valign="top">404</td>
-<td align="left" valign="top">Нет доступной задачи, вложения или резервной копии</td>
+<td align="right" valign="top" width="33%">404</td>
+<td align="left" valign="top" width="67%">Нет досту<wbr>пной задачи,<wbr> вло<wbr>жения или резе<wbr>рвной копии</td>
 </tr>
 <tr>
-<td align="right" valign="top">405</td>
-<td align="left" valign="top">Неподдерживаемый метод</td>
+<td align="right" valign="top" width="33%">405</td>
+<td align="left" valign="top" width="67%">Непо<wbr>дде<wbr>ржи<wbr>ваемый метод</td>
 </tr>
 <tr>
-<td align="right" valign="top">409</td>
-<td align="left" valign="top">Устаревшая revision, дубликат либо недоступное пустое вложение</td>
+<td align="right" valign="top" width="33%">409</td>
+<td align="left" valign="top" width="67%">Уста<wbr>ревшая revis<wbr>ion,<wbr> дубли<wbr>кат либо недо<wbr>ступное пустое вло<wbr>жение</td>
 </tr>
 <tr>
-<td align="right" valign="top">413</td>
-<td align="left" valign="top">JSON календаря больше65536 байт</td>
+<td align="right" valign="top" width="33%">413</td>
+<td align="left" valign="top" width="67%">JSON кале<wbr>ндаря больше65536 байт</td>
 </tr>
 <tr>
-<td align="right" valign="top">422</td>
-<td align="left" valign="top">Ошибка проверки входных значений</td>
+<td align="right" valign="top" width="33%">422</td>
+<td align="left" valign="top" width="67%">Ошибка про<wbr>верки входных зна<wbr>чений</td>
 </tr>
 <tr>
-<td align="right" valign="top">429</td>
-<td align="left" valign="top">Ограничение попыток входа в демонстрацию</td>
+<td align="right" valign="top" width="33%">429</td>
+<td align="left" valign="top" width="67%">Огра<wbr>ничение попыток входа в демо<wbr>нстра<wbr>цию</td>
 </tr>
 <tr>
-<td align="right" valign="top">500</td>
-<td align="left" valign="top">Ошибка выполнения операции</td>
+<td align="right" valign="top" width="33%">500</td>
+<td align="left" valign="top" width="67%">Ошибка выпо<wbr>лнения опе<wbr>рации</td>
 </tr>
 <tr>
-<td align="right" valign="top">503</td>
-<td align="left" valign="top">Недоступная БД, незавершённая установка, неподтверждённая демонстрация или выпуск</td>
+<td align="right" valign="top" width="33%">503</td>
+<td align="left" valign="top" width="67%">Недо<wbr>ступная БД,<wbr> неза<wbr>вершё<wbr>нная уста<wbr>новка,<wbr> непо<wbr>дтве<wbr>рждё<wbr>нная демо<wbr>нстра<wbr>ция или выпуск</td>
 </tr>
 </tbody>
 </table>
@@ -146,21 +146,21 @@ SDOCRM обслуживает собственный браузерный инт
 <thead>
 <tr>
 <th width="330" align="left">Поле</th>
-<th width="670" align="left">Значение</th>
+<th width="670" align="left">Зна<wbr>чение</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td align="left" valign="top"><code>journal</code></td>
-<td align="left" valign="top"><code>appeals</code>, <code>incoming</code>, <code>incoming_dtszn</code>, <code>internal</code>, <code>outgoing</code>, <code>correspondence</code>, <code>orders</code></td>
+<td align="left" valign="top" width="33%"><code>journal</code></td>
+<td align="left" valign="top" width="67%"><code>appeals</code>,<wbr> <code>incom<wbr>ing</code>,<wbr> <code>incom<wbr>ing_<wbr>dtszn</code>,<wbr> <code>inter<wbr>nal</code>,<wbr> <code>outgo<wbr>ing</code>,<wbr> <code>corre<wbr>spond<wbr>ence</code>,<wbr> <code>orders</code></td>
 </tr>
 <tr>
-<td align="left" valign="top"><code>year</code></td>
-<td align="left" valign="top">1901–2155</td>
+<td align="left" valign="top" width="33%"><code>year</code></td>
+<td align="left" valign="top" width="67%">1901–2155</td>
 </tr>
 <tr>
-<td align="left" valign="top"><code>reg_no</code></td>
-<td align="left" valign="top">Необязательная строка до50 символов</td>
+<td align="left" valign="top" width="33%"><code>reg_no</code></td>
+<td align="left" valign="top" width="67%">Нео<wbr>бяза<wbr>тельная строка до50 симво<wbr>лов</td>
 </tr>
 </tbody>
 </table>

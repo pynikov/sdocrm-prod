@@ -1,19 +1,19 @@
 # Структура SDOCRM 0.2.0
 
-**Файлы: 384 · Каталоги без корня: 25 · Строк с корнем: 26.**
+**Файлы: 385 · Каталоги без корня: 25 · Строк с корнем: 26.**
 
 Прямые количества относятся только к содержимому указанного каталога; рекурсивные включают всё его поддерево. Пустые неотслеживаемые папки не учитываются.
 
 [Все файлы](FILE_CATALOG.md) · [JSON-реестр](REPOSITORY_INVENTORY.json) · [Документация](INDEX.md)
 
 <table width="100%"><thead><tr><th align="left">Каталог</th><th align="left">Назначение</th><th align="left">Файлы напрямую</th><th align="left">Папки напрямую</th><th align="left">Файлы рекурсивно</th><th align="left">Папки рекурсивно</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>.</code></td><td align="left" valign="top">Корневые страницы, запуск приложения, стили и документы продукта.</td><td align="right" valign="top">30</td><td align="right" valign="top">17</td><td align="right" valign="top">384</td><td align="right" valign="top">25</td></tr>
+<tr><td align="left" valign="top"><code>.</code></td><td align="left" valign="top">Корневые страницы, запуск приложения, стили и документы продукта.</td><td align="right" valign="top">30</td><td align="right" valign="top">17</td><td align="right" valign="top">385</td><td align="right" valign="top">25</td></tr>
 <tr><td align="left" valign="top"><code>.github</code></td><td align="left" valign="top">Настройки репозитория и автоматических проверок GitHub.</td><td align="right" valign="top">0</td><td align="right" valign="top">1</td><td align="right" valign="top">2</td><td align="right" valign="top">1</td></tr>
 <tr><td align="left" valign="top"><code>.github/workflows</code></td><td align="left" valign="top">Сценарии CI: проверка исходников, документации и тестов.</td><td align="right" valign="top">2</td><td align="right" valign="top">0</td><td align="right" valign="top">2</td><td align="right" valign="top">0</td></tr>
 <tr><td align="left" valign="top"><code>admin</code></td><td align="left" valign="top">Административные страницы пользователей, справочников, настроек, аудита и резервных копий.</td><td align="right" valign="top">12</td><td align="right" valign="top">0</td><td align="right" valign="top">12</td><td align="right" valign="top">0</td></tr>
 <tr><td align="left" valign="top"><code>api</code></td><td align="left" valign="top">Внутренние HTTP JSON-обработчики личного календаря и быстрого добавления в справочники.</td><td align="right" valign="top">3</td><td align="right" valign="top">0</td><td align="right" valign="top">3</td><td align="right" valign="top">0</td></tr>
 <tr><td align="left" valign="top"><code>assets</code></td><td align="left" valign="top">Изображения и схемы технической документации.</td><td align="right" valign="top">1</td><td align="right" valign="top">0</td><td align="right" valign="top">1</td><td align="right" valign="top">0</td></tr>
-<tr><td align="left" valign="top"><code>bin</code></td><td align="left" valign="top">CLI-инструменты установки, миграции, диагностики, наполнения демонстрации, сборки и документации.</td><td align="right" valign="top">6</td><td align="right" valign="top">0</td><td align="right" valign="top">6</td><td align="right" valign="top">0</td></tr>
+<tr><td align="left" valign="top"><code>bin</code></td><td align="left" valign="top">CLI-инструменты установки, миграции, диагностики, наполнения демонстрации, сборки и документации.</td><td align="right" valign="top">7</td><td align="right" valign="top">0</td><td align="right" valign="top">7</td><td align="right" valign="top">0</td></tr>
 <tr><td align="left" valign="top"><code>config</code></td><td align="left" valign="top">Публичные шаблоны настройки и правила запрета доступа; рабочее подключение исключено из Git.</td><td align="right" valign="top">3</td><td align="right" valign="top">0</td><td align="right" valign="top">3</td><td align="right" valign="top">0</td></tr>
 <tr><td align="left" valign="top"><code>css</code></td><td align="left" valign="top">Локальные стили календаря, установщика и обязательной подписи автора.</td><td align="right" valign="top">4</td><td align="right" valign="top">0</td><td align="right" valign="top">4</td><td align="right" valign="top">0</td></tr>
 <tr><td align="left" valign="top"><code>deploy</code></td><td align="left" valign="top">Примеры интеграции проверки подписи в серверный запуск PHP.</td><td align="right" valign="top">1</td><td align="right" valign="top">0</td><td align="right" valign="top">1</td><td align="right" valign="top">0</td></tr>

@@ -11,34 +11,34 @@ SDOCRM — устанавливаемый на собственный хости
 <table width="100%">
 <thead>
 <tr>
-<th width="330" align="left">Документ</th>
-<th width="670" align="left">Содержание</th>
+<th width="330" align="left">Доку<wbr>мент</th>
+<th width="670" align="left">Соде<wbr>ржание</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td align="left" valign="top"><a href="HOSTING-README.md">Краткая инструкция hosting ZIP</a></td>
-<td align="left" valign="top">Первые действия после распаковки готового архива</td>
+<td align="left" valign="top" width="33%"><a href="HOSTING-README.md">Краткая инстру<wbr>кция hosting ZIP</a></td>
+<td align="left" valign="top" width="67%">Первые дей<wbr>ствия после распа<wbr>ковки гото<wbr>вого архива</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="INSTALL.md">Установка</a></td>
-<td align="left" valign="top">Требования Linux/PHP/MySQL, подготовка домена, мастер и собственный администратор</td>
+<td align="left" valign="top" width="33%"><a href="INSTALL.md">Уста<wbr>новка</a></td>
+<td align="left" valign="top" width="67%">Тре<wbr>бования Linux/<wbr>PHP/<wbr>My<wbr>SQL,<wbr> подго<wbr>товка домена,<wbr> мастер и собс<wbr>твенный адми<wbr>нистра<wbr>тор</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="ROLES.md">Роли</a></td>
-<td align="left" valign="top">Какие операции доступны наблюдателю, редактору и администратору; личные задачи и общие документы</td>
+<td align="left" valign="top" width="33%"><a href="ROLES.md">Роли</a></td>
+<td align="left" valign="top" width="67%">Какие опе<wbr>рации досту<wbr>пны наблю<wbr>дателю,<wbr> реда<wbr>ктору и адми<wbr>нистра<wbr>тору; личные задачи и общие доку<wbr>менты</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="DEMO.md">Демонстрация</a></td>
-<td align="left" valign="top">Отдельные синтетические данные и ограничения публичного режима</td>
+<td align="left" valign="top" width="33%"><a href="DEMO.md">Демо<wbr>нстра<wbr>ция</a></td>
+<td align="left" valign="top" width="67%">Отде<wbr>льные синте<wbr>тиче<wbr>ские данные и огра<wbr>ничения публи<wbr>чного режима</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="OPERATIONS.md">Эксплуатация</a></td>
-<td align="left" valign="top">Настройки, резервные копии, восстановление и обслуживание</td>
+<td align="left" valign="top" width="33%"><a href="OPERATIONS.md">Эксплу<wbr>атация</a></td>
+<td align="left" valign="top" width="67%">Наст<wbr>ройки,<wbr> резе<wbr>рвные копии,<wbr> восста<wbr>новле<wbr>ние и обслу<wbr>живание</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="ROADMAP.md">План развития</a></td>
-<td align="left" valign="top">Направления следующих изменений, отдельно от текущих возможностей</td>
+<td align="left" valign="top" width="33%"><a href="ROADMAP.md">План разви<wbr>тия</a></td>
+<td align="left" valign="top" width="67%">Напра<wbr>вления сле<wbr>дующих изме<wbr>нений,<wbr> отде<wbr>льно от текущих возмо<wbr>жностей</td>
 </tr>
 </tbody>
 </table>
@@ -51,66 +51,66 @@ SDOCRM — устанавливаемый на собственный хости
 <table width="100%">
 <thead>
 <tr>
-<th width="330" align="left">Документ</th>
-<th width="670" align="left">Содержание</th>
+<th width="330" align="left">Доку<wbr>мент</th>
+<th width="670" align="left">Соде<wbr>ржание</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td align="left" valign="top"><a href="STRUCTURE.md">Структура</a></td>
-<td align="left" valign="top">Каждая папка, её назначение и точные прямые/рекурсивные количества</td>
+<td align="left" valign="top" width="33%"><a href="STRUCTURE.md">Стру<wbr>ктура</a></td>
+<td align="left" valign="top" width="67%">Каждая папка,<wbr> её назна<wbr>чение и точные прямые/реку<wbr>рсивные коли<wbr>чества</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="FILE_CATALOG.md">Каталог файлов</a></td>
-<td align="left" valign="top">Назначение каждого файла, сгруппированное по раскрываемым каталогам</td>
+<td align="left" valign="top" width="33%"><a href="FILE_CATALOG.md">Каталог файлов</a></td>
+<td align="left" valign="top" width="67%">Назна<wbr>чение каждого файла,<wbr> сгру<wbr>ппи<wbr>рова<wbr>нное по раскры<wbr>ваемым ката<wbr>логам</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="REPOSITORY_INVENTORY.json">Машинный реестр</a></td>
-<td align="left" valign="top">Пути, типы, размеры, SHA-256 и символы PHP; без самоссылочных сумм</td>
+<td align="left" valign="top" width="33%"><a href="REPOSITORY_INVENTORY.json">Маши<wbr>нный реестр</a></td>
+<td align="left" valign="top" width="67%">Пути,<wbr> типы,<wbr> размеры,<wbr> SHA-<wbr>256 и символы PHP; без само<wbr>ссы<wbr>лочных сумм</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="UI_MAP.md">Карта интерфейса</a></td>
-<td align="left" valign="top">Экраны, роли, состояния и маршруты</td>
+<td align="left" valign="top" width="33%"><a href="UI_MAP.md">Карта инте<wbr>рфейса</a></td>
+<td align="left" valign="top" width="67%">Экраны,<wbr> роли,<wbr> состо<wbr>яния и марш<wbr>руты</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="SCREENSHOTS.md">Реальные экраны</a></td>
-<td align="left" valign="top">Снимки интерфейса и установщика из публичной синтетической демонстрации</td>
+<td align="left" valign="top" width="33%"><a href="SCREENSHOTS.md">Реа<wbr>льные экраны</a></td>
+<td align="left" valign="top" width="67%">Снимки инте<wbr>рфейса и уста<wbr>новщика из публи<wbr>чной синте<wbr>тиче<wbr>ской демо<wbr>нстра<wbr>ции</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="DATA_MODEL.md">Модель данных</a></td>
-<td align="left" valign="top">Все 25 таблиц, колонки, индексы, связи и инварианты жизненного цикла</td>
+<td align="left" valign="top" width="33%"><a href="DATA_MODEL.md">Модель данных</a></td>
+<td align="left" valign="top" width="67%">Все 25 таблиц,<wbr> колонки,<wbr> индексы,<wbr> связи и инва<wbr>рианты жизне<wbr>нного цикла</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="API.md">HTTP-интерфейсы</a></td>
-<td align="left" valign="top">Внутренние JSON-маршруты, формы, скачивания, CSRF и конфликты</td>
+<td align="left" valign="top" width="33%"><a href="API.md">HTTP-инте<wbr>рфейсы</a></td>
+<td align="left" valign="top" width="67%">Вну<wbr>тренние JSON-марш<wbr>руты,<wbr> формы,<wbr> ска<wbr>чивания,<wbr> CSRF и конфли<wbr>кты</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="SECURITY.md">Безопасность</a></td>
-<td align="left" valign="top">Границы доступа, хранение файлов и секретов, порядок безопасного сопровождения</td>
+<td align="left" valign="top" width="33%"><a href="SECURITY.md">Безо<wbr>пасн<wbr>ость</a></td>
+<td align="left" valign="top" width="67%">Границы доступа,<wbr> хра<wbr>нение файлов и секре<wbr>тов,<wbr> порядок безо<wbr>пасного сопро<wbr>вожде<wbr>ния</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="SUPPLY.md">Состав поставки</a></td>
-<td align="left" valign="top">Что входит в репозиторий и архивы, как исключаются рабочие данные</td>
+<td align="left" valign="top" width="33%"><a href="SUPPLY.md">Состав поста<wbr>вки</a></td>
+<td align="left" valign="top" width="67%">Что входит в репо<wbr>зиторий и архивы,<wbr> как исклю<wbr>чаются рабочие данные</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="THIRD_PARTY_GRAPHICS.md">Сторонняя графика</a></td>
-<td align="left" valign="top">Происхождение и лицензии логотипов технологических схем</td>
+<td align="left" valign="top" width="33%"><a href="THIRD_PARTY_GRAPHICS.md">Сто<wbr>ронняя графика</a></td>
+<td align="left" valign="top" width="67%">Прои<wbr>схо<wbr>ждение и лице<wbr>нзии лого<wbr>типов техно<wbr>логи<wbr>ческих схем</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="ATTRIBUTION.md">Авторство и подпись</a></td>
-<td align="left" valign="top">Проверка защищённых байтов и изменение подписанных файлов</td>
+<td align="left" valign="top" width="33%"><a href="ATTRIBUTION.md">Авто<wbr>рство и подпись</a></td>
+<td align="left" valign="top" width="67%">Про<wbr>верка защи<wbr>щённых байтов и изме<wbr>нение подпи<wbr>санных файлов</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="RELEASE.md">Процедура выпуска</a></td>
-<td align="left" valign="top">Сборка, подпись и состав source/hosting архивов</td>
+<td align="left" valign="top" width="33%"><a href="RELEASE.md">Про<wbr>цедура выпуска</a></td>
+<td align="left" valign="top" width="67%">Сборка,<wbr> подпись и состав source/<wbr>hosting архивов</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="RELEASE-0.2.0.md">Выпуск 0.2.0</a></td>
-<td align="left" valign="top">Изменения и границы конкретного выпуска</td>
+<td align="left" valign="top" width="33%"><a href="RELEASE-0.2.0.md">Выпуск 0.2.0</a></td>
+<td align="left" valign="top" width="67%">Изме<wbr>нения и границы конкре<wbr>тного выпуска</td>
 </tr>
 <tr>
-<td align="left" valign="top"><a href="nginx-location.conf.example">Nginx</a>, <a href="apache.conf.example">Apache</a></td>
-<td align="left" valign="top">Примеры ограничения служебных каталогов и PHP-запуска</td>
+<td align="left" valign="top" width="33%"><a href="nginx-location.conf.example">Nginx</a>,<wbr> <a href="apache.conf.example">Apache</a></td>
+<td align="left" valign="top" width="67%">Примеры огра<wbr>ничения слу<wbr>жебных ката<wbr>логов и PHP-запуска</td>
 </tr>
 </tbody>
 </table>

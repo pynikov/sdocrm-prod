@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Regenerate the repository file catalog and inventory without touching runtime bytes."""
 import argparse, collections, hashlib, html, json, re, subprocess
+from table_layout import responsive_tables
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 GENERATED={'docs/FILE_CATALOG.md','docs/STRUCTURE.md','docs/REPOSITORY_INVENTORY.json'}
@@ -142,6 +143,7 @@ for key,label in JOURNALS.items():
 FOLDERS={'.':'Корневые страницы, запуск приложения, стили и документы продукта.','.github':'Настройки репозитория и автоматических проверок GitHub.','.github/workflows':'Сценарии CI: проверка исходников, документации и тестов.','admin':'Административные страницы пользователей, справочников, настроек, аудита и резервных копий.','api':'Внутренние HTTP JSON-обработчики личного календаря и быстрого добавления в справочники.','bin':'CLI-инструменты установки, миграции, диагностики, наполнения демонстрации, сборки и документации.','config':'Публичные шаблоны настройки и правила запрета доступа; рабочее подключение исключено из Git.','css':'Локальные стили календаря, установщика и обязательной подписи автора.','deploy':'Примеры интеграции проверки подписи в серверный запуск PHP.','docs':'Пользовательские и технические руководства, схемы и каталоги продукта.','includes':'Общие службы данных, безопасности, представления, установки, файлов и резервного копирования.','journals':'Списки и формы семи журналов, проверка номера и скачивание вложений.','js':'Браузерные сценарии календаря, статистики, загрузки, диалогов, установки и авторства.','migrations':'Пустая SQL-схема и контролируемое обновление существующей базы.','resources':'Открытый ключ, подписанный манифест и подпись приложения; закрытый ключ здесь не хранится.','tests':'Автоматические проверки авторства и поведения браузерной статистики.','screenshots':'Сохранённые реальные снимки экранов продукта.','assets':'Изображения и схемы технической документации.','assets/docs':'Векторные схемы устройства и сценариев приложения.','docs/assets':'Иллюстрации и векторные схемы технической документации.','docs/assets/technology-logos':'Оригинальные логотипы Devicon с лицензией и источниками.','docs/assets/wdsr':'Семь SVG-значков социальных профилей разработчика, источники и лицензия CC0.','docs/assets/mobile':'Шесть самостоятельных вертикальных SVG-схем для узкого экрана README.'}
 
 def purpose(path,data):
+    if path=='bin/table_layout.py':return 'Ширина столбцов и перенос идентификаторов в справочных таблицах.'
     if path.startswith('screenshots/local-runtime-20261116/'):
         return {'INDEX.md':'Каталог снимков локального интерфейса','manifest.json':'Страницы, роли, размеры и происхождение снимков','expected-pages.json':'Исходный перечень страниц и общих шаблонов'}.get(Path(path).name,'Снимок локального интерфейса: '+Path(path).stem.replace('-',' '))
 
@@ -247,6 +249,7 @@ def outputs():
 def main():
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--check',action='store_true');args=parser.parse_args();result=outputs();bad=[]
     for path,value in result.items():
+        if path.endswith('.md'):value=responsive_tables(value)
         wanted=value.encode('utf8');full=ROOT/path
         if args.check:
             if not full.exists() or full.read_bytes()!=wanted:bad.append(path)

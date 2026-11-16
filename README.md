@@ -47,12 +47,12 @@
 
 **Рабочий путь:** справочники → регистрация → вложения и версии → исполнение → архив. Каждая компания устанавливает свою копию с отдельной базой и хранилищем. Названия программы, организации, журналов и меню меняются в настройках.
 
-<p align="center"><a href="docs/assets/workflow.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/workflow.svg"><img src="docs/assets/workflow.svg" width="1000" alt="Последовательность работы с документом"></picture></a></p><table width="100%"><thead><tr><th width="330" align="left">Направление</th><th width="670" align="left">Что делает пользователь</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Регистрация</td><td align="left" valign="top">Выбирает журнал, номер и год, заполняет даты, содержание и сведения отправителя. Номер проверяется также по архиву.</td></tr>
-<tr><td align="left" valign="top">Работа с документом</td><td align="left" valign="top">Указывает исполнителя, срок, статус и отметку исполнения в журналах, где предусмотрены эти поля.</td></tr>
-<tr><td align="left" valign="top">Вложения</td><td align="left" valign="top">Прикладывает разрешённые файлы и скачивает доступные версии; одинаковое имя не заменяет прежнюю версию.</td></tr>
-<tr><td align="left" valign="top">Контроль</td><td align="left" valign="top">Видит распределение документов, просроченные входящие, ближайшие сроки и личные задачи.</td></tr>
-<tr><td align="left" valign="top">Порядок</td><td align="left" valign="top">Ищет и фильтрует записи, печатает списки, просматривает архив и историю действий.</td></tr>
+<p align="center"><a href="docs/assets/workflow.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/workflow.svg"><img src="docs/assets/workflow.svg" width="1000" alt="Последовательность работы с документом"></picture></a></p><table width="100%"><thead><tr><th width="330" align="left">Напра<wbr>вление</th><th width="670" align="left">Что делает поль<wbr>зова<wbr>тель</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Реги<wbr>страция</td><td align="left" valign="top" width="67%">Выби<wbr>рает журнал,<wbr> номер и год,<wbr> запо<wbr>лняет даты,<wbr> соде<wbr>ржание и све<wbr>дения отпра<wbr>вителя. Номер про<wbr>веря<wbr>ется также по архиву.</td></tr>
+<tr><td align="left" valign="top" width="33%">Работа с доку<wbr>ментом</td><td align="left" valign="top" width="67%">Ука<wbr>зывает испо<wbr>лнителя,<wbr> срок,<wbr> статус и отметку испо<wbr>лнения в журна<wbr>лах,<wbr> где пре<wbr>дусмо<wbr>трены эти поля.</td></tr>
+<tr><td align="left" valign="top" width="33%">Вло<wbr>жения</td><td align="left" valign="top" width="67%">При<wbr>кла<wbr>дывает разре<wbr>шённые файлы и ска<wbr>чивает досту<wbr>пные версии; оди<wbr>наковое имя не заме<wbr>няет прежнюю версию.</td></tr>
+<tr><td align="left" valign="top" width="33%">Конт<wbr>роль</td><td align="left" valign="top" width="67%">Видит распре<wbr>деление доку<wbr>ментов,<wbr> про<wbr>сро<wbr>ченные вхо<wbr>дящие,<wbr> бли<wbr>жайшие сроки и личные задачи.</td></tr>
+<tr><td align="left" valign="top" width="33%">Порядок</td><td align="left" valign="top" width="67%">Ищет и филь<wbr>трует записи,<wbr> печа<wbr>тает списки,<wbr> про<wbr>сма<wbr>тривает архив и историю дей<wbr>ствий.</td></tr>
 </tbody></table>
 
 Схемы семи журналов фиксированы. Переименование меню не создаёт новые поля и не ограничивает доступ по URL. Удаление документов окончательное. Согласование по маршрутам, корзина и детальные права подразделений перечислены отдельно в [плане развития](docs/ROADMAP.md).
@@ -75,10 +75,10 @@
 <details>
 <summary><strong>🔑 Все публичные доступы · 3 аккаунта</strong></summary>
 
-<table width="100%"><thead><tr><th width="250" align="left">Кабинет</th><th width="250" align="left">Просмотр</th><th width="500" align="left">Логин</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Администратор</td><td align="left" valign="top">Журналы, формы, справочники и настройки.</td><td align="left" valign="top"><code>demo.admin</code></td></tr>
-<tr><td align="left" valign="top">Редактор</td><td align="left" valign="top">Рабочие журналы и формы, без управления системой.</td><td align="left" valign="top"><code>demo.editor</code></td></tr>
-<tr><td align="left" valign="top">Наблюдатель</td><td align="left" valign="top">Журналы, фильтры, архив, печать и свои задачи.</td><td align="left" valign="top"><code>demo.observer</code></td></tr>
+<table width="100%"><thead><tr><th width="250" align="left">Кабинет</th><th width="250" align="left">Про<wbr>смотр</th><th width="500" align="left">Логин</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="25%">Адми<wbr>нистра<wbr>тор</td><td align="left" valign="top" width="25%">Журналы,<wbr> формы,<wbr> спра<wbr>вочники и наст<wbr>ройки.</td><td align="left" valign="top" width="50%"><code>demo.<wbr>admin</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Реда<wbr>ктор</td><td align="left" valign="top" width="25%">Рабочие журналы и формы,<wbr> без упра<wbr>вления систе<wbr>мой.</td><td align="left" valign="top" width="50%"><code>demo.<wbr>editor</code></td></tr>
+<tr><td align="left" valign="top" width="25%">Наблю<wbr>датель</td><td align="left" valign="top" width="25%">Журналы,<wbr> фильтры,<wbr> архив,<wbr> печать и свои задачи.</td><td align="left" valign="top" width="50%"><code>demo.<wbr>obser<wbr>ver</code></td></tr>
 </tbody></table>
 
 </details>
@@ -183,12 +183,12 @@ SDOCRM обслуживает документы одной организаци
 
 <p align="center"><a href="docs/assets/structure.svg"><picture><source media="(max-width:600px)" srcset="docs/assets/mobile/structure.svg"><img src="docs/assets/structure.svg" width="1000" alt="Группы каталогов репозитория SDOCRM"></picture></a></p>
 <table width="100%"><thead><tr><th width="330" align="left">Группа</th><th width="670" align="left">Назначение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>admin / journals / api</code></td><td align="left" valign="top">Административные страницы, семь журналов и браузерные обработчики.</td></tr>
-<tr><td align="left" valign="top"><code>includes / config</code></td><td align="left" valign="top">Общая логика и примеры подключения. Реальный конфиг исключён из Git.</td></tr>
-<tr><td align="left" valign="top"><code>css / js</code></td><td align="left" valign="top">Локальные стили и скрипты интерфейса.</td></tr>
-<tr><td align="left" valign="top"><code>bin / migrations / resources</code></td><td align="left" valign="top">CLI, чистая схема, миграция и публичные данные подписи.</td></tr>
-<tr><td align="left" valign="top"><code>docs / screenshots</code></td><td align="left" valign="top">Документация, схемы, источники графики и оригиналы экранов.</td></tr>
-<tr><td align="left" valign="top"><code>tests / .github</code></td><td align="left" valign="top">Проверки и автоматизация разработки.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>admin / journ<wbr>als / api</code></td><td align="left" valign="top" width="67%">Адми<wbr>нистра<wbr>тивные стра<wbr>ницы,<wbr> семь журна<wbr>лов и брау<wbr>зерные обра<wbr>ботчики.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>inclu<wbr>des / config</code></td><td align="left" valign="top" width="67%">Общая логика и примеры подклю<wbr>чения. Реа<wbr>льный конфиг исклю<wbr>чён из Git.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>css / js</code></td><td align="left" valign="top" width="67%">Лока<wbr>льные стили и скрипты инте<wbr>рфейса.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>bin / migra<wbr>tions / resou<wbr>rces</code></td><td align="left" valign="top" width="67%">CLI,<wbr> чистая схема,<wbr> мигра<wbr>ция и публи<wbr>чные данные подписи.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>docs / scree<wbr>nshot<wbr>s</code></td><td align="left" valign="top" width="67%">Доку<wbr>мента<wbr>ция,<wbr> схемы,<wbr> исто<wbr>чники графики и ори<wbr>гиналы экранов.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>tests / .github</code></td><td align="left" valign="top" width="67%">Про<wbr>верки и авто<wbr>мати<wbr>зация разра<wbr>ботки.</td></tr>
 </tbody></table>
 
 <details>
@@ -210,11 +210,11 @@ SDOCRM обслуживает документы одной организаци
 
 До входа пользователю доступны страница авторизации и руководство по работе с документами.
 
-<table width="100%"><thead><tr><th width="330" align="left">Страница</th><th width="670" align="left">Назначение</th></tr></thead><tbody>
-<tr><td align="left" valign="top"><code>/login.php</code></td><td align="left" valign="top">Вход; в публичной демонстрации — выбор учебной роли.</td></tr>
-<tr><td align="left" valign="top"><code>/install.php</code></td><td align="left" valign="top">Мастер новой установки; повторный запуск завершённой установки заблокирован.</td></tr>
-<tr><td align="left" valign="top"><code>/INSTALL.html</code></td><td align="left" valign="top">Автономная инструкция, доступная до настройки подключения.</td></tr>
-<tr><td align="left" valign="top"><code>/download-release.php</code></td><td align="left" valign="top">Выдача проверенного ZIP только на публичном демонстрационном развёртывании.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Стра<wbr>ница</th><th width="670" align="left">Назначение</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%"><code>/login.<wbr>php</code></td><td align="left" valign="top" width="67%">Вход; в публи<wbr>чной демо<wbr>нстра<wbr>ции — выбор учебной роли.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>/insta<wbr>ll.<wbr>php</code></td><td align="left" valign="top" width="67%">Мастер новой уста<wbr>новки; повто<wbr>рный запуск заве<wbr>ршённой уста<wbr>новки забло<wbr>кирован.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>/INSTA<wbr>LL.<wbr>html</code></td><td align="left" valign="top" width="67%">Авто<wbr>номная инстру<wbr>кция,<wbr> досту<wbr>пная до наст<wbr>ройки подклю<wbr>чения.</td></tr>
+<tr><td align="left" valign="top" width="33%"><code>/downl<wbr>oad-<wbr>relea<wbr>se.<wbr>php</code></td><td align="left" valign="top" width="67%">Выдача про<wbr>вере<wbr>нного ZIP только на публи<wbr>чном демо<wbr>нстра<wbr>ционном развё<wbr>рты<wbr>вании.</td></tr>
 </tbody></table>
 
 Корневой адрес ведёт в приложение с проверкой входа, а на новой установке — к мастеру. Публичная корневая страница доступна поисковым системам; рабочие кабинеты и обработчики закрыты от индексации. Это демонстрация кабинетов, без маркетингового сайта, пользовательской регистрации и почтовой формы.
@@ -231,10 +231,10 @@ SDOCRM обслуживает документы одной организаци
 
 Роль сотрудника определяет, сможет ли он просматривать документы, редактировать записи или управлять установкой.
 
-<table width="100%"><thead><tr><th width="330" align="left">Роль</th><th width="670" align="left">В собственной рабочей установке</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Администратор</td><td align="left" valign="top">Документы, годовой перенос в архив, пользователи и исполнители, справочники, настройки, аудит и копии.</td></tr>
-<tr><td align="left" valign="top">Редактор</td><td align="left" valign="top">Создание, изменение и удаление документов; чтение журналов и архива, быстрые справочники.</td></tr>
-<tr><td align="left" valign="top">Наблюдатель</td><td align="left" valign="top">Чтение журналов и архива, печать и скачивание. Редакторские формы недоступны.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Роль</th><th width="670" align="left">В собс<wbr>твенной рабочей уста<wbr>новке</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Адми<wbr>нистра<wbr>тор</td><td align="left" valign="top" width="67%">Доку<wbr>менты,<wbr> годовой перенос в архив,<wbr> поль<wbr>зова<wbr>тели и испо<wbr>лнители,<wbr> спра<wbr>вочники,<wbr> наст<wbr>ройки,<wbr> аудит и копии.</td></tr>
+<tr><td align="left" valign="top" width="33%">Реда<wbr>ктор</td><td align="left" valign="top" width="67%">Созда<wbr>ние,<wbr> изме<wbr>нение и уда<wbr>ление доку<wbr>ментов; чтение журна<wbr>лов и архива,<wbr> быстрые спра<wbr>вочники.</td></tr>
+<tr><td align="left" valign="top" width="33%">Наблю<wbr>датель</td><td align="left" valign="top" width="67%">Чтение журна<wbr>лов и архива,<wbr> печать и ска<wbr>чивание. Реда<wbr>кто<wbr>рские формы недо<wbr>ступны.</td></tr>
 </tbody></table>
 
 Все роли ведут собственные личные задачи; календарь наблюдателя не делает его редактором документов. Видимость пункта меню не заменяет права. Одна установка — одна организация с общими журналами, без изоляции подразделений по строкам.
@@ -244,11 +244,11 @@ SDOCRM обслуживает документы одной организаци
 
 Заявитель, содержание, резолюция, исполнение и статус.
 
-<table width="100%"><thead><tr><th width="330" align="left">Действие</th><th width="670" align="left">Результат</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Список и фильтры</td><td align="left" valign="top"><code>/journals/appeals_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
-<tr><td align="left" valign="top">Создание и правка</td><td align="left" valign="top"><code>/journals/appeals_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
-<tr><td align="left" valign="top">Файлы</td><td align="left" valign="top">Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
-<tr><td align="left" valign="top">Печать</td><td align="left" valign="top">Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Дей<wbr>ствие</th><th width="670" align="left">Резу<wbr>льтат</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Список и фильтры</td><td align="left" valign="top" width="67%"><code>/journ<wbr>als/<wbr>appea<wbr>ls_<wbr>list.<wbr>php</code> — записи,<wbr> поиск,<wbr> стра<wbr>ницы списка и при<wbr>менимые поля фильтра.</td></tr>
+<tr><td align="left" valign="top" width="33%">Созда<wbr>ние и правка</td><td align="left" valign="top" width="67%"><code>/journ<wbr>als/<wbr>appea<wbr>ls_<wbr>form.<wbr>php</code> — форма для адми<wbr>нистра<wbr>тора и реда<wbr>ктора; конф<wbr>ликт старой версии откло<wbr>няется.</td></tr>
+<tr><td align="left" valign="top" width="33%">Файлы</td><td align="left" valign="top" width="67%">Список вло<wbr>жений и версий,<wbr> защи<wbr>щённое ска<wbr>чивание по при<wbr>надле<wbr>жности доку<wbr>менту.</td></tr>
+<tr><td align="left" valign="top" width="33%">Печать</td><td align="left" valign="top" width="67%">Пре<wbr>дста<wbr>вление списка с учётом филь<wbr>тров через <code>?print=<wbr>1</code>.</td></tr>
 </tbody></table>
 
 </details>
@@ -257,11 +257,11 @@ SDOCRM обслуживает документы одной организаци
 
 Отправитель, внешний номер и дата, исполнитель, срок и статус.
 
-<table width="100%"><thead><tr><th width="330" align="left">Действие</th><th width="670" align="left">Результат</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Список и фильтры</td><td align="left" valign="top"><code>/journals/incoming_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
-<tr><td align="left" valign="top">Создание и правка</td><td align="left" valign="top"><code>/journals/incoming_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
-<tr><td align="left" valign="top">Файлы</td><td align="left" valign="top">Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
-<tr><td align="left" valign="top">Печать</td><td align="left" valign="top">Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Дей<wbr>ствие</th><th width="670" align="left">Резу<wbr>льтат</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Список и фильтры</td><td align="left" valign="top" width="67%"><code>/journ<wbr>als/<wbr>incom<wbr>ing_<wbr>list.<wbr>php</code> — записи,<wbr> поиск,<wbr> стра<wbr>ницы списка и при<wbr>менимые поля фильтра.</td></tr>
+<tr><td align="left" valign="top" width="33%">Созда<wbr>ние и правка</td><td align="left" valign="top" width="67%"><code>/journ<wbr>als/<wbr>incom<wbr>ing_<wbr>form.<wbr>php</code> — форма для адми<wbr>нистра<wbr>тора и реда<wbr>ктора; конф<wbr>ликт старой версии откло<wbr>няется.</td></tr>
+<tr><td align="left" valign="top" width="33%">Файлы</td><td align="left" valign="top" width="67%">Список вло<wbr>жений и версий,<wbr> защи<wbr>щённое ска<wbr>чивание по при<wbr>надле<wbr>жности доку<wbr>менту.</td></tr>
+<tr><td align="left" valign="top" width="33%">Печать</td><td align="left" valign="top" width="67%">Пре<wbr>дста<wbr>вление списка с учётом филь<wbr>тров через <code>?print=<wbr>1</code>.</td></tr>
 </tbody></table>
 
 </details>
@@ -270,11 +270,11 @@ SDOCRM обслуживает документы одной организаци
 
 Отдельная нумерация и регистрация дополнительных входящих; те же группы контроля исполнения.
 
-<table width="100%"><thead><tr><th width="330" align="left">Действие</th><th width="670" align="left">Результат</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Список и фильтры</td><td align="left" valign="top"><code>/journals/incoming_dtszn_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
-<tr><td align="left" valign="top">Создание и правка</td><td align="left" valign="top"><code>/journals/incoming_dtszn_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
-<tr><td align="left" valign="top">Файлы</td><td align="left" valign="top">Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
-<tr><td align="left" valign="top">Печать</td><td align="left" valign="top">Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Дей<wbr>ствие</th><th width="670" align="left">Резу<wbr>льтат</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Список и фильтры</td><td align="left" valign="top" width="67%"><code>/journ<wbr>als/<wbr>incom<wbr>ing_<wbr>dtszn_<wbr>list.<wbr>php</code> — записи,<wbr> поиск,<wbr> стра<wbr>ницы списка и при<wbr>менимые поля фильтра.</td></tr>
+<tr><td align="left" valign="top" width="33%">Созда<wbr>ние и правка</td><td align="left" valign="top" width="67%"><code>/journ<wbr>als/<wbr>incom<wbr>ing_<wbr>dtszn_<wbr>form.<wbr>php</code> — форма для адми<wbr>нистра<wbr>тора и реда<wbr>ктора; конф<wbr>ликт старой версии откло<wbr>няется.</td></tr>
+<tr><td align="left" valign="top" width="33%">Файлы</td><td align="left" valign="top" width="67%">Список вло<wbr>жений и версий,<wbr> защи<wbr>щённое ска<wbr>чивание по при<wbr>надле<wbr>жности доку<wbr>менту.</td></tr>
+<tr><td align="left" valign="top" width="33%">Печать</td><td align="left" valign="top" width="67%">Пре<wbr>дста<wbr>вление списка с учётом филь<wbr>тров через <code>?print=<wbr>1</code>.</td></tr>
 </tbody></table>
 
 </details>
@@ -283,11 +283,11 @@ SDOCRM обслуживает документы одной организаци
 
 Содержание, исполнитель и статус внутренних документов.
 
-<table width="100%"><thead><tr><th width="330" align="left">Действие</th><th width="670" align="left">Результат</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Список и фильтры</td><td align="left" valign="top"><code>/journals/internal_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
-<tr><td align="left" valign="top">Создание и правка</td><td align="left" valign="top"><code>/journals/internal_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
-<tr><td align="left" valign="top">Файлы</td><td align="left" valign="top">Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
-<tr><td align="left" valign="top">Печать</td><td align="left" valign="top">Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Дей<wbr>ствие</th><th width="670" align="left">Резу<wbr>льтат</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Список и фильтры</td><td align="left" valign="top" width="67%"><code>/journ<wbr>als/<wbr>inter<wbr>nal_<wbr>list.<wbr>php</code> — записи,<wbr> поиск,<wbr> стра<wbr>ницы списка и при<wbr>менимые поля фильтра.</td></tr>
+<tr><td align="left" valign="top" width="33%">Созда<wbr>ние и правка</td><td align="left" valign="top" width="67%"><code>/journ<wbr>als/<wbr>inter<wbr>nal_<wbr>form.<wbr>php</code> — форма для адми<wbr>нистра<wbr>тора и реда<wbr>ктора; конф<wbr>ликт старой версии откло<wbr>няется.</td></tr>
+<tr><td align="left" valign="top" width="33%">Файлы</td><td align="left" valign="top" width="67%">Список вло<wbr>жений и версий,<wbr> защи<wbr>щённое ска<wbr>чивание по при<wbr>надле<wbr>жности доку<wbr>менту.</td></tr>
+<tr><td align="left" valign="top" width="33%">Печать</td><td align="left" valign="top" width="67%">Пре<wbr>дста<wbr>вление списка с учётом филь<wbr>тров через <code>?print=<wbr>1</code>.</td></tr>
 </tbody></table>
 
 </details>
@@ -296,11 +296,11 @@ SDOCRM обслуживает документы одной организаци
 
 Адресат, дата регистрации, содержание и вложения исходящего документа.
 
-<table width="100%"><thead><tr><th width="330" align="left">Действие</th><th width="670" align="left">Результат</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Список и фильтры</td><td align="left" valign="top"><code>/journals/outgoing_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
-<tr><td align="left" valign="top">Создание и правка</td><td align="left" valign="top"><code>/journals/outgoing_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
-<tr><td align="left" valign="top">Файлы</td><td align="left" valign="top">Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
-<tr><td align="left" valign="top">Печать</td><td align="left" valign="top">Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Дей<wbr>ствие</th><th width="670" align="left">Резу<wbr>льтат</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Список и фильтры</td><td align="left" valign="top" width="67%"><code>/journ<wbr>als/<wbr>outgo<wbr>ing_<wbr>list.<wbr>php</code> — записи,<wbr> поиск,<wbr> стра<wbr>ницы списка и при<wbr>менимые поля фильтра.</td></tr>
+<tr><td align="left" valign="top" width="33%">Созда<wbr>ние и правка</td><td align="left" valign="top" width="67%"><code>/journ<wbr>als/<wbr>outgo<wbr>ing_<wbr>form.<wbr>php</code> — форма для адми<wbr>нистра<wbr>тора и реда<wbr>ктора; конф<wbr>ликт старой версии откло<wbr>няется.</td></tr>
+<tr><td align="left" valign="top" width="33%">Файлы</td><td align="left" valign="top" width="67%">Список вло<wbr>жений и версий,<wbr> защи<wbr>щённое ска<wbr>чивание по при<wbr>надле<wbr>жности доку<wbr>менту.</td></tr>
+<tr><td align="left" valign="top" width="33%">Печать</td><td align="left" valign="top" width="67%">Пре<wbr>дста<wbr>вление списка с учётом филь<wbr>тров через <code>?print=<wbr>1</code>.</td></tr>
 </tbody></table>
 
 </details>
@@ -309,11 +309,11 @@ SDOCRM обслуживает документы одной организаци
 
 Контрагент и содержание зарегистрированной переписки.
 
-<table width="100%"><thead><tr><th width="330" align="left">Действие</th><th width="670" align="left">Результат</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Список и фильтры</td><td align="left" valign="top"><code>/journals/correspondence_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
-<tr><td align="left" valign="top">Создание и правка</td><td align="left" valign="top"><code>/journals/correspondence_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
-<tr><td align="left" valign="top">Файлы</td><td align="left" valign="top">Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
-<tr><td align="left" valign="top">Печать</td><td align="left" valign="top">Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Дей<wbr>ствие</th><th width="670" align="left">Резу<wbr>льтат</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Список и фильтры</td><td align="left" valign="top" width="67%"><code>/journ<wbr>als/<wbr>corre<wbr>spond<wbr>ence_<wbr>list.<wbr>php</code> — записи,<wbr> поиск,<wbr> стра<wbr>ницы списка и при<wbr>менимые поля фильтра.</td></tr>
+<tr><td align="left" valign="top" width="33%">Созда<wbr>ние и правка</td><td align="left" valign="top" width="67%"><code>/journ<wbr>als/<wbr>corre<wbr>spond<wbr>ence_<wbr>form.<wbr>php</code> — форма для адми<wbr>нистра<wbr>тора и реда<wbr>ктора; конф<wbr>ликт старой версии откло<wbr>няется.</td></tr>
+<tr><td align="left" valign="top" width="33%">Файлы</td><td align="left" valign="top" width="67%">Список вло<wbr>жений и версий,<wbr> защи<wbr>щённое ска<wbr>чивание по при<wbr>надле<wbr>жности доку<wbr>менту.</td></tr>
+<tr><td align="left" valign="top" width="33%">Печать</td><td align="left" valign="top" width="67%">Пре<wbr>дста<wbr>вление списка с учётом филь<wbr>тров через <code>?print=<wbr>1</code>.</td></tr>
 </tbody></table>
 
 </details>
@@ -322,11 +322,11 @@ SDOCRM обслуживает документы одной организаци
 
 Номер, год, дата приказа и тема.
 
-<table width="100%"><thead><tr><th width="330" align="left">Действие</th><th width="670" align="left">Результат</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Список и фильтры</td><td align="left" valign="top"><code>/journals/orders_list.php</code> — записи, поиск, страницы списка и применимые поля фильтра.</td></tr>
-<tr><td align="left" valign="top">Создание и правка</td><td align="left" valign="top"><code>/journals/orders_form.php</code> — форма для администратора и редактора; конфликт старой версии отклоняется.</td></tr>
-<tr><td align="left" valign="top">Файлы</td><td align="left" valign="top">Список вложений и версий, защищённое скачивание по принадлежности документу.</td></tr>
-<tr><td align="left" valign="top">Печать</td><td align="left" valign="top">Представление списка с учётом фильтров через <code>?print=1</code>.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Дей<wbr>ствие</th><th width="670" align="left">Резу<wbr>льтат</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Список и фильтры</td><td align="left" valign="top" width="67%"><code>/journ<wbr>als/<wbr>orders_<wbr>list.<wbr>php</code> — записи,<wbr> поиск,<wbr> стра<wbr>ницы списка и при<wbr>менимые поля фильтра.</td></tr>
+<tr><td align="left" valign="top" width="33%">Созда<wbr>ние и правка</td><td align="left" valign="top" width="67%"><code>/journ<wbr>als/<wbr>orders_<wbr>form.<wbr>php</code> — форма для адми<wbr>нистра<wbr>тора и реда<wbr>ктора; конф<wbr>ликт старой версии откло<wbr>няется.</td></tr>
+<tr><td align="left" valign="top" width="33%">Файлы</td><td align="left" valign="top" width="67%">Список вло<wbr>жений и версий,<wbr> защи<wbr>щённое ска<wbr>чивание по при<wbr>надле<wbr>жности доку<wbr>менту.</td></tr>
+<tr><td align="left" valign="top" width="33%">Печать</td><td align="left" valign="top" width="67%">Пре<wbr>дста<wbr>вление списка с учётом филь<wbr>тров через <code>?print=<wbr>1</code>.</td></tr>
 </tbody></table>
 
 </details>
@@ -345,14 +345,14 @@ SDOCRM обслуживает документы одной организаци
 
 Администратор управляет сотрудниками и настройками документооборота организации.
 
-<table width="100%"><thead><tr><th width="330" align="left">Раздел</th><th width="670" align="left">Действия</th></tr></thead><tbody>
-<tr><td align="left" valign="top">Пользователи</td><td align="left" valign="top">Создание аккаунтов, назначение ролей, смена пароля администратором, отзыв сессий; защита последнего администратора.</td></tr>
-<tr><td align="left" valign="top">Контрагенты</td><td align="left" valign="top">Наименование, ИНН и контакты; поиск, правка и проверка связанных документов перед удалением.</td></tr>
-<tr><td align="left" valign="top">Исполнители</td><td align="left" valign="top">ФИО, должность, контакты и активность.</td></tr>
-<tr><td align="left" valign="top">Статусы</td><td align="left" valign="top">Название, цвет и признак завершённости, влияющий на расчёт просрочек.</td></tr>
-<tr><td align="left" valign="top">Организация</td><td align="left" valign="top">Название программы и компании, журналы, подписи, порядок и видимость меню, размер страницы.</td></tr>
-<tr><td align="left" valign="top">Аудит</td><td align="left" valign="top">Просмотр действий и фильтры; история аудита не заменяет восстановление прошлой версии текста документа.</td></tr>
-<tr><td align="left" valign="top">Резервные копии</td><td align="left" valign="top">Полный ZIP или отдельные CLI-копии; приватные секреты вне проекта нужно сохранять отдельно.</td></tr>
+<table width="100%"><thead><tr><th width="330" align="left">Раздел</th><th width="670" align="left">Дей<wbr>ствия</th></tr></thead><tbody>
+<tr><td align="left" valign="top" width="33%">Поль<wbr>зова<wbr>тели</td><td align="left" valign="top" width="67%">Созда<wbr>ние акка<wbr>унтов,<wbr> назна<wbr>чение ролей,<wbr> смена пароля адми<wbr>нистра<wbr>тором,<wbr> отзыв сессий; защита после<wbr>днего адми<wbr>нистра<wbr>тора.</td></tr>
+<tr><td align="left" valign="top" width="33%">Контра<wbr>генты</td><td align="left" valign="top" width="67%">Наи<wbr>мено<wbr>вание,<wbr> ИНН и конта<wbr>кты; поиск,<wbr> правка и про<wbr>верка свя<wbr>занных доку<wbr>ментов перед уда<wbr>лением.</td></tr>
+<tr><td align="left" valign="top" width="33%">Испо<wbr>лнители</td><td align="left" valign="top" width="67%">ФИО,<wbr> долж<wbr>ность,<wbr> конта<wbr>кты и акти<wbr>вность.</td></tr>
+<tr><td align="left" valign="top" width="33%">Статусы</td><td align="left" valign="top" width="67%">Назва<wbr>ние,<wbr> цвет и признак заве<wbr>ршё<wbr>нности,<wbr> влия<wbr>ющий на расчёт про<wbr>срочек.</td></tr>
+<tr><td align="left" valign="top" width="33%">Орга<wbr>низация</td><td align="left" valign="top" width="67%">Назва<wbr>ние про<wbr>граммы и компа<wbr>нии,<wbr> журналы,<wbr> подписи,<wbr> порядок и види<wbr>мость меню,<wbr> размер стра<wbr>ницы.</td></tr>
+<tr><td align="left" valign="top" width="33%">Аудит</td><td align="left" valign="top" width="67%">Про<wbr>смотр дей<wbr>ствий и фильтры; история аудита не заме<wbr>няет восста<wbr>новле<wbr>ние прошлой версии текста доку<wbr>мента.</td></tr>
+<tr><td align="left" valign="top" width="33%">Резе<wbr>рвные копии</td><td align="left" valign="top" width="67%">Полный ZIP или отде<wbr>льные CLI-копии; при<wbr>ватные секреты вне проекта нужно сохра<wbr>нять отде<wbr>льно.</td></tr>
 </tbody></table>
 
 В публичной демонстрации настройки, пользователи, справочники и аудит доступны администратору для просмотра. Раздел резервных копий и любые изменения закрыты. [Безопасность](docs/SECURITY.md) · [Эксплуатация](docs/OPERATIONS.md).
@@ -370,10 +370,10 @@ SDOCRM обслуживает документы одной организаци
 Серверные компоненты отвечают за документы, доступ к журналам и операции с вложениями.
 
 <table width="100%"><thead><tr><th width="330" align="left">Компонент</th><th width="670" align="left">Назначение</th></tr></thead><tbody>
-<tr><td align="left" valign="top">JSON-обработчики</td><td align="left" valign="top">Личные задачи, быстрое добавление контрагентов и исполнителей, проверка номера.</td></tr>
-<tr><td align="left" valign="top">Сохранение документов</td><td align="left" valign="top">Общая валидация, транзакции, защита конкурирующих изменений, работа с вложениями и архивом.</td></tr>
-<tr><td align="left" valign="top">Установка и миграция</td><td align="left" valign="top">Веб-мастер или CLI для пустой базы; миграция существующей схемы по отдельной процедуре.</td></tr>
-<tr><td align="left" valign="top">Подпись и деморежим</td><td align="left" valign="top">Проверка целостности перед запуском, видимой атрибуции и синтетической базы публичного стенда.</td></tr>
+<tr><td align="left" valign="top" width="33%">JSON-обра<wbr>ботчики</td><td align="left" valign="top" width="67%">Личные задачи,<wbr> быстрое доба<wbr>вление контра<wbr>гентов и испо<wbr>лни<wbr>телей,<wbr> про<wbr>верка номера.</td></tr>
+<tr><td align="left" valign="top" width="33%">Сохра<wbr>нение доку<wbr>ментов</td><td align="left" valign="top" width="67%">Общая вали<wbr>дация,<wbr> тра<wbr>нзакции,<wbr> защита конку<wbr>риру<wbr>ющих изме<wbr>нений,<wbr> работа с вло<wbr>жениями и архивом.</td></tr>
+<tr><td align="left" valign="top" width="33%">Уста<wbr>новка и мигра<wbr>ция</td><td align="left" valign="top" width="67%">Веб-мастер или CLI для пустой базы; мигра<wbr>ция суще<wbr>ству<wbr>ющей схемы по отде<wbr>льной про<wbr>цедуре.</td></tr>
+<tr><td align="left" valign="top" width="33%">Подпись и демо<wbr>режим</td><td align="left" valign="top" width="67%">Про<wbr>верка цело<wbr>стности перед запу<wbr>ском,<wbr> видимой атри<wbr>буции и синте<wbr>тиче<wbr>ской базы публи<wbr>чного стенда.</td></tr>
 </tbody></table>
 <details>
 <summary><strong>🔧 Контракты API и служебные команды</strong></summary>
@@ -406,13 +406,13 @@ PHP и MySQL поддерживают регистрацию документо�
 <table width="100%">
 <thead><tr><th width="330" align="left">Технология</th><th width="670" align="left">Применение</th></tr></thead>
 <tbody>
-<tr><td align="left" valign="top">PHP / PDO MySQL</td><td align="left" valign="top">PHP 8.3+; серверные страницы, транзакции, подготовленные запросы.</td></tr>
-<tr><td align="left" valign="top">MySQL</td><td align="left" valign="top">8.0, InnoDB, utf8mb4; чистая схема в <code>migrations/schema.sql</code>.</td></tr>
-<tr><td align="left" valign="top">PHP-расширения</td><td align="left" valign="top">pdo_mysql, mbstring, zip, fileinfo, openssl, DOM/XML, session, json, filter, hash, ctype; проверяются мастером.</td></tr>
-<tr><td align="left" valign="top">HTML / CSS / JavaScript</td><td align="left" valign="top">Локальные формы, стили, SVG и прогрессивное улучшение; без CDN и npm-зависимостей на хостинге.</td></tr>
-<tr><td align="left" valign="top">Nginx / Apache / Linux</td><td align="left" valign="top">HTTPS, закрытые служебные пути и приватные файлы; поддерживаемый вариант развёртывания — Linux.</td></tr>
-<tr><td align="left" valign="top">Python / Node.js</td><td align="left" valign="top">Инструменты сборки и проверки разработчика; пользователю hosting ZIP не нужны.</td></tr>
-<tr><td align="left" valign="top">Git / GitHub Actions</td><td align="left" valign="top">Версии исходников и автоматические проверки документации и целостности.</td></tr>
+<tr><td align="left" valign="top" width="33%">PHP / PDO MySQL</td><td align="left" valign="top" width="67%">PHP 8.3+<wbr>; серве<wbr>рные стра<wbr>ницы,<wbr> тра<wbr>нзакции,<wbr> подго<wbr>товле<wbr>нные запросы.</td></tr>
+<tr><td align="left" valign="top" width="33%">MySQL</td><td align="left" valign="top" width="67%">8.0,<wbr> InnoDB,<wbr> utf8mb4; чистая схема в <code>migra<wbr>tions<wbr>/<wbr>schema.<wbr>sql</code>.</td></tr>
+<tr><td align="left" valign="top" width="33%">Модули PHP</td><td align="left" valign="top" width="67%">pdo_<wbr>mysql,<wbr> mbstr<wbr>ing,<wbr> zip,<wbr> filei<wbr>nfo,<wbr> openssl,<wbr> DOM/<wbr>XML,<wbr> session,<wbr> json,<wbr> filter,<wbr> hash,<wbr> ctype; про<wbr>веря<wbr>ются масте<wbr>ром.</td></tr>
+<tr><td align="left" valign="top" width="33%">HTML / CSS / Java<wbr>Script</td><td align="left" valign="top" width="67%">Лока<wbr>льные формы,<wbr> стили,<wbr> SVG и про<wbr>гре<wbr>ссивное улу<wbr>чшение; без CDN и npm-зави<wbr>симо<wbr>стей на хости<wbr>нге.</td></tr>
+<tr><td align="left" valign="top" width="33%">Nginx / Apache / Linux</td><td align="left" valign="top" width="67%">HTTPS,<wbr> закры<wbr>тые слу<wbr>жебные пути и при<wbr>ватные файлы; подде<wbr>ржи<wbr>ваемый вариант развё<wbr>рты<wbr>вания — Linux.</td></tr>
+<tr><td align="left" valign="top" width="33%">Python / Node.<wbr>js</td><td align="left" valign="top" width="67%">Инстру<wbr>менты сборки и про<wbr>верки разра<wbr>ботчика; поль<wbr>зова<wbr>телю hosting ZIP не нужны.</td></tr>
+<tr><td align="left" valign="top" width="33%">Git / GitHub Actions</td><td align="left" valign="top" width="67%">Версии исхо<wbr>дников и авто<wbr>мати<wbr>ческие про<wbr>верки доку<wbr>мента<wbr>ции и цело<wbr>стности.</td></tr>
 </tbody></table>
 
 Инструменты сборки используют стандартные библиотеки Python и Node.js. [Источники и лицензии графики](docs/THIRD_PARTY_GRAPHICS.md).

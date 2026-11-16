@@ -9,7 +9,7 @@
     "docs/STRUCTURE.md"
   ],
   "counts": {
-    "files": 384,
+    "files": 385,
     "directories_excluding_root": 25,
     "types": {
       "CJS": 1,
@@ -24,7 +24,7 @@
       "PEM": 1,
       "PHP": 75,
       "PNG": 162,
-      "PY": 5,
+      "PY": 6,
       "SIG": 1,
       "SQL": 1,
       "SVG": 66,
@@ -40,7 +40,7 @@
       "purpose": "Корневые страницы, запуск приложения, стили и документы продукта.",
       "direct_files": 30,
       "direct_directories": 17,
-      "recursive_files": 384,
+      "recursive_files": 385,
       "recursive_directories": 25
     },
     {
@@ -86,9 +86,9 @@
     {
       "path": "bin",
       "purpose": "CLI-инструменты установки, миграции, диагностики, наполнения демонстрации, сборки и документации.",
-      "direct_files": 6,
+      "direct_files": 7,
       "direct_directories": 0,
-      "recursive_files": 6,
+      "recursive_files": 7,
       "recursive_directories": 0
     },
     {
@@ -337,8 +337,8 @@
       "path": "README.md",
       "type": "MD",
       "purpose": "Обзор документооборота, основных сценариев, семи журналов, демонстрации и установки.",
-      "size_bytes": 46614,
-      "sha256": "706b836f367f70d0bb1f11520ac00bf35714bde0313d3632692fe8c49e260520",
+      "size_bytes": 50995,
+      "sha256": "bfc76a62357e5ce28aa8f791e00fff8016ac976842120dddac12a6bd9f095c62",
       "symbols": []
     },
     {
@@ -551,8 +551,8 @@
       "path": "bin/docs-inventory.py",
       "type": "PY",
       "purpose": "Пересчитывает полный каталог файлов, каталоги папок и SHA-256 реестр; --check проверяет воспроизводимость документов.",
-      "size_bytes": 41990,
-      "sha256": "28f61528a080db362f3ccbe7a68f9cb4df83df65f85817d7ad259c4670bd1034",
+      "size_bytes": 42261,
+      "sha256": "a056eb9d28a43d94dd2dc5c92e06960699c3053e9f890895629f5a39b1fcaf49",
       "symbols": []
     },
     {
@@ -577,6 +577,14 @@
       "purpose": "Инициализирует отдельную синтетическую публичную демонстрацию и её аккаунты; проверяет допустимую пустую базу.",
       "size_bytes": 5445,
       "sha256": "c4eb237cfa1f2b57c1158f73bae6c8e787012c7cd48b42bc929830afeb0ddd67",
+      "symbols": []
+    },
+    {
+      "path": "bin/table_layout.py",
+      "type": "PY",
+      "purpose": "Ширина столбцов и перенос идентификаторов в справочных таблицах.",
+      "size_bytes": 3774,
+      "sha256": "5e1bffa7f71ca70ddd49d3a2d3bdb45360aacc58a297fb44717b2bb8b46de899",
       "symbols": []
     },
     {
@@ -655,8 +663,8 @@
       "path": "docs/API.md",
       "type": "MD",
       "purpose": "Контракты внутренних JSON и файловых HTTP-маршрутов, аутентификация, CSRF и коды ошибок.",
-      "size_bytes": 15092,
-      "sha256": "3293ff63ece4e7d2106fcfaee527914dad53adffed9925117c1c2fc908ce507e",
+      "size_bytes": 15816,
+      "sha256": "fe7a47a7ed0dc64d24b44823eb1f81d9828f2bca7ea8d82a48eecfbab05effc6",
       "symbols": []
     },
     {
@@ -671,8 +679,8 @@
       "path": "docs/DATA_MODEL.md",
       "type": "MD",
       "purpose": "Полная схема25 таблиц, поля, SQL-ограничения, связи и правила жизненного цикла документов.",
-      "size_bytes": 63311,
-      "sha256": "9cea174b0101a8d3881b85c1a462b01d932a207ff74a1093432bfe2022a87601",
+      "size_bytes": 73004,
+      "sha256": "f1dab495ded110433b03caa2865afffd08b88e77eeed651e5714ac184b48677f",
       "symbols": []
     },
     {
@@ -703,8 +711,8 @@
       "path": "docs/INDEX.md",
       "type": "MD",
       "purpose": "Основная навигация по пользовательской, эксплуатационной и технической документации продукта.",
-      "size_bytes": 8485,
-      "sha256": "80e5f8f481b4cfff9462446a932ad34a5fe94018b02f8ca8e714d6155eebf826",
+      "size_bytes": 9605,
+      "sha256": "ac7aa56ff61b9963e8946c0bf7a43d059571209417f5b74055cca5c91dc09055",
       "symbols": []
     },
     {
@@ -783,8 +791,8 @@
       "path": "docs/SCREENSHOTS.md",
       "type": "MD",
       "purpose": "Галерея реальных экранов и ссылки на сохранённые снимки интерфейса.",
-      "size_bytes": 5710,
-      "sha256": "bd0ec0395e8cb03db0cc614bf981b19eca3254609bdc1e96a9173d9ce53d8a5a",
+      "size_bytes": 5990,
+      "sha256": "4e4adbd635720af042260fbd56587baef39bc279d7768692a74c1484d4116fe2",
       "symbols": []
     },
     {
@@ -807,8 +815,8 @@
       "path": "docs/SUPPLY.md",
       "type": "MD",
       "purpose": "Состав репозитория и архивов, исключение секретов и рабочих данных, воспроизводимость поставки.",
-      "size_bytes": 7246,
-      "sha256": "1526030c6ca042ccbe9a4d74b3a55ef1d7291e29a376b4be1dbf1c6c5c31655b",
+      "size_bytes": 7571,
+      "sha256": "a2b95f266eeff35c8eae7c8ed15d80ff59050548b2a33e41b214b87e8fb672ec",
       "symbols": []
     },
     {
@@ -823,8 +831,8 @@
       "path": "docs/UI_MAP.md",
       "type": "MD",
       "purpose": "Карта экранов, действий и переходов рабочего интерфейса и установки.",
-      "size_bytes": 15289,
-      "sha256": "5f27fc62a540122f25636630f8285dad8e17421d7440be6841aa83f05130856e",
+      "size_bytes": 16286,
+      "sha256": "b964f1bcb5aa11a56ca37635e8b88483ec2fd11505484ea804d5d9a0968c3b96",
       "symbols": []
     },
     {
