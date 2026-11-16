@@ -1,0 +1,166 @@
+# Локальные снимки интерфейса
+
+Экраны приложения от 16 ноября 2026 года. Среда — локальная установка с учебными данными. Для каждого изображения указаны страница, роль, состояние и ширина окна; параметры набора приведены в [манифесте](manifest.json).
+
+- [Главная · 1280 px](admin-index-php-1280.png) — admin, обычный просмотр.
+- [Архив документов · 1280 px](admin-archive-php-1280.png) — admin, обычный просмотр.
+- [Главная · 1280 px](admin-login-php-1280.png) — admin, обычный просмотр.
+- [Обращения · 1280 px](admin-journals-appeals-list-php-1280.png) — admin, обычный просмотр.
+- [Новый документ · Обращения · 1280 px](admin-journals-appeals-form-php-1280.png) — admin, обычный просмотр.
+- [Входящие документы · 1280 px](admin-journals-incoming-list-php-1280.png) — admin, обычный просмотр.
+- [Новый документ · Входящие документы · 1280 px](admin-journals-incoming-form-php-1280.png) — admin, обычный просмотр.
+- [Дополнительные входящие · 1280 px](admin-journals-incoming-dtszn-list-php-1280.png) — admin, обычный просмотр.
+- [Новый документ · Дополнительные входящие · 1280 px](admin-journals-incoming-dtszn-form-php-1280.png) — admin, обычный просмотр.
+- [Исходящие документы · 1280 px](admin-journals-outgoing-list-php-1280.png) — admin, обычный просмотр.
+- [Новый документ · Исходящие документы · 1280 px](admin-journals-outgoing-form-php-1280.png) — admin, обычный просмотр.
+- [Внутренние документы · 1280 px](admin-journals-internal-list-php-1280.png) — admin, обычный просмотр.
+- [Новый документ · Внутренние документы · 1280 px](admin-journals-internal-form-php-1280.png) — admin, обычный просмотр.
+- [Переписка · 1280 px](admin-journals-correspondence-list-php-1280.png) — admin, обычный просмотр.
+- [Новый документ · Переписка · 1280 px](admin-journals-correspondence-form-php-1280.png) — admin, обычный просмотр.
+- [Приказы · 1280 px](admin-journals-orders-list-php-1280.png) — admin, обычный просмотр.
+- [Новый документ · Приказы · 1280 px](admin-journals-orders-form-php-1280.png) — admin, обычный просмотр.
+- [Администрирование · 1280 px](admin-admin-index-php-1280.png) — admin, обычный просмотр.
+- [Пользователи · 1280 px](admin-admin-users-php-1280.png) — admin, обычный просмотр.
+- [Новый пользователь · 1280 px](admin-admin-user-form-php-1280.png) — admin, обычный просмотр.
+- [Контрагенты · 1280 px](admin-admin-counterparties-php-1280.png) — admin, обычный просмотр.
+- [Новый контрагент · 1280 px](admin-admin-counterparty-form-php-1280.png) — admin, обычный просмотр.
+- [Исполнители · 1280 px](admin-admin-responsibles-php-1280.png) — admin, обычный просмотр.
+- [Новый исполнитель · 1280 px](admin-admin-responsible-form-php-1280.png) — admin, обычный просмотр.
+- [Статусы документов · 1280 px](admin-admin-statuses-php-1280.png) — admin, обычный просмотр.
+- [Настройки организации · 1280 px](admin-admin-settings-php-1280.png) — admin, обычный просмотр.
+- [Журнал действий · 1280 px](admin-admin-audit-log-php-1280.png) — admin, обычный просмотр.
+- [Главная · 390 px](admin-index-php-390.png) — admin, обычный просмотр.
+- [Архив документов · 390 px](admin-archive-php-390.png) — admin, обычный просмотр.
+- [Главная · 390 px](admin-login-php-390.png) — admin, обычный просмотр.
+- [Обращения · 390 px](admin-journals-appeals-list-php-390.png) — admin, обычный просмотр.
+- [Новый документ · Обращения · 390 px](admin-journals-appeals-form-php-390.png) — admin, обычный просмотр.
+- [Входящие документы · 390 px](admin-journals-incoming-list-php-390.png) — admin, обычный просмотр.
+- [Новый документ · Входящие документы · 390 px](admin-journals-incoming-form-php-390.png) — admin, обычный просмотр.
+- [Дополнительные входящие · 390 px](admin-journals-incoming-dtszn-list-php-390.png) — admin, обычный просмотр.
+- [Новый документ · Дополнительные входящие · 390 px](admin-journals-incoming-dtszn-form-php-390.png) — admin, обычный просмотр.
+- [Исходящие документы · 390 px](admin-journals-outgoing-list-php-390.png) — admin, обычный просмотр.
+- [Новый документ · Исходящие документы · 390 px](admin-journals-outgoing-form-php-390.png) — admin, обычный просмотр.
+- [Внутренние документы · 390 px](admin-journals-internal-list-php-390.png) — admin, обычный просмотр.
+- [Новый документ · Внутренние документы · 390 px](admin-journals-internal-form-php-390.png) — admin, обычный просмотр.
+- [Переписка · 390 px](admin-journals-correspondence-list-php-390.png) — admin, обычный просмотр.
+- [Новый документ · Переписка · 390 px](admin-journals-correspondence-form-php-390.png) — admin, обычный просмотр.
+- [Приказы · 390 px](admin-journals-orders-list-php-390.png) — admin, обычный просмотр.
+- [Новый документ · Приказы · 390 px](admin-journals-orders-form-php-390.png) — admin, обычный просмотр.
+- [Администрирование · 390 px](admin-admin-index-php-390.png) — admin, обычный просмотр.
+- [Пользователи · 390 px](admin-admin-users-php-390.png) — admin, обычный просмотр.
+- [Новый пользователь · 390 px](admin-admin-user-form-php-390.png) — admin, обычный просмотр.
+- [Контрагенты · 390 px](admin-admin-counterparties-php-390.png) — admin, обычный просмотр.
+- [Новый контрагент · 390 px](admin-admin-counterparty-form-php-390.png) — admin, обычный просмотр.
+- [Исполнители · 390 px](admin-admin-responsibles-php-390.png) — admin, обычный просмотр.
+- [Новый исполнитель · 390 px](admin-admin-responsible-form-php-390.png) — admin, обычный просмотр.
+- [Статусы документов · 390 px](admin-admin-statuses-php-390.png) — admin, обычный просмотр.
+- [Настройки организации · 390 px](admin-admin-settings-php-390.png) — admin, обычный просмотр.
+- [Журнал действий · 390 px](admin-admin-audit-log-php-390.png) — admin, обычный просмотр.
+- [Главная · 1280 px](editor-index-php-1280.png) — editor, обычный просмотр.
+- [Архив документов · 1280 px](editor-archive-php-1280.png) — editor, обычный просмотр.
+- [Главная · 1280 px](editor-login-php-1280.png) — editor, обычный просмотр.
+- [Обращения · 1280 px](editor-journals-appeals-list-php-1280.png) — editor, обычный просмотр.
+- [Новый документ · Обращения · 1280 px](editor-journals-appeals-form-php-1280.png) — editor, обычный просмотр.
+- [Входящие документы · 1280 px](editor-journals-incoming-list-php-1280.png) — editor, обычный просмотр.
+- [Новый документ · Входящие документы · 1280 px](editor-journals-incoming-form-php-1280.png) — editor, обычный просмотр.
+- [Дополнительные входящие · 1280 px](editor-journals-incoming-dtszn-list-php-1280.png) — editor, обычный просмотр.
+- [Новый документ · Дополнительные входящие · 1280 px](editor-journals-incoming-dtszn-form-php-1280.png) — editor, обычный просмотр.
+- [Исходящие документы · 1280 px](editor-journals-outgoing-list-php-1280.png) — editor, обычный просмотр.
+- [Новый документ · Исходящие документы · 1280 px](editor-journals-outgoing-form-php-1280.png) — editor, обычный просмотр.
+- [Внутренние документы · 1280 px](editor-journals-internal-list-php-1280.png) — editor, обычный просмотр.
+- [Новый документ · Внутренние документы · 1280 px](editor-journals-internal-form-php-1280.png) — editor, обычный просмотр.
+- [Переписка · 1280 px](editor-journals-correspondence-list-php-1280.png) — editor, обычный просмотр.
+- [Новый документ · Переписка · 1280 px](editor-journals-correspondence-form-php-1280.png) — editor, обычный просмотр.
+- [Приказы · 1280 px](editor-journals-orders-list-php-1280.png) — editor, обычный просмотр.
+- [Новый документ · Приказы · 1280 px](editor-journals-orders-form-php-1280.png) — editor, обычный просмотр.
+- [403 · 1280 px](editor-admin-index-php-1280.png) — editor, отказ доступа.
+- [403 · 1280 px](editor-admin-users-php-1280.png) — editor, отказ доступа.
+- [403 · 1280 px](editor-admin-user-form-php-1280.png) — editor, отказ доступа.
+- [403 · 1280 px](editor-admin-counterparties-php-1280.png) — editor, отказ доступа.
+- [403 · 1280 px](editor-admin-counterparty-form-php-1280.png) — editor, отказ доступа.
+- [403 · 1280 px](editor-admin-responsibles-php-1280.png) — editor, отказ доступа.
+- [403 · 1280 px](editor-admin-responsible-form-php-1280.png) — editor, отказ доступа.
+- [403 · 1280 px](editor-admin-statuses-php-1280.png) — editor, отказ доступа.
+- [403 · 1280 px](editor-admin-settings-php-1280.png) — editor, отказ доступа.
+- [403 · 1280 px](editor-admin-audit-log-php-1280.png) — editor, отказ доступа.
+- [Главная · 390 px](editor-index-php-390.png) — editor, обычный просмотр.
+- [Архив документов · 390 px](editor-archive-php-390.png) — editor, обычный просмотр.
+- [Главная · 390 px](editor-login-php-390.png) — editor, обычный просмотр.
+- [Обращения · 390 px](editor-journals-appeals-list-php-390.png) — editor, обычный просмотр.
+- [Новый документ · Обращения · 390 px](editor-journals-appeals-form-php-390.png) — editor, обычный просмотр.
+- [Входящие документы · 390 px](editor-journals-incoming-list-php-390.png) — editor, обычный просмотр.
+- [Новый документ · Входящие документы · 390 px](editor-journals-incoming-form-php-390.png) — editor, обычный просмотр.
+- [Дополнительные входящие · 390 px](editor-journals-incoming-dtszn-list-php-390.png) — editor, обычный просмотр.
+- [Новый документ · Дополнительные входящие · 390 px](editor-journals-incoming-dtszn-form-php-390.png) — editor, обычный просмотр.
+- [Исходящие документы · 390 px](editor-journals-outgoing-list-php-390.png) — editor, обычный просмотр.
+- [Новый документ · Исходящие документы · 390 px](editor-journals-outgoing-form-php-390.png) — editor, обычный просмотр.
+- [Внутренние документы · 390 px](editor-journals-internal-list-php-390.png) — editor, обычный просмотр.
+- [Новый документ · Внутренние документы · 390 px](editor-journals-internal-form-php-390.png) — editor, обычный просмотр.
+- [Переписка · 390 px](editor-journals-correspondence-list-php-390.png) — editor, обычный просмотр.
+- [Новый документ · Переписка · 390 px](editor-journals-correspondence-form-php-390.png) — editor, обычный просмотр.
+- [Приказы · 390 px](editor-journals-orders-list-php-390.png) — editor, обычный просмотр.
+- [Новый документ · Приказы · 390 px](editor-journals-orders-form-php-390.png) — editor, обычный просмотр.
+- [403 · 390 px](editor-admin-index-php-390.png) — editor, отказ доступа.
+- [403 · 390 px](editor-admin-users-php-390.png) — editor, отказ доступа.
+- [403 · 390 px](editor-admin-user-form-php-390.png) — editor, отказ доступа.
+- [403 · 390 px](editor-admin-counterparties-php-390.png) — editor, отказ доступа.
+- [403 · 390 px](editor-admin-counterparty-form-php-390.png) — editor, отказ доступа.
+- [403 · 390 px](editor-admin-responsibles-php-390.png) — editor, отказ доступа.
+- [403 · 390 px](editor-admin-responsible-form-php-390.png) — editor, отказ доступа.
+- [403 · 390 px](editor-admin-statuses-php-390.png) — editor, отказ доступа.
+- [403 · 390 px](editor-admin-settings-php-390.png) — editor, отказ доступа.
+- [403 · 390 px](editor-admin-audit-log-php-390.png) — editor, отказ доступа.
+- [Главная · 1280 px](observer-index-php-1280.png) — observer, обычный просмотр.
+- [Архив документов · 1280 px](observer-archive-php-1280.png) — observer, обычный просмотр.
+- [Главная · 1280 px](observer-login-php-1280.png) — observer, обычный просмотр.
+- [Обращения · 1280 px](observer-journals-appeals-list-php-1280.png) — observer, обычный просмотр.
+- [403 · 1280 px](observer-journals-appeals-form-php-1280.png) — observer, отказ доступа.
+- [Входящие документы · 1280 px](observer-journals-incoming-list-php-1280.png) — observer, обычный просмотр.
+- [403 · 1280 px](observer-journals-incoming-form-php-1280.png) — observer, отказ доступа.
+- [Дополнительные входящие · 1280 px](observer-journals-incoming-dtszn-list-php-1280.png) — observer, обычный просмотр.
+- [403 · 1280 px](observer-journals-incoming-dtszn-form-php-1280.png) — observer, отказ доступа.
+- [Исходящие документы · 1280 px](observer-journals-outgoing-list-php-1280.png) — observer, обычный просмотр.
+- [403 · 1280 px](observer-journals-outgoing-form-php-1280.png) — observer, отказ доступа.
+- [Внутренние документы · 1280 px](observer-journals-internal-list-php-1280.png) — observer, обычный просмотр.
+- [403 · 1280 px](observer-journals-internal-form-php-1280.png) — observer, отказ доступа.
+- [Переписка · 1280 px](observer-journals-correspondence-list-php-1280.png) — observer, обычный просмотр.
+- [403 · 1280 px](observer-journals-correspondence-form-php-1280.png) — observer, отказ доступа.
+- [Приказы · 1280 px](observer-journals-orders-list-php-1280.png) — observer, обычный просмотр.
+- [403 · 1280 px](observer-journals-orders-form-php-1280.png) — observer, отказ доступа.
+- [403 · 1280 px](observer-admin-index-php-1280.png) — observer, отказ доступа.
+- [403 · 1280 px](observer-admin-users-php-1280.png) — observer, отказ доступа.
+- [403 · 1280 px](observer-admin-user-form-php-1280.png) — observer, отказ доступа.
+- [403 · 1280 px](observer-admin-counterparties-php-1280.png) — observer, отказ доступа.
+- [403 · 1280 px](observer-admin-counterparty-form-php-1280.png) — observer, отказ доступа.
+- [403 · 1280 px](observer-admin-responsibles-php-1280.png) — observer, отказ доступа.
+- [403 · 1280 px](observer-admin-responsible-form-php-1280.png) — observer, отказ доступа.
+- [403 · 1280 px](observer-admin-statuses-php-1280.png) — observer, отказ доступа.
+- [403 · 1280 px](observer-admin-settings-php-1280.png) — observer, отказ доступа.
+- [403 · 1280 px](observer-admin-audit-log-php-1280.png) — observer, отказ доступа.
+- [Главная · 390 px](observer-index-php-390.png) — observer, обычный просмотр.
+- [Архив документов · 390 px](observer-archive-php-390.png) — observer, обычный просмотр.
+- [Главная · 390 px](observer-login-php-390.png) — observer, обычный просмотр.
+- [Обращения · 390 px](observer-journals-appeals-list-php-390.png) — observer, обычный просмотр.
+- [403 · 390 px](observer-journals-appeals-form-php-390.png) — observer, отказ доступа.
+- [Входящие документы · 390 px](observer-journals-incoming-list-php-390.png) — observer, обычный просмотр.
+- [403 · 390 px](observer-journals-incoming-form-php-390.png) — observer, отказ доступа.
+- [Дополнительные входящие · 390 px](observer-journals-incoming-dtszn-list-php-390.png) — observer, обычный просмотр.
+- [403 · 390 px](observer-journals-incoming-dtszn-form-php-390.png) — observer, отказ доступа.
+- [Исходящие документы · 390 px](observer-journals-outgoing-list-php-390.png) — observer, обычный просмотр.
+- [403 · 390 px](observer-journals-outgoing-form-php-390.png) — observer, отказ доступа.
+- [Внутренние документы · 390 px](observer-journals-internal-list-php-390.png) — observer, обычный просмотр.
+- [403 · 390 px](observer-journals-internal-form-php-390.png) — observer, отказ доступа.
+- [Переписка · 390 px](observer-journals-correspondence-list-php-390.png) — observer, обычный просмотр.
+- [403 · 390 px](observer-journals-correspondence-form-php-390.png) — observer, отказ доступа.
+- [Приказы · 390 px](observer-journals-orders-list-php-390.png) — observer, обычный просмотр.
+- [403 · 390 px](observer-journals-orders-form-php-390.png) — observer, отказ доступа.
+- [403 · 390 px](observer-admin-index-php-390.png) — observer, отказ доступа.
+- [403 · 390 px](observer-admin-users-php-390.png) — observer, отказ доступа.
+- [403 · 390 px](observer-admin-user-form-php-390.png) — observer, отказ доступа.
+- [403 · 390 px](observer-admin-counterparties-php-390.png) — observer, отказ доступа.
+- [403 · 390 px](observer-admin-counterparty-form-php-390.png) — observer, отказ доступа.
+- [403 · 390 px](observer-admin-responsibles-php-390.png) — observer, отказ доступа.
+- [403 · 390 px](observer-admin-responsible-form-php-390.png) — observer, отказ доступа.
+- [403 · 390 px](observer-admin-statuses-php-390.png) — observer, отказ доступа.
+- [403 · 390 px](observer-admin-settings-php-390.png) — observer, отказ доступа.
+- [403 · 390 px](observer-admin-audit-log-php-390.png) — observer, отказ доступа.

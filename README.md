@@ -15,7 +15,6 @@
 <tr><td align="center" width="250"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/13-mobile.svg"><img src="docs/assets/menu/13.svg" width="160" alt="🕘 История"></picture></a></td><td align="center" width="250"><a href="docs/INDEX.md"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/14-mobile.svg"><img src="docs/assets/menu/14.svg" width="160" alt="📚 Документация"></picture></a></td><td align="center" width="250"><a href="https://sdocrm.wdsr.ru/download-release.php"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/15-mobile.svg"><img src="docs/assets/menu/15.svg" width="160" alt="📦 Скачать версию"></picture></a></td><td align="center" width="250"><a href="https://sdocrm.wdsr.ru/"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/16-mobile.svg"><img src="docs/assets/menu/16.svg" width="160" alt="🚀 Открыть демо"></picture></a></td></tr>
 </table>
 
-На узком экране широкие таблицы и меню доступны через собственную горизонтальную прокрутку.
 
 ---
 
@@ -390,7 +389,7 @@ PHP framework и Composer-зависимости отсутствуют. У те
 
 Исходная предварительная поставка в первом коммите репозитория: семь журналов, настройки независимой компании, личные задачи, вложения, печать, архив и резервные копии. Отдельного опубликованного GitHub Release для этой поставки нет.
 
-[Первый коммит](https://github.com/pynikov/sdocrm-prod/commit/b5cc55d7c437f3d5b3cc13d5ffe475e5b9b2f0d2).
+[Первый коммит](https://github.com/pynikov/sdocrm-prod/commit/2e52f057645199dcc03f30e6c8820b071c8a3a27).
 </details>
 
 [Журнал продукта](CHANGELOG.md) · [Техническая история коммитов](https://github.com/pynikov/sdocrm-prod/commits/main). Редакция документации не меняет версию программы и опубликованные архивы.
