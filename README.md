@@ -468,35 +468,6 @@ SDOCRM хранит реквизиты документов и связи в MyS
 
 [Публичный вход и индексация](docs/PUBLIC_ENTRY.md)
 
-<!-- wdsr-attribution:start -->
-
-<hr>
-
-<p align="center">
-  <strong><a href="https://wdsr.ru/">Создание сайтов WDSR.RU</a></strong><br>
-  © 2026 Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус»<br>
-  <strong>ИНН</strong> 5043091883 &nbsp;·&nbsp; <strong>КПП</strong> 504301001 &nbsp;·&nbsp; <strong>ОГРН</strong> 1255000092995
-</p>
-
-<p align="center">
-  Разработчик<br>
-  <strong>Пыников Дмитрий Дмитриевич</strong> &nbsp;·&nbsp; <a href="https://t.me/pynikovdd">@pynikovdd</a>
-</p>
-
-<p align="center">
-  <a href="https://vk.com/pynikovdd"><img src="docs/assets/wdsr/vk.svg" width="112" height="32" alt="ВКонтакте — @pynikovdd"></a>
-  <a href="https://dzen.ru/pynikovdd"><img src="docs/assets/wdsr/dzen.svg" width="112" height="32" alt="Дзен — @pynikovdd"></a>
-  <a href="https://t.me/pynikovdd"><img src="docs/assets/wdsr/telegram.svg" width="112" height="32" alt="Telegram — @pynikovdd"></a>
-  <a href="https://max.ru/pynikovdd"><img src="docs/assets/wdsr/max.svg" width="112" height="32" alt="MAX — @pynikovdd"></a>
-  <a href="https://x.com/pynikovdd"><img src="docs/assets/wdsr/x.svg" width="112" height="32" alt="X — @pynikovdd"></a>
-  <a href="https://www.youtube.com/@pynikovdd"><img src="docs/assets/wdsr/youtube.svg" width="112" height="32" alt="YouTube — @pynikovdd"></a>
-  <a href="https://rutube.ru/u/pynikovdd/"><img src="docs/assets/wdsr/rutube.svg" width="112" height="32" alt="RUTUBE — @pynikovdd"></a>
-</p>
-
-<p align="center"><a href="NOTICE">Сведения о правообладателе</a></p>
-
-<!-- wdsr-attribution:end -->
-
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
@@ -510,3 +481,14 @@ SDOCRM хранит реквизиты документов и связи в MyS
 [Руководство пользователя](docs/USER_GUIDE.md) · [Оглавление руководств](docs/INDEX.md)
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
+
+<!-- wdsr-attribution:start -->
+
+<a href="https://pynikov.ru/"><img src="docs/assets/developer-card.svg" width="100%" alt="Разработчик проекта — Пыников Дмитрий Дмитриевич. Личный сайт: pynikov.ru"></a>
+
+<p align="center">
+  © 2026 ООО «Веб Девелопмент Систем Рус» · <a href="https://wdsr.ru/">wdsr.ru</a><br>
+  <sub>ИНН 5043091883 · КПП 504301001 · ОГРН 1255000092995</sub>
+</p>
+
+<!-- wdsr-attribution:end -->
