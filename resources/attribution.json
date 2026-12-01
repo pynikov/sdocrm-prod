@@ -48,7 +48,7 @@
     "helpers.php": "b16c3604600f0bd32a95a786f023aea080eb319441d12b3f0483220372953051",
     "includes/app_config.php": "27ed18915484d95143f2285ac4c84e24189195f3576b02c15b1e9caa4d612c9f",
     "includes/attachment_display.php": "c3fa10582ae15ec8c2a1115e62835a3a6296a49d0c4db6526406c5dce226e2c8",
-    "includes/attribution.php": "8a02ab6b51ba1dad510556138a85040a84d0bcadfd4e98e8f167e7865ba3cf94",
+    "includes/attribution.php": "1f26c6f5f4852e2cd59a38405a1ba29c3716cc8474466e4dbfbb637858cf5b98",
     "includes/audit_logger.php": "53f50a6f82c981b8167d5433d691ec9b1b70ee42771f9d564b460bfc01be2500",
     "includes/backup_service.php": "5e2b64e7674185ec0f6985fbd4199fd0bc69aa82945079d6c8d72a4fa2a1b14f",
     "includes/dashboard_insights.php": "44d1f0851170fdf871e06f3f2f5515f0c4367bd39723a3dcda2abdfb7b30fa7e",

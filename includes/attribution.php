@@ -199,11 +199,9 @@ final class SdoAttribution {
     }
     private static function markup(string $context): string {
         $year = max(2026, (int)date('Y')); $years = $year === 2026 ? '2026' : '2026–' . $year;
-        return '<footer id="wdsr-attribution" data-attribution="WDSR.RU" class="wdsr-attribution wdsr-attribution--' . $context . '"'
-            . ' style="display:block!important;visibility:visible!important;opacity:1!important;position:relative!important;float:none!important;clear:both!important;width:auto!important;height:auto!important;min-height:64px!important;max-height:none!important;overflow:visible!important;transform:none!important;clip:auto!important;clip-path:none!important;font-size:12px!important;line-height:1.55!important;text-align:center!important;color:#173452!important;background:#f5f8fc!important;padding:16px 12px!important;margin:20px 0 0!important;border-top:1px solid #dbe5ef!important">'
-            . '<div><a href="https://wdsr.ru/" rel="noopener" target="_blank" style="display:inline!important;visibility:visible!important;opacity:1!important;color:#124d79!important;text-decoration:underline!important;font-weight:650!important;font-size:12px!important">Создание сайтов WDSR.RU</a></div>'
-            . '<div>© ' . self::escape($years . ' ' . self::OWNER) . '</div>'
-            . '<div>ИНН 5043091883 · КПП 504301001 · ОГРН 1255000092995</div></footer>';
+        return '<footer id="wdsr-attribution" data-attribution="WDSR.RU" class="wdsr-attribution wdsr-attribution--' . $context . '" style="display:flex;justify-content:center;align-items:baseline;flex-wrap:wrap;gap:.4rem 1rem;padding:1rem;text-align:center;color:#173452;background:#f5f8fc;border-top:1px solid #dbe5ef;font:14px/1.55 system-ui,sans-serif">'
+            . '<strong>© ' . $year . ' SDOCRM</strong> <span>' . self::escape(self::OWNER) . ' · <a href="https://wdsr.ru/">Создание сайтов <span style="text-transform:lowercase">WDSR.RU</span></a> <small>(ИНН 5043091883 · КПП 504301001 · ОГРН 1255000092995)</small></span>'
+            . ' <span>Разработчик — <a href="https://pynikov.ru/">pynikov.ru</a></span></footer>';
     }
 
     private static function hidden(DOMElement $element): bool {
