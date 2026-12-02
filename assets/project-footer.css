@@ -1,0 +1,23 @@
+footer#wdsr-attribution:has(.project-credit-line) {
+  box-sizing:border-box;
+  font-family:inherit;
+  text-align:center;
+}
+#wdsr-attribution > .project-credit-line {
+  display:block;
+  width:100%;
+  margin:0;
+  padding:0;
+
+  font-family:inherit;
+  font-size:12px;
+  line-height:1.6;
+  font-weight:400;
+  text-align:center;
+  overflow-wrap:break-word;
+}
+#wdsr-attribution .project-credit-line :is(span,strong,a,small) {font-family:inherit;font-size:inherit;line-height:inherit}
+#wdsr-attribution .project-credit-line strong {font-weight:600}
+#wdsr-attribution .project-credit-line a {display:inline;color:inherit;text-decoration:underline;text-underline-offset:.15em}
+#wdsr-attribution .project-credit-line a[href="https://wdsr.ru/"] {text-transform:lowercase}
+
